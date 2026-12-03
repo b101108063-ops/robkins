@@ -1,0 +1,15 @@
+{{- /* Usage: {{< fig "29.1" >}} — renders a figure cropped from the original book. Data: data/figures/chNN.json */ -}}
+{{- $num := .Get 0 -}}
+{{- $ch := printf "ch%02d" (int (index (split $num ".") 0)) -}}
+{{- $set := index site.Data.figures $ch -}}
+{{- $d := cond (ne $set nil) (index $set $num) nil -}}
+{{- with $d -}}
+<figure class="book-fig" id="fig-{{ replace $num "." "-" }}">
+  <a href="{{ printf "images/%s/%s" $ch .file | relURL }}" target="_blank" rel="noopener">
+    <img src="{{ printf "images/%s/%s" $ch .file | relURL }}" alt="Figure {{ $num }} {{ .title }}" loading="lazy">
+  </a>
+  <figcaption><span class="fig-num">Figure {{ $num }}</span> {{ .title }}</figcaption>
+</figure>
+{{- else -}}
+{{- warnf "fig shortcode: figure %s not found (%s)" $num $.Page.File.Path -}}
+{{- end -}}

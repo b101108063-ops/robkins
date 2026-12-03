@@ -1,0 +1,266 @@
+---
+title: "Chapter 13: Diseases of White Blood Cells, Lymph Nodes, Spleen, and Thymus"
+description: "白血球、淋巴結、脾臟與胸腺疾病"
+zh_title: "白血球、淋巴結、脾臟與胸腺疾病"
+chapter: 13
+weight: 13
+ShowToc: true
+TocOpen: false
+---
+
+## 章節導讀
+
+本章介紹白血球與淋巴造血組織的疾病：非腫瘤性白血球疾病（leukopenia、neutropenia、反應性增生），以及骨髓與淋巴系統腫瘤——急性與慢性白血病（AML、ALL、CML、CLL）、骨髓分化不良症候群（MDS）、各類淋巴瘤（DLBCL、follicular、Burkitt、mantle cell、Hodgkin lymphoma）與漿細胞腫瘤（multiple myeloma、Waldenström macroglobulinemia）。
+
+---
+
+## White Cell Disorders
+
+{{< fig "13.4" >}}
+
+### Leukopenia 與 Neutropenia
+
+**Neutropenia（嗜中性球減少症）**：絕對嗜中性球計數（ANC）<1500/μL；<500/μL 為嚴重 neutropenia，感染風險大幅增加。
+
+**原因分類**：
+- **生成減少**：化療、骨髓發育不良、骨髓轉移癌、維生素 B12/folate 缺乏、先天性（Kostmann syndrome）
+- **破壞增加**：自體免疫性（autoimmune neutropenia）、藥物誘導（propylthiouracil）
+- **分隔增加**：脾腫大
+
+### 白血病（Leukemias）
+
+白血病是骨髓與造血組織中白細胞前驅細胞的惡性克隆性增生病，依病程分為急性與慢性，依細胞來源分為 myeloid 與 lymphoid。
+
+**Acute Myeloid Leukemia（AML，急性骨髓性白血病）：**
+- 骨髓中 **myeloblasts** 異常增殖（>20% bone marrow blasts）
+- **流行病學**：成人最常見的急性白血病；中位發病年齡 65-70 歲
+- **染色體易位（具有預後與治療意義）**：
+  - **t(15;17)**：急性前骨髓白血病（APL，AML-M3）——PML-RARA fusion；對 **ATRA（all-trans retinoic acid）** + arsenic trioxide 反應極佳，是第一個被「標靶治療」的白血病
+  - **t(8;21)**：AML-M2（AML with RUNX1::ETO）——預後較好
+  - **inv(16)** 或 **t(16;16)**：AML-M4eo（AML with CBFB::MYH11）——預後較好
+  - **-5/del(5q)、-7/del(7q)**：預後不良，常見於治療相關性 AML（t-AML）
+- **臨床表現**：骨髓衰竭（anemia→疲乏、thrombocytopenia→出血、neutropenia→感染）、齒齦浸潤（gingival hypertrophy）、皮膚浸潤（leukemia cutis）、CNS 侵犯
+- **DIC（瀰漫性血管內凝血）**：特別見於 APL——壞死性 myeloblasts 釋放 tissue factor
+
+**Acute Lymphoblastic Leukemia（ALL，急性淋巴球性白血病）：**
+- 兒童（2-5 歲高峰）**最常見的癌症**；成人亦可發生但預後較差
+- **分類**：B-ALL（85%，來自 B-cell precursors）與 T-ALL（15%，來自 T-cell precursors）
+- **臨床表現**：骨髓衰竭（與 AML 相同）；淋巴結/脾臟/肝臟腫大；骨痛（骨髓腔擴張）；CNS 侵犯（headache、嘔吐、cranial nerve palsies）
+- **染色體異常**：
+  - **t(9;22)（Philadelphia chromosome）**：BCR-ABL1——預後不良（成人 ALL）
+  - **t(12;21)**：ETV6::RUNX1——預後良好（兒童 ALL）
+  - Hyperdiploidy（染色體過多）——預後較好
+- **治療與預後**：兒童化療後完全緩解率 >95%；兒童 ALL 的 5 年生存率達 85-90%
+
+**Chronic Myeloid Leukemia（CML，慢性骨髓性白血病）：**
+- 骨髓粒細胞系統的克隆性增生病（各成熟階段的粒細胞均增加）
+- **分子基礎**：**費城染色體——t(9;22)(q34;q11)**——BCR-ABL1 fusion gene；編碼組成性活化的 tyrosine kinase
+- **臨床表現**：顯著嗜中性球增加（>100,000/μL）、嗜鹼性球與嗜酸性球增多、脾腫大（可能很大）
+- **病程分期**：
+  - **慢性期（Chronic phase）**：確診時通常為此期；對 **imatinib（Gleevec）** 等 tyrosine kinase inhibitors（TKIs）反應良好
+  - **加速期（Accelerated phase）**：對 imatinib 失去反應、嗜鹼性球↑、原始細胞 10-19%
+  - **原始細胞危機（Blast crisis）**：原始細胞（myeloid 或 lymphoid）>20%——預後惡劣
+- **TKI 治療的革命性影響**：Imatinib 使 CML 慢性期患者的 10 年生存率從 <20% 提升至 >80%
+
+**Chronic Lymphocytic Leukemia（CLL，慢性淋巴球性白血病）：**
+- 成人最常見的白血病；通常為老年發病
+- 成熟 B-cell 來源的惰性（indolent）白血病
+- **免疫表型**：CD5+、CD19+、CD20 dim、CD23+；表面免疫球蛋白 light chain（κ或λ）——單克隆
+- **臨床特點**：無痛性淋巴結腫大、脾腫大；許多患者多年無症狀；化療合併 anti-CD20（rituximab）治療
+
+{{< fig "13.9" >}}
+{{< fig "13.33" >}}
+
+### 骨髓分化不良症候群（Myelodysplastic Syndromes，MDS）
+
+- 克隆性造血幹細胞疾病——無效造血（ineffective hematopoiesis）導致血球減少與發育異常
+- **特徵**：骨髓中有一或多系細胞的**發育異常（dysplasia）**——巨核球異常（小巨核球）、紅血球系異常（巨幼紅血球、核碎裂）、粒細胞系異常（偽 Pelger-Huët 核）
+- **臨床**：全血球減少（cytopenias）；骨髓細胞過多（hypercellular）但外周血 cytopenias（無效造血）；10-40% 進展為 AML
+- **預後因子**：IPSS-R（基於染色體核型、血球減少程度、骨芽細胞%）
+
+---
+## Lymphoid Neoplasms
+
+{{< fig "13.5" >}}
+{{< fig "13.29" >}}
+
+### 總論：WHO 分類原則
+
+淋巴球腫瘤的分類基於三個層面：
+- **細胞來源**：B-cell、T-cell 與 NK-cell
+- **分化階段**：precursor（淋巴母細胞性，如 ALL）vs. peripheral/ mature（成熟淋巴球性）
+- **臨床表現**：leukemia（循環中腫瘤細胞為主）vs. lymphoma（淋巴結/組織腫塊為主）——兩者可能重疊
+
+**關鍵原則：**
+1. 淋巴球腫瘤反映正常淋巴球分化階段的形態學、免疫表型與基因特徵
+2. 所有淋巴球腫瘤都是**克隆性（clonal）**——起源於單一轉化細胞（同一 IgH 或 TCR gene rearrangement）
+3. **克隆性是鑑別反應性增生與腫瘤性增生的關鍵**：反應性增生的淋巴球是多克隆性（polyclonal）
+
+### Reactive vs. Neoplastic Lymphoid Proliferations
+
+| 特徵 | 反應性增生 | 腫瘤性增生 |
+|------|---------|---------|
+| **架構保留** | 淋巴結整體架構保留 | 通常模糊或破壞 |
+| **細胞群體** | 多樣（polyclonal）——T、B、漿細胞、巨噬細胞混合 | 單一（clonal）——腫瘤細胞為主 |
+| **生長模式** | 可變 | 單一/瀰漫（diffuse）或結節（nodular）|
+| **有絲分裂** | 可變，取決於刺激強度 | 常見且活躍（高生長分數）|
+| **免疫表型** | 多種細胞類型混合 | 單一細胞類型表達相同標記 |
+
+{{< fig "13.2" >}}
+{{< fig "13.12" >}}
+{{< fig "13.42" >}}
+
+### 彌漫性大型 B 細胞淋巴瘤（Diffuse Large B-Cell Lymphoma，DLBCL）
+
+- **最常見的成人非何杰金淋巴瘤（NHL）**（30-35%）
+- **分類**：Mature B-cell lymphoma——屬侵襲性（aggressive）但可治療
+- **分子特徵**：約 30-40% 有 BCL2 overexpression（通過 gene duplication 或 translocation t(14;18)）；10-20% 有 BCL6 rearrangements；MYC rearrangements（預後較差）
+- **臨床表現**：快速增大的無痛性淋巴結或**結外腫塊**（胃腸道、中樞神經、骨骼、睪丸）；30% 確診時已有結外侵犯
+- **治療**：R-CHOP（rituximab + cyclophosphamide、doxorubicin、vincristine、prednisone）——rituximab 是 anti-CD20 單株抗體，顯著改善存活
+- **預後**：5 年生存率 50-70%；國際預後指數（IPI）用於分層
+
+{{< fig "13.13" >}}
+{{< fig "13.14" >}}
+{{< fig "13.18" >}}
+{{< fig "13.19" >}}
+
+### 濾泡性淋巴瘤（Follicular Lymphoma，FL）
+
+- **第二常見的 NHL**（20-30%）；屬<strong>惰性（indolent）</strong>但**不可根治**
+- **分子基礎**：>85% 有 **t(14;18)(q32;q21)**——IgH gene 與 **BCL2 gene** 融合→**BCL2 過度表達**→抑制凋亡（Bcl-2 為抗凋亡蛋白，正常時只在生發中心 B cells 有短暫表現）
+- **形態學**：淋巴結中 **follicular pattern**（腫瘤性濾泡替代正常濾泡）；由中心細胞（cleaved follicular center cells）與中心母細胞混合組成
+- **臨床表現**：無痛性全身淋巴結腫大；確診時通常已廣泛分布（晚期）；自然病程長但不可根治
+- **轉化（Transformation）**：10-15% 會進展為 **DLBCL（transformed lymphoma）**——預後大幅下降
+
+{{< fig "13.3" >}}
+{{< fig "13.10" >}}
+{{< fig "13.11" >}}
+
+### Burkitt Lymphoma（伯基特淋巴瘤）
+
+- **生長最快的哺乳類人類腫瘤**（Ki-67 >95%——幾乎所有細胞都在分裂中）
+- **分子基礎**：**t(8;14)(q24;q32)**——**MYC**（c-myc oncogene）與 **IgH** 融合；也可有 t(2;8) 或 t(8;22)（MYC 與 κ或 λ light chain）
+- **形態學**：中等大小的淋巴細胞，胞質嗜鹼性、有空泡；大量散在的**tingible body macrophages（含吞噬碎屑的巨噬細胞）**——形成「**星空現象（starry sky pattern）**」（暗的 macrophage 散在於亮的腫瘤細胞海洋中）
+- **臨床表現（依地區分型）：**
+  - **Endemic（非洲型）**：與 EBV 感染高度相關（>95%）；典型侵犯**顏面骨**（jaw）——上頜骨與下頜骨腫塊
+  - **Sporadic（散發型）**：EBV 相關性較低（15-30%）；典型侵犯**腹部**（ileocecal region、retroperitoneum、ovaries、kidneys）
+  - **Immunodeficiency-associated**：愛滋病相關（見於較晚期免疫抑制者）
+- **高度侵襲性但高度可根治**：Intensive multi-agent chemotherapy（如 CODOX-M/IVAC）；兒童/青年的 Burkitt lymphoma 化療後完全緩解率 >90%
+
+{{< fig "13.15" >}}
+
+### 套細胞淋巴瘤（Mantle Cell Lymphoma，MCL）
+
+- 由**套區（mantle zone）B cells** 來源的 NHL——套區 B cells 是圍繞生發中心的正常 B-cell 亞群
+- **分子基礎**：幾乎都有 **t(11;14)(q13;q32)**——**CCND1（cyclin D1）** 與 **IgH** 融合→**Cyclin D1 過度表達**→細胞越過 G1/S checkpoint→不受控制的增殖
+- **特點**：惰性但**不可根治**；老年男性；確診時通常已有骨髓、CNS、結外侵犯
+- **預後差**：中位生存 4-6 年（即使化療+rituximab）
+
+{{< fig "13.16" >}}
+
+### Hodgkin Lymphoma（何杰金淋巴瘤）
+
+**Reed-Sternberg（RS）cells** 是診斷的病理學依據：
+- 大型（40-60 μm）細胞；**雙葉核（bilobed nuclei）——「梟眼（owl-eye）外觀」**；每葉有一個嗜酸性核仁；豐富的嗜酸性或嗜鹼性細胞質
+- 免疫表型：**CD15+**、**CD30+**、**CD45−**（不表達 common leukocyte antigen）；約 30-40% 病例的 RS cells 為 **CD20+**
+- RS cells 周圍有豐富的炎症細胞浸潤（反應性 background）
+
+**分型（REAL/WHO 分類）：**
+
+| 類型 | 特點 | 預後 |
+|------|------|------|
+| **Nodular sclerosis（結節性硬化型）**（最常見，60-80%）| 膠原蛋白 bands 分隔結節；存在 **lacunar cells**（變異的 RS cells，核分葉但胞質收縮）| 良好 |
+| **Mixed cellularity（混合細胞型）** | 經典型 RS cells，混合炎症細胞浸潤（lymphocytes、eosinophils、plasma cells）| 良好 |
+| **Lymphocyte-rich（淋巴球豐富型）** | 大量小淋巴球浸潤，少量 RS cells | 良好 |
+| **Lymphocyte-depleted（淋巴球缺失型）** | RS cells 豐富，淋巴球稀少；與 HIV 相關 | 不良 |
+| **Nodular lymphocyte-predominant（結節性淋巴球優勢型，NLPHL）** | **LP cells（popcorn cells）**——多葉核、嗜鹼性核仁（表達 CD20+，不表達 CD15/CD30）| 預後極佳（即使不治療） |
+
+{{< fig "13.23" >}}
+{{< fig "13.25" >}}
+{{< fig "13.26" >}}
+{{< fig "13.27" >}}
+{{< fig "13.28" >}}
+
+---
+## 漿細胞疾病（Plasma Cell Neoplasms）
+
+### Multiple Myeloma（多發性骨髓瘤）
+
+- 漿細胞的惡性增生病；<strong>漿細胞骨髓瘤（plasma cell myeloma）</strong>是漿細胞疾病中最常見的惡性實體
+- **流行病學**：第二位常見的血液系統惡性腫瘤（僅次於 NHL）；老年人（中位年齡 65-70 歲）
+
+**分子發病機制：**
+- **IL-6** 是促進漿細胞增殖的關鍵細胞激素（由骨髓間質細胞與 osteoblasts 分泌）
+- 染色體異常常見：
+  - **Hyperdiploidy**（染色體過多）——預後較好
+  - **非超二倍體**（IgH translocations：t(4;14)、t(14;16)、t(14;20)）——預後不良
+  - **del(17p）**——預後最差（失去 p53）
+
+**骨病變機制：**
+- Myeloma cells 分泌 **RANKL（receptor activator of NF-κB ligand）**→ osteoclast 活化→骨破壞
+- Myeloma cells 也分泌 **Dkk1（Wnt pathway inhibitor）**→抑制 osteoblast→新骨形成停止
+- 結果：**lytic bone lesions**（溶解性骨病變）——無骨質增強反應（不像轉移性前列腺癌的成骨性病變）
+
+**腎功能障礙的機制：**
+- **Bence Jones proteins**（單株 **free light chains**，κ 或 λ）可在腎小管內形成 **casts（鑄型）**→管腔阻塞與腎小管細胞毒性→**骨髓瘤腎病（myeloma kidney）**
+- Light chains 也可沉積於腎小球→澱粉樣變性（AL amyloidosis）
+
+**臨床特徵（CRAB criteria / CRAB-LiPS criteria）：**
+
+| 表現 | 機制 |
+|------|------|
+| **C：Hypercalcemia（高血鈣）** | 骨溶解釋放 Ca²⁺ |
+| **R：Renal insufficiency（腎功能障礙）**（30-50%）| Bence Jones proteins 形成鑄型；高血鈣；脫水 |
+| **A：Anemia（貧血）** | 骨髓浸潤（置換正常造血）；紅血球生成被抑制 |
+| **B：Bone lesions（骨病變）** | RANKL↑→骨破壞；病理性骨折 |
+| **Li：Lambda free light chains (≥500 mg/24h)** | — |
+| **S：Secondary amyloidosis（續發性澱粉樣變性）** | AL type（免疫球蛋白 light chains 摺疊錯誤形成 amyloid） |
+
+其他表現：反覆感染（正常免疫球蛋白被抑制，感染 encapsulated bacteria）、高黏滯症候群（hyperviscosity syndrome——IgM 更常見，但 IgG3 也可造成）
+
+{{< fig "13.20" >}}
+{{< fig "13.21" >}}
+{{< fig "13.22" >}}
+
+### Waldenström Macroglobulinemia（巨球蛋白血症）
+
+- 由 **lymphoplasmacytic lymphoma** 細胞分泌 **IgM** 的疾病
+- **分子特徵**：>90% 有 **MYD88 L265P 突變**
+- **IgM 是大分子（五聚體）**→容易造成**高黏滯症候群（hyperviscosity syndrome）**——視覺障礙（視網膜靜脈曲張、「sausage-link」）、神經症狀（眩暈、意識障礙）、出血傾向（黏膜）
+- 與 Multiple myeloma 不同：通常**無溶骨性病變**；骨髓侵犯（lymphoplasmacytic infiltration）
+
+---
+
+## Summary
+
+- AML 是成人急性白血病，染色體易位（t(15;17)→APL 對 ATRA 有反應）是預後關鍵；ALL 是兒童最常見的癌症
+- CML 由費城染色體 BCR-ABL 引起；Imatinib 等 TKIs 使慢性期預後大幅改善
+- 淋巴瘤的鑑別需確認克隆性（IgH/TCR gene rearrangement）；反應性增生保留架構、為多克隆性
+- DLBCL 是最常見的 NHL；FL 由 t(14;18)→BCL2 過度表達引起，是不可根治的惰性淋巴瘤
+- Burkitt lymphoma 是生長最快的腫瘤，t(8;14)(MYC-IgH)；星空現象是形態學特徵
+- Hodgkin lymphoma 的診斷基於 Reed-Sternberg cells（CD15+、CD30+、CD45−）
+- Multiple myeloma 的臨床特徵為 CRAB（高血鈣、腎功能障礙、貧血、骨病變）；骨髓瘤腎病由 Bence Jones proteins 引起
+
+---
+
+## 原書圖片
+
+以下為本章其他原書圖片（依圖號排列）。
+
+{{< fig "13.1" >}}
+{{< fig "13.6" >}}
+{{< fig "13.7" >}}
+{{< fig "13.8" >}}
+{{< fig "13.17" >}}
+{{< fig "13.24" >}}
+{{< fig "13.30" >}}
+{{< fig "13.31" >}}
+{{< fig "13.32" >}}
+{{< fig "13.34" >}}
+{{< fig "13.35" >}}
+{{< fig "13.36" >}}
+{{< fig "13.37" >}}
+{{< fig "13.38" >}}
+{{< fig "13.39" >}}
+{{< fig "13.40" >}}
+{{< fig "13.41" >}}

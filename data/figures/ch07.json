@@ -1,0 +1,190 @@
+{
+ "7.1": {
+  "file": "fig_7_1.webp",
+  "title": "Colonic polyp"
+ },
+ "7.2": {
+  "file": "fig_7_2.webp",
+  "title": "Mixed tumor of the parotid gland"
+ },
+ "7.3": {
+  "file": "fig_7_3.webp",
+  "title": "(A) Gross appearance of an opened cystic teratoma of the ovary"
+ },
+ "7.4": {
+  "file": "fig_7_4.webp",
+  "title": "Leiomyoma of the uterus"
+ },
+ "7.5": {
+  "file": "fig_7_5.webp",
+  "title": "Benign tumor (adenoma) of the thyroid"
+ },
+ "7.8": {
+  "file": "fig_7_8.webp",
+  "title": "Malignant tumor (adenocarcinoma) of the colon"
+ },
+ "7.6": {
+  "file": "fig_7_6.webp",
+  "title": "Well-differentiated squamous cell carcinoma of the skin"
+ },
+ "7.7": {
+  "file": "fig_7_7.webp",
+  "title": "Anaplastic tumor showing cellular and nuclear variation in size and shape"
+ },
+ "7.9": {
+  "file": "fig_7_9.webp",
+  "title": "Pleomorphic tumor of the skeletal muscle (rhabdomyosarcoma)"
+ },
+ "7.10": {
+  "file": "fig_7_10.webp",
+  "title": "(A) Carcinoma in situ"
+ },
+ "7.11": {
+  "file": "fig_7_11.webp",
+  "title": "Fibroadenoma of the breast"
+ },
+ "7.12": {
+  "file": "fig_7_12.webp",
+  "title": "Invasive ductal carcinoma of the breast"
+ },
+ "7.13": {
+  "file": "fig_7_13.webp",
+  "title": "Involvement of omentum by metastatic ovarian carcinoma"
+ },
+ "7.14": {
+  "file": "fig_7_14.webp",
+  "title": "Axillary lymph node with metastatic breast carcinoma"
+ },
+ "7.15": {
+  "file": "fig_7_15.webp",
+  "title": "Cancer metastasis"
+ },
+ "7.16": {
+  "file": "fig_7_16.webp",
+  "title": "Comparison between a benign tumor of the myometrium (leiomyoma)"
+ },
+ "7.17": {
+  "file": "fig_7_17.webp",
+  "title": "Cancer incidence (A) and mortality (B) by site and sex"
+ },
+ "7.18": {
+  "file": "fig_7_18.webp",
+  "title": "Geographic variation in cancer incidence"
+ },
+ "7.19": {
+  "file": "fig_7_19.webp",
+  "title": "Development of a cancer through stepwise acquisition of complementary initiated precursor cells is not known and may vary from tumor to tumor"
+ },
+ "7.20": {
+  "file": "fig_7_20.webp",
+  "title": "Tumor evolution"
+ },
+ "7.21": {
+  "file": "fig_7_21.webp",
+  "title": "Hallmarks of cancer"
+ },
+ "7.22": {
+  "file": "fig_7_22.webp",
+  "title": "Growth factor signaling pathways in cancer"
+ },
+ "7.23": {
+  "file": "fig_7_23.webp",
+  "title": "Chromosomal translocation and associated oncogenes in Burkitt lymphoma and chronic myeloid leukemia"
+ },
+ "7.24": {
+  "file": "fig_7_24.webp",
+  "title": "Amplification of the NMYC gene in human neuroblastomas"
+ },
+ "7.25": {
+  "file": "fig_7_25.webp",
+  "title": "Pathogenesis of retinoblastoma"
+ },
+ "7.26": {
+  "file": "fig_7_26.webp",
+  "title": "The role of RB in regulating the G -S checkpoint of the cell cycle"
+ },
+ "7.27": {
+  "file": "fig_7_27.webp",
+  "title": "The role of p53 in maintaining the integrity of the genome"
+ },
+ "7.28": {
+  "file": "fig_7_28.webp",
+  "title": "The role of adenomatous polyposis coli (APC) in regulating the stability WNT signaling pathway"
+ },
+ "7.29": {
+  "file": "fig_7_29.webp",
+  "title": "Metabolism and cell growth"
+ },
+ "7.30": {
+  "file": "fig_7_30.webp",
+  "title": "Proposed action of the oncometabolite 2-hydroxyglutarate in cancer cells with mutated isocitrate dehydrogenase (mIDH) "
+ },
+ "7.31": {
+  "file": "fig_7_31.webp",
+  "title": "Intrinsic pathway of apoptosis and major mechanisms used by tumor cells to evade cell death"
+ },
+ "7.32": {
+  "file": "fig_7_32.webp",
+  "title": "Escape of cells from senescence and mitotic catastrophe caused by telomerase, leads to shortened telomeres"
+ },
+ "7.33": {
+  "file": "fig_7_33.webp",
+  "title": "Origins of cells with self-renewing capacity in cancer"
+ },
+ "7.34": {
+  "file": "fig_7_34.webp",
+  "title": "The metastatic cascade"
+ },
+ "7.35": {
+  "file": "fig_7_35.webp",
+  "title": "Sequence of events in the invasion of epithelial basement membranes by tumor cells"
+ },
+ "7.36": {
+  "file": "fig_7_36.webp",
+  "title": "Tumor antigens recognized by CD8 T cells"
+ },
+ "7.38": {
+  "file": "fig_7_38.webp",
+  "title": "Mechanisms by which tumors evade the immune system"
+ },
+ "7.39": {
+  "file": "fig_7_39.webp",
+  "title": "Activation of host antitumor immunity by checkpoint inhibitors"
+ },
+ "7.40": {
+  "file": "fig_7_40.webp",
+  "title": "Molecular pathogenesis of acute promyelocytic leukemia (PML) and Polymorphonuclear neutrophil; RA, retinoic acid; RXR, binding partner for normal by the…"
+ },
+ "7.41": {
+  "file": "fig_7_41.webp",
+  "title": "General schema of events in chemical carcinogenesis"
+ },
+ "7.42": {
+  "file": "fig_7_42.webp",
+  "title": "Transforming effects of human papillomavirus (HPV) E6 and E7 proteins"
+ },
+ "7.43": {
+  "file": "fig_7_43.webp",
+  "title": "Pathogenesis of Epstein-Barr virus (EBV) –induced Burkitt lymphoma"
+ },
+ "7.44": {
+  "file": "fig_7_44.webp",
+  "title": "Cytology of cervical smears"
+ },
+ "7.45": {
+  "file": "fig_7_45.webp",
+  "title": "Anticytokeratin immunoperoxidase stain of a tumor of epithelial origin (carcinoma)"
+ },
+ "7.46": {
+  "file": "fig_7_46.webp",
+  "title": "Circos plot showing genetic alterations in a single lung cancer in a male patient"
+ },
+ "7.47": {
+  "file": "fig_7_47.webp",
+  "title": "A paradigm shift: classification of cancer according to therapeutic targets rather than cell of origin and morphology"
+ },
+ "7.48": {
+  "file": "fig_7_48.webp",
+  "title": "Diverse tumor types with a common molecular pathogenesis"
+ }
+}

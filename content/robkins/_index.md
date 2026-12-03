@@ -1,4 +1,3 @@
 ---
-layout: robbins
-title: "Robbins Basic Pathology"
+title: "Robbins & Cotran Pathologic Basis of Disease"
 ---
