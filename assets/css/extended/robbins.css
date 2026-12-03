@@ -1,0 +1,61 @@
+/* Robbins PBoD study site — works with PaperMod light & dark themes */
+:root { --rb-accent: #2563eb; --rb-accent-soft: rgba(37, 99, 235, .12); }
+.dark { --rb-accent: #60a5fa; --rb-accent-soft: rgba(96, 165, 250, .14); }
+
+/* ---------- home ---------- */
+.rb-hero { text-align: center; margin: 1.5rem 0 1.2rem; }
+.rb-hero h1 { font-size: 2rem; line-height: 1.25; }
+.rb-hero h1 small { display: block; font-size: 1rem; font-weight: 500; color: var(--secondary); margin-top: .3rem; }
+.rb-hero p { color: var(--secondary); font-size: .92rem; margin-top: .4rem; }
+
+.rb-search { margin: 0 auto 1.8rem; }
+.rb-search input { width: 100%; padding: .8rem 1rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 10px;
+  background: var(--entry); color: var(--primary); }
+.rb-search input:focus { outline: 2px solid var(--rb-accent); border-color: transparent; }
+#rb-results { display: flex; flex-direction: column; gap: 8px; margin-top: .8rem; }
+.rb-hit { display: block; padding: .7rem .9rem; border: 1px solid var(--border); border-radius: 8px; background: var(--entry); }
+.rb-hit:hover { border-color: var(--rb-accent); }
+.rb-hit-title { font-weight: 600; }
+.rb-hit-title span { font-weight: 400; font-size: .8rem; color: var(--secondary); margin-left: .4rem; }
+.rb-snip { font-size: .85rem; color: var(--secondary); margin-top: .25rem; }
+.rb-snip mark { background: var(--rb-accent-soft); color: var(--primary); border-radius: 3px; padding: 0 2px; }
+.rb-none { color: var(--secondary); text-align: center; }
+
+.rb-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 1rem; }
+.rb-group { background: var(--entry); border: 1px solid var(--border); border-radius: 12px; padding: .9rem 1rem 1rem; }
+.rb-group-title { font-size: 1rem; margin: 0 0 .6rem; padding-bottom: .45rem; border-bottom: 1px solid var(--border); color: var(--rb-accent); }
+.rb-group-title span { font-size: .75rem; color: var(--secondary); font-weight: 400; margin-left: .5rem; }
+.rb-group-list { display: flex; flex-direction: column; gap: 4px; }
+.rb-chapter { display: flex; align-items: center; gap: .7rem; padding: .45rem .55rem; border-radius: 8px; transition: background .15s; }
+.rb-chapter:hover { background: var(--rb-accent-soft); }
+.rb-num { font-weight: 700; color: var(--rb-accent); min-width: 1.8rem; font-variant-numeric: tabular-nums; }
+.rb-names { flex: 1; display: flex; flex-direction: column; line-height: 1.3; }
+.rb-en { font-size: .9rem; }
+.rb-zh { font-size: .78rem; color: var(--secondary); }
+.rb-arrow { color: var(--secondary); }
+
+/* ---------- chapter page ---------- */
+.post-content h2 { border-left: 4px solid var(--rb-accent); padding-left: .7rem; margin-top: 2.2rem; }
+.post-content h3 { color: var(--rb-accent); }
+.post-content table { display: block; overflow-x: auto; font-size: .92rem; }
+.post-content table th { background: var(--rb-accent-soft); }
+.post-content strong { color: var(--primary); }
+
+.book-fig { margin: 1.4rem auto; max-width: 720px; text-align: center; }
+.book-fig img { margin: 0 auto; border-radius: 6px; background: #fff; max-height: 560px; width: auto; cursor: zoom-in; }
+.book-fig figcaption { font-size: .82rem; color: var(--secondary); margin-top: .45rem; line-height: 1.45; text-align: left; }
+.book-fig .fig-num { font-weight: 700; color: var(--rb-accent); margin-right: .25rem; }
+
+.rb-pager { display: grid; grid-template-columns: 1fr auto 1fr; gap: .8rem; align-items: stretch; margin: 2.5rem 0 1rem; }
+.rb-pager a { display: flex; flex-direction: column; padding: .7rem .9rem; border: 1px solid var(--border); border-radius: 10px;
+  background: var(--entry); font-size: .88rem; line-height: 1.35; }
+.rb-pager a:hover { border-color: var(--rb-accent); }
+.rb-pager a span { font-size: .75rem; color: var(--rb-accent); font-weight: 600; }
+.rb-pager a small { color: var(--secondary); }
+.rb-pager .rb-next { text-align: right; }
+.rb-pager .rb-index { justify-content: center; text-align: center; font-weight: 600; }
+@media (max-width: 640px) {
+  .rb-pager { grid-template-columns: 1fr 1fr; }
+  .rb-pager .rb-index { grid-column: 1 / -1; order: -1; }
+  .rb-groups { grid-template-columns: 1fr; }
+}

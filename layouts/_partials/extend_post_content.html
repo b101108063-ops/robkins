@@ -1,0 +1,15 @@
+{{- if eq .Section "robkins" }}
+{{- $all := where site.RegularPages "Section" "robkins" }}
+{{- $cur := int .Params.chapter }}
+<nav class="rb-pager">
+  {{- $p := first 1 (where $all "Params.chapter" (sub $cur 1)) }}
+  {{- range $p }}
+  <a class="rb-prev" href="{{ .RelPermalink }}"><span>‹ 上一章</span>{{ .Title }}<small>{{ .Params.zh_title }}</small></a>
+  {{- else }}<span></span>{{ end }}
+  <a class="rb-index" href="{{ "/" | relURL }}">全書目錄</a>
+  {{- $n := first 1 (where $all "Params.chapter" (add $cur 1)) }}
+  {{- range $n }}
+  <a class="rb-next" href="{{ .RelPermalink }}"><span>下一章 ›</span>{{ .Title }}<small>{{ .Params.zh_title }}</small></a>
+  {{- else }}<span></span>{{ end }}
+</nav>
+{{- end }}

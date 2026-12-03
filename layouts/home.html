@@ -1,0 +1,54 @@
+{{- define "main" }}
+<header class="rb-hero">
+  <h1>Robbins &amp; Cotran<br><small>Pathologic Basis of Disease · 10th Edition</small></h1>
+  <p>Kumar · Abbas · Aster（2020）· 29 章繁體中文精讀筆記，附原書圖片</p>
+</header>
+
+<div class="rb-search">
+  <input id="rb-q" type="search" placeholder="搜尋全書：疾病、基因、名詞（例如 BRAF、zellballen、cherry-red spot）" autocomplete="off">
+  <div id="rb-results"></div>
+</div>
+
+{{ partial "chapter_list.html" . }}
+
+<script>
+(function () {
+  const q = document.getElementById("rb-q"), out = document.getElementById("rb-results");
+  let idx = null;
+  const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
+  async function load() {
+    if (idx) return idx;
+    const r = await fetch("{{ "index.json" | relURL }}");
+    const ta = document.createElement("textarea");
+    const dec = s => { ta.innerHTML = s; return ta.value; };
+    idx = (await r.json()).filter(p => /chapter_\d+/.test(p.permalink))
+      .map(p => { const c = dec(p.content); return {...p, content: c, lc: c.toLowerCase()}; });
+    return idx;
+  }
+  let t;
+  q.addEventListener("input", () => { clearTimeout(t); t = setTimeout(run, 150); });
+  async function run() {
+    const term = q.value.trim().toLowerCase();
+    if (term.length < 2) { out.innerHTML = ""; return; }
+    const data = await load();
+    const hits = [];
+    for (const p of data) {
+      let pos = p.lc.indexOf(term), n = 0, snips = [];
+      while (pos !== -1 && n < 50) {
+        if (snips.length < 3) {
+          const a = Math.max(0, pos - 40), b = Math.min(p.content.length, pos + term.length + 60);
+          snips.push(esc(p.content.slice(a, pos)) + "<mark>" + esc(p.content.slice(pos, pos + term.length)) + "</mark>" + esc(p.content.slice(pos + term.length, b)));
+        }
+        n++; pos = p.lc.indexOf(term, pos + term.length);
+      }
+      if (n || p.title.toLowerCase().includes(term)) hits.push({p, n, snips});
+    }
+    hits.sort((a, b) => b.n - a.n);
+    out.innerHTML = hits.length ? hits.map(h =>
+      `<a class="rb-hit" href="${h.p.permalink}"><div class="rb-hit-title">${esc(h.p.title)} <span>${h.n} 處</span></div>` +
+      h.snips.map(s => `<div class="rb-snip">…${s}…</div>`).join("") + `</a>`).join("")
+      : '<p class="rb-none">找不到相關內容</p>';
+  }
+})();
+</script>
+{{- end }}

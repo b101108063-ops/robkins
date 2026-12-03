@@ -1,0 +1,24 @@
+{{- /* Grouped chapter list for Robbins PBoD 10e. Context: page. */ -}}
+{{- $pages := where site.RegularPages "Section" "robkins" -}}
+<div class="rb-groups">
+  {{- range site.Data.parts }}
+  <section class="rb-group">
+    <h2 class="rb-group-title">{{ .title }}<span>{{ .en }}</span></h2>
+    <div class="rb-group-list">
+      {{- range .chapters }}
+      {{- $n := . }}
+      {{- range first 1 (where $pages "Params.chapter" $n) }}
+      <a class="rb-chapter" href="{{ .RelPermalink }}">
+        <span class="rb-num">{{ printf "%02d" $n }}</span>
+        <span class="rb-names">
+          <span class="rb-en">{{ replaceRE `^Chapter \d+:\s*` "" .Title }}</span>
+          <span class="rb-zh">{{ .Params.zh_title }}</span>
+        </span>
+        <span class="rb-arrow">›</span>
+      </a>
+      {{- end }}
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+</div>

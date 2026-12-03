@@ -1,0 +1,99 @@
+# Robbins & Cotran PBoD 精讀網站 — 進度紀錄
+
+> 新對話接手時請先讀這份檔案。
+
+## 目前狀態（2026-12-03 重整）
+
+- **書本版本**：Robbins & Cotran *Pathologic Basis of Disease*, 10th ed.（Kumar, Abbas, Aster, 2020），共 29 章。
+  原本網站是照 *Robbins Basic Pathology* 10e（24 章）排的，已改為 PBoD 29 章編號。
+- **網址**：`/robkins/robkins/chapter_NN/`（NN = PBoD 章號，兩位數）。
+  注意：舊網址的章號是 Basic 版，重整後同一網址可能對應到不同章節。
+- **首頁**：依 11 個系統分組列出 29 章（分組設定在 `data/parts.yaml`），附全書搜尋（讀取 `index.json`）。
+- **章節頁**：PaperMod 目錄（TOC）、上一章／全書目錄／下一章導覽。
+- **原書圖片**：從章節 PDF 自動裁切 1,087 張圖（`static/images/chNN/fig_N_M.webp`），
+  以 `{{< fig "N.M" >}}` shortcode 插入；圖說取原書圖說第一句（`data/figures/chNN.json`）。
+  - 依圖說關鍵字自動對應到最相關的段落；對不到的放在各章最後的「原書圖片」區。
+  - 自動裁切未抓到的圖：1.9、2.16、3.1、5.18、6.14、7.37、11.35、14.7、17.24、22.16、22.50、24.18、24.30、27.10（多為跨欄或特殊版面，需手動補）。
+
+## 章節對照（Basic 24 章 → PBoD 29 章）
+
+| PBoD | 來源 |
+|---|---|
+| 01–04 | Basic 01–04 |
+| 05 Genetic Disorders | Basic 07 前半（遺傳） |
+| 06 Immune | Basic 05 |
+| 07 Neoplasia | Basic 06 |
+| 08 Infectious | Basic 09 |
+| 09 Environmental & Nutritional | Basic 08 |
+| 10 Infancy & Childhood | Basic 07 後半（兒科） |
+| 11 Blood Vessels / 12 Heart | Basic 10 / 11 |
+| 13 WBC, Lymph Nodes… | Basic 12（白血球、淋巴瘤、漿細胞） |
+| 14 RBC & Bleeding | Basic 12（紅血球、止血） |
+| 15 Lung | Basic 13 |
+| 16 Head & Neck | Basic 15 口腔部分 + **新寫**：全身疾病口腔表現、上呼吸道、耳、頸部、唾液腺補充（Warthin、adenoid cystic、acinic cell） |
+| 17 GI | Basic 15 食道以後 |
+| 18 Liver / 19 Pancreas / 20 Kidney / 21 LUT & Male | Basic 16 / 17 / 14 / 18 |
+| 22 Female Genital / 23 Breast | Basic 19 拆開 |
+| 24 Endocrine / 25 Skin / 26 Bones / 27 Nerve & Muscle / 28 CNS | Basic 20 / 24 / 21 / 22 / 23 |
+| 29 Eye | **新寫**（依 PBoD 原文整理） |
+
+## 已完成的修正
+
+- 簡體字轉繁體（約 360 字，如 动脉→動脈、子宫→子宮、潰瘒→潰瘍）。
+- 修正明顯錯誤：「牛肉過敏」→ 食慾不振、「免疫球蛋LIGHT chain」→ 免疫球蛋白 light chain、「Myitis」→ Myocarditis、XIST「cloaking」→ 包覆（coating）。
+- 修正中文標點旁的粗體（`**…）**中文` 無法顯示的問題）。
+- 移除舊版指向 Basic 圖號的空白 `<figure>` 與「(Fig. 15.5A)」等失效引用。
+- 移除其他網站遺留的 layout（anesthesia、Huppert、Tintinalli 搜尋頁）。
+
+## 待辦：內容涵蓋缺口
+
+既有筆記是依 Basic 版寫的，PBoD 內容多出不少。下表是用原書章首目錄英文標題與筆記自動比對的粗估
+（中文為主的章節會被低估，僅供排序參考）：
+
+| 章 | 原書目錄條目 | 粗估涵蓋率 | 筆記中可能缺少的主題（自動比對，僅供參考） |
+|---|---|---|---|
+| 01 | 13 | ~46% | Proteasomes、Transcription Factors、Growth Factors and Receptors、Extracellular Matrix、Maintaining Cell Populations、Signal Transduction Pathways |
+| 02 | 60 | ~73% | Introduction to Pathology、Stress and Noxious Stimuli、Chemical Agents and Drugs、Oxygen-Derived Free Radicals、Generation of Free Radicals、Removal of Free Radicals、Pathologic Effects of Free Radicals、Disturbance in Calcium Homeostasis、Cholesterol and Cholesterol Esters、Exogenous Pigments、Endogenous Pigments、Patterns of Tissue Necrosis、Chemical (Toxic) Injury、Differentiation … |
+| 03 | 59 | ~69% | Historical Highlights、Changes in Vascular Flow and Caliber、Offending Agent、Deposition、Steps in Scar Formation、Deposition of Connective Tissue、Morphologic Features、Mechanisms、Factors That Influence Tissue Repair、Healing of Skin Wounds、Fibrosis in Parenchymal Organs、Excessive Scarring |
+| 04 | 28 | ~89% | Lymphatic Obstruction、Hyperemia and Congestion、Platelets |
+| 05 | 57 | ~75% | Proteins That Regulate Cell Growth、Autosomes、Other Trisomies、Pseudohermaphroditism、Laboratory Considerations、Fluorescence In Situ Hybridization (FISH)、Cytogenomic Array Technology、Bioinformatics、Future Applications |
+| 06 | 77 | ~66% | The Normal Immune Response、Substances、Display and Recognition of Antigens、Development of Allergies、Cellular Dysfunction、Inflammatory Myopathies、Mixed Connective Tissue Disease、Vasculitides、IgG4-Related Disease、Methods of Increasing Graft Survival、Principles、Role of Susceptibility Genes、Primary Immunodeficiencies、Secondary Immunodeficiencies … |
+| 07 | 56 | ~57% | Benign Tumors、Malignant Tumors、Mixed Tumors、Malignant Neoplasms、Pathways of Spread、The Global Impact of Cancer、Environmental Factors、Conditions、Alterations、Invasion of Extracellular Matrix、Colonization、Antitumor Effector Mechanisms、Epigenetic Changes、Direct-Acting Carcinogens … |
+| 08 | 67 | ~39% | Routes of Entry of Microbes、Host Damage by Microbes、Suppurative (Purulent) Inflammation、Cytopathic-Cytoproliferative Reaction、Chronic Inflammation and Scarring、Acute (Transient) Infections、West Nile Virus Infections、Viral Hemorrhagic Fever、Cytomegalovirus (CMV) Infections、Chlamydial Infections、Chronic Productive Infections、Transforming Viral Infections、Cryptococcosis、Pneumocystis Infections … |
+| 09 | 29 | ~34% | Air Pollution、Outdoor Air Pollution、Indoor Air Pollution、Metals as Environmental Pollutants、Exposures、Effects of Tobacco、Drugs of Abuse、Drug Reactions)、Anticoagulants、Menopausal Hormone Therapy、Oral Contraceptives、Aspirin (Acetylsalicylic Acid)、Opioids and Opiates、Amphetamines and Related Drugs … |
+| 10 | 33 | ~64% | Phenylketonuria、Galactosemia、Cystic Fibrosis (Mucoviscidosis)、Hemangioma、Teratomas、Genetic and Environmental Modifiers、Maternal Abnormalities |
+| 11 | 48 | ~52% | Arteriosclerosis、Vasculitis、Noninfectious Vasculitis、Phlebothrombosis、Lymphangitis and Lymphedema、Immune Complex–Associated Vasculitis、Antineutrophil Cytoplasmic Antibodies、Giant Cell (Temporal) Arteritis、Takayasu Arteritis、Polyarteritis Nodosa (PAN)、Kawasaki Disease、Microscopic Polyangiitis、Granulomatosis With Polyangiitis (GPA)、Churg-Strauss Syndrome … |
+| 12 | 70 | ~41% | Conduction System、Blood Supply、Effects of Aging on the Heart、Left-to-Right Shunts、Atrial Septal Defect、Patent Foramen Ovale、Ventricular Septal Defect、Patent Ductus Arteriosus、Right-to-Left Shunts、Tetralogy of Fallot、Transposition of the Great Arteries、Tricuspid Atresia、Obstructive Lesions、Pulmonary Stenosis and Atresia … |
+| 13 | 58 | ~60% | Leukocytosis、Lymphadenitis、Acute Nonspecific Lymphadenitis、Chronic Nonspecific Lymphadenitis、Hemophagocytic Lymphohistiocytosis、Definitions and Classifications、Marginal Zone Lymphomas、Mycosis Fungoides/Sézary Syndrome、Solitary Osseous Plasmacytoma、Polycythemia Vera、Essential Thrombocytosis、Primary Myelofibrosis、Langerhans Cell Histiocytosis、Splenomegaly … |
+| 14 | 29 | ~83% | Other Forms of Marrow Failure、Polycythemia、Diatheses、Abnormalities |
+| 15 | 76 | ~59% | Congenital Anomalies、Histiocytosis、Pulmonary Embolism and Infarction、Polyangiitis With Granulomatosis、Pneumonias、Complications of Therapies、Streptococcus pneumoniae、Haemophilus influenzae、Moraxella catarrhalis、Pseudomonas aeruginosa、Legionella pneumophila、Mycoplasma pneumoniae、Granulomatous Diseases、Community-Acquired Viral Pneumonia … |
+| 16 | 46 | ~91% | Structures、Caries (Tooth Decay)、Fibrous Proliferative Lesions、Neoplasms |
+| 17 | 101 | ~35% | Gastroschisis、Meckel Diverticulum、Pyloric Stenosis、Hirschsprung Disease、Hypertrophic Gastropathies、Lacerations、Chemical and Infectious Esophagitis、Adenocarcinoma、Complications、Helicobacter pylori Gastritis、Autoimmune Atrophic Gastritis、Uncommon Forms of Gastritis、Dysplasia、Ménétrier Disease … |
+| 18 | 78 | ~60% | Mechanisms of Injury and Repair、Hepatocyte and Parenchymal Responses、Scar Formation and Regression、Bile Formation and Secretion、Hyperbilirubinemia、Hereditary Hyperbilirubinemia、Large Bile Duct Obstruction、Pregnancy、Preeclampsia and Eclampsia、Nodules and Tumors、Benign Neoplasms、Cavernous Hemangioma、Autoimmune Cholangiopathies、Primary Malignant Neoplasms … |
+| 19 | 13 | ~85% | Pancreatoblastoma、Precursors to Pancreatic Cancer |
+| 20 | 86 | ~59% | Structure of the Glomerulus、Hypercellularity、Circulating Immune Complexes、Mediators of Glomerular Injury、Tubular Injury and Interstitial Fibrosis、(Benign Familial Hematuria)、Systemic Diseases、Other Systemic Disorders、Acute Tubular Injury/Necrosis、Infection、Drugs and Toxins、Infection-Associated) Glomerulonephritis、Hypercalcemia and Nephrocalcinosis、Bile Cast Nephropathy … |
+| 21 | 55 | ~44% | Congenital Anomalies、Sclerosing Retroperitoneal Fibrosis、Hypospadias and Epispadias、Benign Tumors and Tumor-Like Conditions、Testis and Epididymis、Gonadoblastoma、Acute and Chronic Cystitis、Special Forms of Cystitis、Benign Enlargement、Benign Prostatic Hyperplasia、Regressive Changes、Atrophy and Decreased Fertility、Other Epithelial Bladder Tumors、Inflammation and Infections … |
+| 22 | 96 | ~26% | Herpes Simplex Virus、Pelvic Inflammatory Disease (PID)、Bartholin Cyst、Benign Exophytic Lesions、Squamous Neoplastic Lesions、Glandular Neoplastic Lesions、Papillary Hidradenoma、Extramammary Paget Disease、Developmental Anomalies、Neoplasms of the Vagina、Embryonal Rhabdomyosarcoma、Inflammations、Acute and Chronic Cervicitis、Endocervical Polyps … |
+| 23 | 34 | ~15% | Disorders of Development、Milk Line Remnants、Accessory Axillary Breast Tissue、Congenital Nipple Inversion、Inflammatory Disorders、Acute Mastitis、Duct Ectasia、Fat Necrosis、Lymphocytic Lobulitis)、Granulomatous Mastitis、Gynecomastia、Incidence and Epidemiology、Risk Factors、Pathogenesis … |
+| 24 | 84 | ~45% | Cretinism、Diffuse Nontoxic (Simple) Goiter、Multinodular Goiter、Medullary Carcinoma、Congenital Anomalies、Pseudohypoparathyroidism、Glucose Homeostasis、Regulation of Insulin Release、Pathogenesis of Type 1 Diabetes、Genetic Susceptibility、Environmental Factors、Mechanisms of β-Cell Destruction、Pathogenesis of Type 2 Diabetes、Genetic Factors … |
+| 25 | 51 | ~43% | Melanocytes、Tumors of the Dermis、Dermatofibrosarcoma Protuberans、Inflammatory Blistering Disorders、Freckle (Ephelis)、Dysplastic Nevi、Fibroepithelial Polyp、Ichthyosis、Benign Epithelial Tumors、Mastocytosis、Maturation、Dermatoses、Adnexal (Appendage) Tumors、Epidermolysis Bullosa and Porphyria … |
+| 26 | 80 | ~51% | Homeostasis and Remodeling、Transcription Factors、Ion Channels, and Transporters)、Degradation of Macromolecules、Mucopolysaccharidoses、Hyperparathyroidism、Renal Osteodystrophy、Paget Disease (Osteitis Deformans)、Fractures、Healing of Fractures、Skeletal Syphilis、Osteoblastoma、Cartilage-Forming Tumors、Crystal-Induced Arthritis … |
+| 27 | 42 | ~67% | Neuronopathies、Malignancy、Neuromuscular Junction、Congenital Myasthenic Syndromes、Disorders Caused by Toxins、Myopathy (IMNM)、Diseases of Lipid or Glycogen Metabolism、Diagnosis of a Hypotonic Infant、Schwannomas、Neurofibromas |
+| 28 | 121 | ~22% | Reactions of Neurons to Injury、Forebrain Anomalies、Posterior Fossa Anomalies、Syringomyelia and Hydromyelia、Skull Fractures、Concussion、Direct Parenchymal Injury、Traumatic Vascular Injury、Sequelae of Brain Trauma、Spinal Cord Injury、Cerebrovascular Disease、Hypoxia and Ischemia、Focal Cerebral Ischemia、Global Cerebral Hypoxia/Ischemia … |
+| 29 | 53 | ~100% | — |
+
+建議優先補：17 GI（先天異常、胃炎分類、腸道腫瘤）、22 女性生殖、23 乳房、28 CNS、11 血管炎、12 先天性心臟病。
+寫法沿用第 16、29 章：中文精簡筆記、英文術語保留、表格整理、各節 Summary。
+
+## 工具（`tools/`）
+
+- `restructure.py`：Basic → PBoD 章節拆分（一次性）。
+- `figures.py <pdf> <章號> <輸出圖檔夾> <輸出json>`：偵測圖說「Figure N.M」與圖形區域，用 pdftoppm 裁切成 WebP。
+- `place_figs.py <content> <figs> <data>`：依關鍵字把圖插入段落，產生 `data/figures/chNN.json`。
+- `fix_bold.py`：把 CommonMark 無法解析的中文粗體改成 `<strong>`。
+- 章節 PDF 來源：使用者電腦 `~/Downloads/Robbins Pathology (2020)_chapters/`（未放進 repo）。
+
+## 建置
+
+- GitHub Actions：push 到 main 自動部署；PR 會跑 `hugo --panicOnWarning` 檢查（找不到圖會失敗）。
+- 本機：`hugo server`（Hugo extended 0.146）。

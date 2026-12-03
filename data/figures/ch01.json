@@ -1,0 +1,90 @@
+{
+ "1.1": {
+  "file": "fig_1_1.webp",
+  "title": "The organization of nuclear DNA"
+ },
+ "1.2": {
+  "file": "fig_1_2.webp",
+  "title": "Histone organization"
+ },
+ "1.3": {
+  "file": "fig_1_3.webp",
+  "title": "Generation of microRNAs (miRNAs) and their mode of action in regulating gene function"
+ },
+ "1.4": {
+  "file": "fig_1_4.webp",
+  "title": "Roles of long noncoding RNAs (lncRNAs)"
+ },
+ "1.5": {
+  "file": "fig_1_5.webp",
+  "title": "Gene editing with clustered regularly interspersed short palindromic repeats (CRISPRs) and the nuclease Cas9"
+ },
+ "1.6": {
+  "file": "fig_1_6.webp",
+  "title": "Basic subcellular constituents of cells"
+ },
+ "1.7": {
+  "file": "fig_1_7.webp",
+  "title": "Plasma membrane organization and asymmetry"
+ },
+ "1.8": {
+  "file": "fig_1_8.webp",
+  "title": "Movement of small molecules and larger structures across membranes"
+ },
+ "1.10": {
+  "file": "fig_1_10.webp",
+  "title": "Intracellular catabolism"
+ },
+ "1.11": {
+  "file": "fig_1_11.webp",
+  "title": "Roles of the mitochondria"
+ },
+ "1.12": {
+  "file": "fig_1_12.webp",
+  "title": "Receptor-mediated signaling"
+ },
+ "1.13": {
+  "file": "fig_1_13.webp",
+  "title": "Interactions of extracellular matrix (ECM) and growth factors to at focal adhesion complexes (protein aggregates that include vinculin, -actinin, messengers…"
+ },
+ "1.14": {
+  "file": "fig_1_14.webp",
+  "title": "Main components of the extracellular matrix (ECM) including collagens, mesenchymal cells (e.g., fibroblasts) interact with ECM via integrins"
+ },
+ "1.15": {
+  "file": "fig_1_15.webp",
+  "title": "Extracellular matrix (ECM) components"
+ },
+ "1.16": {
+  "file": "fig_1_16.webp",
+  "title": "Collagen biosynthetic pathway"
+ },
+ "1.17": {
+  "file": "fig_1_17.webp",
+  "title": "Cell and extracellular matrix (ECM) interactions: adhesive glycoproteins dimer, with several distinct domains that allow binding to ECM and to integrins,…"
+ },
+ "1.18": {
+  "file": "fig_1_18.webp",
+  "title": "Cell cycle landmarks"
+ },
+ "1.19": {
+  "file": "fig_1_19.webp",
+  "title": "Role of cyclins, cyclin-dependent kinases (CDKs) and CDK inhibitors phases of the cell cycle during which specific cyclin-CDK complexes are active"
+ },
+ "1.20": {
+  "file": "fig_1_20.webp",
+  "title": "Mechanisms regulating cell populations"
+ },
+ "1.21": {
+  "file": "fig_1_21.webp",
+  "title": "Embryonal stem (ES) cells"
+ },
+ "1.22": {
+  "file": "fig_1_22.webp",
+  "title": "Stem cell niches in various tissues"
+ },
+ "1.23": {
+  "file": "fig_1_23.webp",
+  "title": "Induced pluripotent stem (iPS) cells"
+ }
+}
