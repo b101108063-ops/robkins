@@ -2,7 +2,7 @@
 
 這些圖片目前放在各章最後的「原書圖片」區，因為筆記還沒有對應段落。補寫該主題後，把 `{{< fig "N.M" >}}` 移到新段落即可。
 
-共 159 張（2026-12-08）。
+共 146 張（2026-12-08，ch17 結腸息肉與腫瘤補寫後）。
 
 | 章 | 圖號 | 原書圖說 |
 |---|---|---|
@@ -89,19 +89,6 @@
 | 17 | 17.31 | Whipple disease and mycobacterial infection |
 | 17 | 17.32 | Infectious enteritis |
 | 17 | 17.40 | Sigmoid diverticular disease |
-| 17 | 17.41 | Hyperplastic polyp |
-| 17 | 17.43 | Juvenile polyposis |
-| 17 | 17.44 | Peutz-Jeghers polyp |
-| 17 | 17.45 | Colonic adenomas |
-| 17 | 17.46 | Histologic appearance of colonic adenomas |
-| 17 | 17.47 | Adenoma with carcinoma |
-| 17 | 17.48 | Familial adenomatous polyposis |
-| 17 | 17.49 | Morphologic and molecular changes in the adenoma-carcinoma sequence |
-| 17 | 17.50 | Morphologic and molecular changes in the mismatch repair pathway microsatellite  |
-| 17 | 17.51 | Colorectal carcinoma |
-| 17 | 17.52 | Histologic appearance of colorectal carcinoma |
-| 17 | 17.53 | Metastatic colorectal carcinoma |
-| 17 | 17.54 | Anal tumors |
 | 18 | 18.32 | Hepatolithiasis |
 | 18 | 18.37 | Von Meyenburg complex (bile duct hamartoma) |
 | 18 | 18.39 | Congenital hepatic fibrosis |
