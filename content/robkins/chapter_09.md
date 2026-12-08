@@ -14,9 +14,7 @@ TocOpen: false
 
 ---
 
-## Environmental Diseases（環境疾病）
-
-### Environmental Health, Climate Change, and Pollution（環境健康、氣候變遷與汙染）
+## Climate Change, Toxicity, and Environmental Pollution（氣候變遷、毒性與環境汙染）
 
 - **氣候變遷**：大氣中**二氧化碳**等溫室氣體上升（主要來自化石燃料）→ 全球均溫上升；健康影響包括**熱傷害**、心肺疾病惡化（熱浪、空汙、野火）、**病媒傳染病擴散**（瘧疾、登革熱）、水災與乾旱帶來的腸道感染與營養不良
 
@@ -37,11 +35,119 @@ TocOpen: false
   - **室外**：**臭氧**（刺激呼吸道，氣喘惡化）、**二氧化氮與二氧化硫**、**懸浮微粒**（PM2.5 可深入肺泡，增加心肺疾病死亡）、一氧化碳
   - **室內**：**一氧化碳**（與血紅素結合力約為氧的 200 倍，組織缺氧；皮膚**櫻桃紅**）、燃料煙霧、**氡氣**（肺癌）、二手菸、甲醛、黴菌
 
-### Physical Injuries
+### Metals as Environmental Pollutants（金屬汙染）
+
+| 金屬 | 常見暴露來源 | 主要毒性表現 |
+|------|------------|------------|
+| **鉛（Lead）** | 舊式油漆、含鉛水管、工業職業、傳統藥物、化妝品 | **神經毒性**：兒童智力受損（血腦屏障發育未完善）、成人腕垂足垂（周邊運動神經病變）；**血液系統**：干擾δ-ALA脫水酶與亞鐵螯合酶 → 小球性低色素性貧血（basophilic stippling RBC）；**胃腸道**：腹絞痛（lead colic）；**腎臟**：間質性腎炎 |
+| **汞（Mercury）** | 魚類（methylmercury）、工業（elemental/inorganic mercury） | **Elemental mercury（吸入）**：神經精神症狀（顫抖、齒齦炎、失眠、記憶力減退、腎病）；**Methylmercury（攝入）**：中樞神經系統退化（感覺異常、共濟失調、構音障礙、失明——Minamata disease）；中樞神經系統為主要靶器官 |
+| **砷（Arsenic）** | 農藥（含砷殺蟲劑）、污染水源、某些傳統藥物 | **急性**：嚴重胃腸道炎症（嘔吐、腹瀉、米湯樣便）、心臟毒性、意識障礙；**慢性**：**Mee lines**（指甲白色橫紋）、**Raindrop pigmentation**（雨滴狀色素沉著）、末梢神經病變（感覺異常、無力）、增加皮膚癌與肺癌風險 |
+| **鎘（Cadmium）** | 工業（電鍍、焊接）、吸菸、食物（污染土壤種植的作物） | **腎臟**：近端腎小管損傷（Fanconi 症候群——aminoaciduria、glycosuria、phosphaturia、骨質軟化）；**肺臟**：吸入性肺炎、肺癌；**骨骼**：軟骨病與骨質疏鬆（itai-itai disease） |
+
+{{< fig "9.4" >}}
+{{< fig "9.5" >}}
+{{< fig "9.6" >}}
+
+---
+
+## Occupational Health Risks: Industrial and Agricultural Exposures（職業與農業暴露）
+
+- **有機溶劑**（benzene、氯仿、四氯化碳）：中樞抑制、肝腎毒性；**benzene** 造成**再生不良性貧血**與 **AML**
+- **多環芳香烴**：煤焦油、煙囪工人（陰囊鱗狀細胞癌）、燃燒；肺癌與膀胱癌
+- **有機氯**（DDT、戴奧辛、PCBs）：脂溶性、長期累積；內分泌干擾；戴奧辛造成**氯痤瘡**（台灣多氯聯苯米糠油事件）
+- **有機磷農藥**：抑制**乙醯膽鹼酯酶** → 膽鹼過度（流涎、流淚、尿失禁、腹瀉、縮瞳、支氣管分泌、心搏過緩、肌肉顫動與無力）；以 **atropine** 與 **pralidoxime** 治療；<strong>巴拉刈（paraquat）</strong>中毒造成肺纖維化
+- **氯乙烯**：肝**血管肉瘤**；**砷**：皮膚癌、肺癌、肝血管肉瘤；**石綿**：間皮瘤與肺癌；**芳香胺**：膀胱癌；**鉻、鎳**：肺癌
+- **粉塵**：塵肺症（見第 15 章）
+
+---
+
+## Effects of Tobacco（吸菸）
+
+- **全球最主要的可預防死因**；吸菸者平均壽命比不吸菸者短約 10 年，戒菸可逐步縮小差距
+- 菸草煙霧含數千種化學物質：**尼古丁**（成癮）、**多環芳香烴**（如 benzo[a]pyrene）與**亞硝胺**（致癌）、一氧化碳、刺激物
+- **肺癌風險與吸菸量（pack-years）成正比**，戒菸後下降但不會回到不吸菸者水準
+
+{{< fig "9.7" >}}
+{{< fig "9.8" >}}
+
+- **與吸菸因果相關的疾病**：
+  - **癌症**：肺、口腔、咽喉、食道、胰臟、膀胱、腎臟、子宮頸、胃、急性骨髓性白血病
+  - **心血管**：粥狀硬化、冠狀動脈疾病、主動脈瘤、周邊血管疾病、中風
+  - **呼吸道**：**COPD**（肺氣腫、慢性支氣管炎）、氣喘惡化
+  - **懷孕**：流產、早產、**胎兒生長遲滯**、嬰兒猝死症
+  - **二手菸**同樣增加肺癌與心血管疾病風險
+- 協同作用：吸菸與**石綿**（肺癌）、**酒精**（口腔、喉、食道癌）的致癌作用相乘
+
+{{< fig "9.10" >}}
+
+---
+
+## Effects of Alcohol（酒精）
+
+**急性效應：**
+- CNS 抑制：增加 GABA_A receptor 的抑制性氯離子通道開放；減少 glutamatergic NMDA receptor 的興奮性傳導
+- 肝臟：脂肪變性（fatty change）——最早的可逆性變化；乙醛（acetaldehyde）干擾脂肪代謝導致脂肪堆積
+
+**慢性效應：**
+- **酒精性肝病三部曲：** 脂肪肝（fatty liver）→ 酒精性肝炎（alcoholic hepatitis，特徵為 Mallory-Denk bodies 與 neutrophilic infiltration）→ 酒精性肝硬化（alcoholic cirrhosis，small-nodular cirrhosis）
+- **酒精性心肌病變（Alcoholic cardiomyopathy）**：長期大量攝取乙醇直接心肌毒性 → 擴張性心肌病變（dilated cardiomyopathy）→ 鬱血性心衰竭
+- **Wernicke-Korsakoff 症候群**：見前述維生素 B1 缺乏章節
+- **周邊神經病變**：軸突退化、脫髓鞘
+- 胎兒酒精效應（FAE）與胎兒酒精症候群（FAS）：見 Chapter 7
+
+{{< fig "9.9" >}}
+{{< fig "9.11" >}}
+
+---
+
+## Injury by Therapeutic Drugs and Drugs of Abuse（治療性藥物與成癮藥物傷害）
+
+{{< fig "9.12" >}}
+
+### Injury by Therapeutic Drugs（治療性藥物的不良反應）
+
+- **Menopausal hormone therapy（停經後荷爾蒙治療）**：合併雌激素與黃體素增加**乳癌**、**靜脈血栓**、中風風險；單用雌激素（有子宮者）增加**子宮內膜癌**
+- **Oral contraceptives（口服避孕藥）**：**靜脈血栓與肺栓塞**（吸菸、35 歲以上、遺傳性血栓傾向者風險更高）、高血壓、**肝細胞腺瘤**；降低**卵巢癌與子宮內膜癌**
+- **Anabolic steroids（合成類固醇）**：睪丸萎縮、男性女乳症、女性男性化、**膽汁淤積**、**紫斑肝**、肝細胞腺瘤與 HCC、心肌病變
+- **Anticoagulants**：出血（含腦出血）；warfarin 致畸胎與皮膚壞死
+- **Chemotherapy**：骨髓抑制、致癌（續發性白血病）、器官毒性（doxorubicin 心毒性、bleomycin 肺纖維化、cyclophosphamide 出血性膀胱炎、cisplatin 腎毒性）
+- **Aspirin**：消化性潰瘍與出血、**Reye syndrome**（兒童病毒感染時使用 → 微泡性脂肪肝與腦病變）、過量造成呼吸性鹼中毒加代謝性酸中毒
+
+### Acetaminophen Toxicity（Acetaminophen 中毒）
+
+**代謝路徑：** 正常時，acetaminophen 約 60% 經由 **UDP-glucuronyl transferase（UGT）** 與 **sulfate conjugation** 代謝為無毒產物；約 5% 以原型經腎臟排泄。
+
+**毒性機制：**
+- 過量時：sulfate conjugation 途徑飽和 → 更多 acetaminophen 經 **CYP2E1** 氧化途徑代謝
+- CYP2E1 將 acetaminophen 轉化為 **NAPQI（n-acetyl-p-benzoquinone imine）**——具有高度反應活性的親電子物質
+- NAPQI 應被 **glutathione（GSH）** 結合解毒；GSH 耗盡後，NAPQI 與肝細胞內蛋白質的親核基團（cysteine、lysine）發生共價結合
+- 蛋白質結合導致**中央靜脈區（Zone III））肝細胞**壞死（NAPQI 在該區域 CYP2E1 活性最高）
+- 嚴重中毒：急性肝衰竭（凝血功能障礙、腦病變）
+
+**治療：** **N-acetylcysteine（NAC）**——補充 glutathione 前驅物，補充耗盡的 GSH。
+
+{{< fig "9.13" >}}
+
+### Injury by Nontherapeutic Agents（成癮藥物）
+
+- **Cocaine（古柯鹼）**：
+  - 阻斷中樞與周邊神經末梢對 **dopamine 與 norepinephrine 的再回收** → 突觸間神經傳導物質增加
+  - 交感神經過度活化：**高血壓、心搏過速、冠狀動脈痙攣**（年輕人心肌梗塞）、致命性心律不整、中風、癲癇、高體溫
+  - 懷孕：胎盤血流減少、胎盤早期剝離
+  - 鼻吸者**鼻中膈穿孔**
+- **Opioids（鴉片類，heroin、fentanyl 等）**：**呼吸抑制**是主要死因；針孔與共用針具帶來感染（皮膚膿瘍、**右側感染性心內膜炎**、HIV、B／C 型肝炎）；肺水腫、腎病變；**naloxone** 可逆轉中毒
+- **Amphetamines 與 methamphetamine**：作用類似 cocaine（增加 dopamine 釋放），可致暴力行為、心血管事件與嚴重**牙齒損壞**；MDMA 可致高體溫與低血鈉
+- **Marijuana（大麻）**：THC 作用於 cannabinoid 受體；短期影響知覺與協調；長期吸入可造成呼吸道症狀
+
+{{< fig "9.14" >}}
+
+---
+
+## Injury by Physical Agents（物理性傷害）
 
 創傷是暴力死亡最主要的原因。法醫病理學評估創傷時，須確定傷口的類型、方向與深度，並重建事件的經過。
 
-#### 創傷（Trauma）
+### Mechanical Trauma（機械性創傷）
 
 **傷口類型：**
 
@@ -53,7 +159,7 @@ TocOpen: false
 
 **影響創傷嚴重度的因素：** 撞擊物的大小與形狀、撞擊速度與力道、身體受撞擊部位。
 
-#### 燒傷（Burns）
+### Thermal Injury: Burns（燒傷）
 
 燒傷的分類同時考慮燒傷**深度**與**面積**（Total Body Surface Area，TBSA）。
 
@@ -75,7 +181,7 @@ TocOpen: false
 - **高代謝狀態**：燒傷面積 >40% TBSA 時，代謝率可增加達 2 倍，持續分解肌肉與脂肪儲備
 - **呼吸窘迫**：吸入性損傷導致氣道水腫、bronchospasm、ARDS
 
-#### 熱與冷傷害、電傷害
+### Hyperthermia, Hypothermia, and Electrical Injury（熱、冷與電傷害）
 
 - **Hyperthermia（高溫傷害）**：
   - **熱痙攣**：運動中大量流汗、電解質流失
@@ -85,7 +191,7 @@ TocOpen: false
 - **Hypothermia（低溫傷害）**：體溫 <35°C；意識模糊、心搏過緩、心房顫動；局部凍傷——直接冰晶形成與**血管收縮、血管通透性增加**造成缺血與壞疽
 - **Electrical injury（電傷害）**：**燒傷**（入口與出口）與**心室顫動**、呼吸中樞麻痺；交流電造成肌肉強直使人無法放手，傷害較大；組織電阻越低（濕潤皮膚）通過的電流越大
 
-#### 輻射損傷（Radiation Injury）
+### Injury Produced by Ionizing Radiation（游離輻射傷害）
 
 **游離輻射對細胞的效應** 取決於以下因素：總劑量、劑量率、暴露時間長短與次數、細胞固有敏感性。
 
@@ -119,9 +225,10 @@ TocOpen: false
 {{< fig "9.20" >}}
 
 ---
+
 ## Nutritional Diseases（營養疾病）
 
-### Malnutrition（營養不良）
+### Severe Acute Malnutrition, Anorexia Nervosa, and Bulimia（嚴重營養不良與飲食疾患）
 
 - **Severe acute malnutrition（嚴重急性營養不良，舊稱 protein-energy malnutrition）**：開發中國家兒童常見，也見於住院、慢性病與老年人
   - **Marasmus（消瘦症）**：**熱量與蛋白質都嚴重不足** → 肌肉與皮下脂肪大量消耗（身體動用自身蛋白與脂肪）；體重低於標準 60% 以下；頭相對大、「**皮包骨**」；**血清白蛋白多正常**、**無水腫**
@@ -136,35 +243,7 @@ TocOpen: false
 {{< fig "9.21" >}}
 {{< fig "9.22" >}}
 
-### 肥胖（Obesity）
-
-**定義：** BMI ≥ 30 kg/m²（BMI = 體重 kg / 身高 m²）。男性腰圍 >102 cm、女性 >88 cm 為腹部肥胖標準。
-
-**發病機制：**
-- 核心：攝取熱量持續超過消耗熱量
-- **脂肪組織的功能失調**：肥胖時脂肪細胞釋放過量游離脂肪酸（FFA）與失調的 adipokines
-  - **Leptin（瘦素）**：由 adipocyte 分泌，作用於下視丘抑制食慾；肥胖者多有 leptin 阻抗（leptin resistance）
-  - **Adiponectin（脂聯素）**：胰島素敏感化、抗炎、抗 atherosclerosis；肥胖時分泌減少
-  - **TNF-α、IL-6**：由肥胖脂肪組織的巨噬細胞分泌，造成慢性 low-grade inflammation 與胰島素抗性
-- **胰島素抗性（Insulin resistance）**：是肥胖相關代謝異常的核心：脂肪組織釋出 FFA 干擾胰島素訊號傳導；導致肌肉與肝臟對胰島素反應減弱
-
-**肥胖的病理學：**
-- 脂肪細胞數目增加（**hyperplasia**）與每個細胞脂肪含量增加（**hypertrophy**）
-- 脂肪組織的慢性 low-grade inflammation：活化的巨噬細胞（M1 型）浸潤，環繞壞死的 adipocyte 形成 crown-like structures (CLS)
-- 脂肪組織擴張超過血液供應 → 局部缺氧 → 促纖維化與炎症基因活化
-
-**肥胖相關疾病：**
-
-| 疾病 | 致病機制 |
-|------|---------|
-| **Type 2 diabetes** | 胰島素抗性 → β-cell 功能衰竭 → 高血糖 |
-| **Atherosclerosis / CAD** | 血脂異常（高 TG、小而密 LDL↑、HDL↓）、chronic inflammation、血壓升高 |
-| **高血壓** | 交感神經活化、RAAS 激活、內皮功能障礙、鈉再吸收增加 |
-| **NAFLD / NASH** | 肝臟脂肪沉積（脂肪變性）→ 脂肪性肝炎 → 纖維化/肝硬化 |
-| **睡眠呼吸中止** | 頸部與氣道周圍脂肪堆積 → 上呼吸道阻塞 |
-| **惡性腫瘤** | 多種癌症風險增加（endometrial、breast、colon、kidney 等）；與胰島素、IGF-1、性激素、慢性炎症相關 |
-
-### 維生素缺乏症
+### Vitamin Deficiencies（維生素缺乏）
 
 {{< fig "9.23" >}}
 {{< fig "9.28" >}}
@@ -250,7 +329,7 @@ Wernicke-Korsakoff 症候群最常見於慢性酒精中毒者（因酒精減少 
 
 **維生素過量**：**vitamin A** 過量造成顱內壓上升、肝毒性與**致畸胎**（isotretinoin）；**vitamin D** 過量造成高血鈣與轉移性鈣化。
 
-### 礦物質缺乏
+### Mineral Deficiencies（礦物質缺乏）
 
 #### 碘缺乏
 
@@ -262,110 +341,36 @@ Wernicke-Korsakoff 症候群最常見於慢性酒精中毒者（因酒精減少 
 
 見第 14 章——缺鐵性貧血；**全球最常見的營養缺乏**。
 
----
-## Toxic Disorders（中毒疾病）
+### Obesity（肥胖）
 
-### 藥物毒性
+**定義：** BMI ≥ 30 kg/m²（BMI = 體重 kg / 身高 m²）。男性腰圍 >102 cm、女性 >88 cm 為腹部肥胖標準。
 
-{{< fig "9.12" >}}
+**發病機制：**
+- 核心：攝取熱量持續超過消耗熱量
+- **脂肪組織的功能失調**：肥胖時脂肪細胞釋放過量游離脂肪酸（FFA）與失調的 adipokines
+  - **Leptin（瘦素）**：由 adipocyte 分泌，作用於下視丘抑制食慾；肥胖者多有 leptin 阻抗（leptin resistance）
+  - **Adiponectin（脂聯素）**：胰島素敏感化、抗炎、抗 atherosclerosis；肥胖時分泌減少
+  - **TNF-α、IL-6**：由肥胖脂肪組織的巨噬細胞分泌，造成慢性 low-grade inflammation 與胰島素抗性
+- **胰島素抗性（Insulin resistance）**：是肥胖相關代謝異常的核心：脂肪組織釋出 FFA 干擾胰島素訊號傳導；導致肌肉與肝臟對胰島素反應減弱
 
-#### 治療性藥物的不良反應
+**肥胖的病理學：**
+- 脂肪細胞數目增加（**hyperplasia**）與每個細胞脂肪含量增加（**hypertrophy**）
+- 脂肪組織的慢性 low-grade inflammation：活化的巨噬細胞（M1 型）浸潤，環繞壞死的 adipocyte 形成 crown-like structures (CLS)
+- 脂肪組織擴張超過血液供應 → 局部缺氧 → 促纖維化與炎症基因活化
 
-- **Menopausal hormone therapy（停經後荷爾蒙治療）**：合併雌激素與黃體素增加**乳癌**、**靜脈血栓**、中風風險；單用雌激素（有子宮者）增加**子宮內膜癌**
-- **Oral contraceptives（口服避孕藥）**：**靜脈血栓與肺栓塞**（吸菸、35 歲以上、遺傳性血栓傾向者風險更高）、高血壓、**肝細胞腺瘤**；降低**卵巢癌與子宮內膜癌**
-- **Anabolic steroids（合成類固醇）**：睪丸萎縮、男性女乳症、女性男性化、**膽汁淤積**、**紫斑肝**、肝細胞腺瘤與 HCC、心肌病變
-- **Anticoagulants**：出血（含腦出血）；warfarin 致畸胎與皮膚壞死
-- **Chemotherapy**：骨髓抑制、致癌（續發性白血病）、器官毒性（doxorubicin 心毒性、bleomycin 肺纖維化、cyclophosphamide 出血性膀胱炎、cisplatin 腎毒性）
-- **Aspirin**：消化性潰瘍與出血、**Reye syndrome**（兒童病毒感染時使用 → 微泡性脂肪肝與腦病變）、過量造成呼吸性鹼中毒加代謝性酸中毒
+**肥胖相關疾病：**
 
-#### Acetaminophen 中毒
-
-**代謝路徑：** 正常時，acetaminophen 約 60% 經由 **UDP-glucuronyl transferase（UGT）** 與 **sulfate conjugation** 代謝為無毒產物；約 5% 以原型經腎臟排泄。
-
-**毒性機制：**
-- 過量時：sulfate conjugation 途徑飽和 → 更多 acetaminophen 經 **CYP2E1** 氧化途徑代謝
-- CYP2E1 將 acetaminophen 轉化為 **NAPQI（n-acetyl-p-benzoquinone imine）**——具有高度反應活性的親電子物質
-- NAPQI 應被 **glutathione（GSH）** 結合解毒；GSH 耗盡後，NAPQI 與肝細胞內蛋白質的親核基團（cysteine、lysine）發生共價結合
-- 蛋白質結合導致**中央靜脈區（Zone III））肝細胞**壞死（NAPQI 在該區域 CYP2E1 活性最高）
-- 嚴重中毒：急性肝衰竭（凝血功能障礙、腦病變）
-
-**治療：** **N-acetylcysteine（NAC）**——補充 glutathione 前驅物，補充耗盡的 GSH。
-
-{{< fig "9.13" >}}
-
-#### 酒精（Ethanol）毒性
-
-**急性效應：**
-- CNS 抑制：增加 GABA_A receptor 的抑制性氯離子通道開放；減少 glutamatergic NMDA receptor 的興奮性傳導
-- 肝臟：脂肪變性（fatty change）——最早的可逆性變化；乙醛（acetaldehyde）干擾脂肪代謝導致脂肪堆積
-
-**慢性效應：**
-- **酒精性肝病三部曲：** 脂肪肝（fatty liver）→ 酒精性肝炎（alcoholic hepatitis，特徵為 Mallory-Denk bodies 與 neutrophilic infiltration）→ 酒精性肝硬化（alcoholic cirrhosis，small-nodular cirrhosis）
-- **酒精性心肌病變（Alcoholic cardiomyopathy）**：長期大量攝取乙醇直接心肌毒性 → 擴張性心肌病變（dilated cardiomyopathy）→ 鬱血性心衰竭
-- **Wernicke-Korsakoff 症候群**：見前述維生素 B1 缺乏章節
-- **周邊神經病變**：軸突退化、脫髓鞘
-- 胎兒酒精效應（FAE）與胎兒酒精症候群（FAS）：見 Chapter 7
-
-{{< fig "9.9" >}}
-{{< fig "9.11" >}}
-
-### 環境與職業毒素
-
-#### 重金屬中毒
-
-| 金屬 | 常見暴露來源 | 主要毒性表現 |
-|------|------------|------------|
-| **鉛（Lead）** | 舊式油漆、含鉛水管、工業職業、傳統藥物、化妝品 | **神經毒性**：兒童智力受損（血腦屏障發育未完善）、成人腕垂足垂（周邊運動神經病變）；**血液系統**：干擾δ-ALA脫水酶與亞鐵螯合酶 → 小球性低色素性貧血（basophilic stippling RBC）；**胃腸道**：腹絞痛（lead colic）；**腎臟**：間質性腎炎 |
-| **汞（Mercury）** | 魚類（methylmercury）、工業（elemental/inorganic mercury） | **Elemental mercury（吸入）**：神經精神症狀（顫抖、齒齦炎、失眠、記憶力減退、腎病）；**Methylmercury（攝入）**：中樞神經系統退化（感覺異常、共濟失調、構音障礙、失明——Minamata disease）；中樞神經系統為主要靶器官 |
-| **砷（Arsenic）** | 農藥（含砷殺蟲劑）、污染水源、某些傳統藥物 | **急性**：嚴重胃腸道炎症（嘔吐、腹瀉、米湯樣便）、心臟毒性、意識障礙；**慢性**：**Mee lines**（指甲白色橫紋）、**Raindrop pigmentation**（雨滴狀色素沉著）、末梢神經病變（感覺異常、無力）、增加皮膚癌與肺癌風險 |
-| **鎘（Cadmium）** | 工業（電鍍、焊接）、吸菸、食物（污染土壤種植的作物） | **腎臟**：近端腎小管損傷（Fanconi 症候群——aminoaciduria、glycosuria、phosphaturia、骨質軟化）；**肺臟**：吸入性肺炎、肺癌；**骨骼**：軟骨病與骨質疏鬆（itai-itai disease） |
-
-{{< fig "9.4" >}}
-{{< fig "9.5" >}}
-{{< fig "9.6" >}}
-
-#### 職業與農業暴露
-
-- **有機溶劑**（benzene、氯仿、四氯化碳）：中樞抑制、肝腎毒性；**benzene** 造成**再生不良性貧血**與 **AML**
-- **多環芳香烴**：煤焦油、煙囪工人（陰囊鱗狀細胞癌）、燃燒；肺癌與膀胱癌
-- **有機氯**（DDT、戴奧辛、PCBs）：脂溶性、長期累積；內分泌干擾；戴奧辛造成**氯痤瘡**（台灣多氯聯苯米糠油事件）
-- **有機磷農藥**：抑制**乙醯膽鹼酯酶** → 膽鹼過度（流涎、流淚、尿失禁、腹瀉、縮瞳、支氣管分泌、心搏過緩、肌肉顫動與無力）；以 **atropine** 與 **pralidoxime** 治療；<strong>巴拉刈（paraquat）</strong>中毒造成肺纖維化
-- **氯乙烯**：肝**血管肉瘤**；**砷**：皮膚癌、肺癌、肝血管肉瘤；**石綿**：間皮瘤與肺癌；**芳香胺**：膀胱癌；**鉻、鎳**：肺癌
-- **粉塵**：塵肺症（見第 15 章）
-
-### 吸菸（Tobacco）
-
-- **全球最主要的可預防死因**；吸菸者平均壽命比不吸菸者短約 10 年，戒菸可逐步縮小差距
-- 菸草煙霧含數千種化學物質：**尼古丁**（成癮）、**多環芳香烴**（如 benzo[a]pyrene）與**亞硝胺**（致癌）、一氧化碳、刺激物
-- **肺癌風險與吸菸量（pack-years）成正比**，戒菸後下降但不會回到不吸菸者水準
-
-{{< fig "9.7" >}}
-{{< fig "9.8" >}}
-
-- **與吸菸因果相關的疾病**：
-  - **癌症**：肺、口腔、咽喉、食道、胰臟、膀胱、腎臟、子宮頸、胃、急性骨髓性白血病
-  - **心血管**：粥狀硬化、冠狀動脈疾病、主動脈瘤、周邊血管疾病、中風
-  - **呼吸道**：**COPD**（肺氣腫、慢性支氣管炎）、氣喘惡化
-  - **懷孕**：流產、早產、**胎兒生長遲滯**、嬰兒猝死症
-  - **二手菸**同樣增加肺癌與心血管疾病風險
-- 協同作用：吸菸與**石綿**（肺癌）、**酒精**（口腔、喉、食道癌）的致癌作用相乘
-
-{{< fig "9.10" >}}
-
-### 成癮藥物（Drugs of Abuse）
-
-- **Cocaine（古柯鹼）**：
-  - 阻斷中樞與周邊神經末梢對 **dopamine 與 norepinephrine 的再回收** → 突觸間神經傳導物質增加
-  - 交感神經過度活化：**高血壓、心搏過速、冠狀動脈痙攣**（年輕人心肌梗塞）、致命性心律不整、中風、癲癇、高體溫
-  - 懷孕：胎盤血流減少、胎盤早期剝離
-  - 鼻吸者**鼻中膈穿孔**
-- **Opioids（鴉片類，heroin、fentanyl 等）**：**呼吸抑制**是主要死因；針孔與共用針具帶來感染（皮膚膿瘍、**右側感染性心內膜炎**、HIV、B／C 型肝炎）；肺水腫、腎病變；**naloxone** 可逆轉中毒
-- **Amphetamines 與 methamphetamine**：作用類似 cocaine（增加 dopamine 釋放），可致暴力行為、心血管事件與嚴重**牙齒損壞**；MDMA 可致高體溫與低血鈉
-- **Marijuana（大麻）**：THC 作用於 cannabinoid 受體；短期影響知覺與協調；長期吸入可造成呼吸道症狀
-
-{{< fig "9.14" >}}
+| 疾病 | 致病機制 |
+|------|---------|
+| **Type 2 diabetes** | 胰島素抗性 → β-cell 功能衰竭 → 高血糖 |
+| **Atherosclerosis / CAD** | 血脂異常（高 TG、小而密 LDL↑、HDL↓）、chronic inflammation、血壓升高 |
+| **高血壓** | 交感神經活化、RAAS 激活、內皮功能障礙、鈉再吸收增加 |
+| **NAFLD / NASH** | 肝臟脂肪沉積（脂肪變性）→ 脂肪性肝炎 → 纖維化/肝硬化 |
+| **睡眠呼吸中止** | 頸部與氣道周圍脂肪堆積 → 上呼吸道阻塞 |
+| **惡性腫瘤** | 多種癌症風險增加（endometrial、breast、colon、kidney 等）；與胰島素、IGF-1、性激素、慢性炎症相關 |
 
 ---
+
 ## Summary
 
 - 創傷的病理學評估包括傷口類型與槍彈路徑重建；切割傷邊緣整齊而撕裂傷邊緣不規則；槍傷入口傷口通常較出口傷口小且邊緣磨損
