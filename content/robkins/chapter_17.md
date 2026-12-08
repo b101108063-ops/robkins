@@ -352,10 +352,6 @@ TocOpen: false
   - **Intussusception（腸套疊）**：近端腸段套入遠端；**2 歲以下嬰幼兒腸阻塞最常見的原因**（多無明確病灶，可能與病毒感染後 Peyer patch 增大相關）；**成人**多有**腫瘤**當作牽引點；典型表現為陣發性腹痛、「**草莓果醬便**」、可觸及香腸狀腫塊；兒童可用**空氣或顯影劑灌腸**復位
 - 其他：腫瘤、梗塞、**麻痺性腸阻塞**（術後、電解質異常）
 
----
-
-## Vascular Disorders of Bowel（腸道血管疾病）
-
 ### Ischemic Bowel Disease（缺血性腸病）
 
 - 依阻塞程度：**透壁性梗塞**（大血管急性阻塞）、**黏膜或黏膜壁梗塞**（灌流不足）
@@ -378,9 +374,7 @@ TocOpen: false
 - **Angiodysplasia（血管發育不良）**：**盲腸與右側結腸**的黏膜與黏膜下**擴張扭曲血管**；60 歲以上常見；占老年人**下消化道出血**的重要原因；與**主動脈瓣狹窄**相關（Heyde syndrome，vWF 被切割）
 - **Hemorrhoids（痔瘡）**：肛門直腸靜脈叢擴張；與便秘、懷孕、門脈高壓相關；內痔（齒狀線以上，無痛出血）、外痔（以下，可疼痛、血栓）
 
----
-
-## Malabsorption and Diarrhea（吸收不良與腹瀉）
+### Malabsorption and Diarrhea（吸收不良與腹瀉）
 
 **吸收不良**的典型表現是**慢性腹瀉**與**脂肪便**（大量、惡臭、油膩、浮在水面），伴隨體重減輕、厭食、腹脹，以及各種營養缺乏：貧血（鐵、葉酸、B12）、出血（vitamin K）、骨質疏鬆與手足抽搐（鈣、vitamin D）、周邊神經病變（B12、A）、皮膚炎與夜盲（vitamin A）。
 
@@ -390,11 +384,11 @@ TocOpen: false
 - **吸收不良性**：營養吸收失敗，脂肪便
 - **滲出性**：黏膜發炎與損傷，血便或膿便（IBD、感染性腸炎）
 
-### Cystic Fibrosis（囊狀纖維化）
+#### Cystic Fibrosis（囊狀纖維化）
 
 - CFTR 缺陷 → 胰液黏稠、胰管阻塞 → **胰臟外分泌不足**造成脂肪與蛋白吸收不良；腸道黏液黏稠 → 新生兒**胎便性腸阻塞**（見第 10 章）
 
-### Celiac Disease（乳糜瀉）
+#### Celiac Disease（乳糜瀉）
 
 - 對<strong>麩質（gluten）</strong>中的 **gliadin** 產生的**免疫媒介性**小腸疾病；盛行率約 0.6–1%（以白人為多，亞洲較少）
 - **致病機轉**：
@@ -416,46 +410,102 @@ TocOpen: false
 {{< fig "17.26" >}}
 {{< fig "17.27" >}}
 
-### Environmental Enteric Dysfunction（環境性腸病變）
+#### Environmental Enteric Dysfunction（環境性腸病變）
 
 - 舊稱 tropical sprue／environmental enteropathy；**衛生條件不佳的開發中國家**兒童常見
 - 可能與反覆腸道感染相關；絨毛變鈍、慢性發炎、腸道通透性增加 → 吸收不良、**營養不良與生長遲緩**、口服疫苗效果差
 
-### Lactase (Disaccharidase) Deficiency（乳糖酶缺乏）
+#### Lactase (Disaccharidase) Deficiency（乳糖酶缺乏）
 
 - 刷狀緣**乳糖酶**缺乏 → 乳糖無法分解 → **滲透性腹瀉**、腹脹、排氣（細菌發酵）
 - **後天型**最常見：斷奶後乳糖酶基因表現下調，**亞洲人、非洲人、美洲原住民**大多數成人皆有；也可在病毒或細菌性腸炎後暫時出現
 - **先天型**：罕見的體染色體隱性，新生兒餵奶即嚴重腹瀉
 - 組織學**正常**；以氫氣呼氣試驗診斷
 
-### Abetalipoproteinemia（無 β 脂蛋白血症）
+#### Abetalipoproteinemia（無 β 脂蛋白血症）
 
 - 體染色體隱性；**MTP（microsomal triglyceride transfer protein）** 缺陷 → 腸上皮無法組裝**乳糜微粒** → 脂質堆積在腸上皮細胞內（細胞質**空泡化**）
 - 嬰兒期**脂肪便**、生長遲緩；血中幾乎沒有 apoB 脂蛋白、極低膽固醇
 - 脂溶性維生素（尤其 **vitamin E**）缺乏 → 脊髓小腦退化、視網膜色素病變
 - 周邊抹片可見**棘狀紅血球（acanthocytes）**
 
-### Microscopic Colitis（顯微性大腸炎）
+#### Microscopic Colitis（顯微性大腸炎）
 
 - **慢性、非血性水瀉**；中年女性；大腸鏡**外觀正常**，切片才能診斷
 - **Collagenous colitis**：表面上皮下的**膠原帶增厚**（>10 μm）
 - **Lymphocytic colitis**：大量**上皮內淋巴球**；常合併 celiac disease 與自體免疫疾病
 - 與 NSAIDs、PPI 等藥物相關
 
-### Graft-Versus-Host Disease（移植物對抗宿主病）
+#### Graft-Versus-Host Disease（移植物對抗宿主病）
 
 - 造血幹細胞移植後，捐贈者 T 細胞攻擊腸道上皮 → 隱窩上皮**凋亡**與隱窩破壞 → 水瀉，嚴重者血便
 
-### Summary: 吸收不良與腹瀉
+#### Summary: 吸收不良與腹瀉
 
 - 腹瀉機轉：分泌性（禁食仍持續）、滲透性（禁食減輕）、吸收不良性、滲出性。
 - Celiac：gliadin 經 tTG 脫醯胺、HLA-DQ2／DQ8、上皮內淋巴球增加 → 隱窩增生 → 絨毛萎縮；抗 tTG（需驗 IgA）；皰疹樣皮膚炎；EATL 風險。
 - 乳糖酶缺乏：亞洲成人多數、滲透性腹瀉、組織正常。無 β 脂蛋白血症：MTP、上皮脂肪空泡、棘狀紅血球、vitamin E 缺乏。
 - 顯微性大腸炎：膠原帶或上皮內淋巴球、大腸鏡正常、慢性水瀉。
 
----
+### Infectious Enterocolitis（感染性腸炎）
 
-## Inflammatory Bowel Disease（發炎性腸道疾病）
+腸道感染是全球腹瀉與兒童死亡的重要原因，以**開發中國家**、**5 歲以下兒童**最嚴重。
+
+#### Cholera（霍亂）
+
+- **Vibrio cholerae**，經汙染的水與食物傳播
+- 細菌**不侵入**上皮，靠**霍亂毒素**致病：
+  - B 次單位結合 **GM1 ganglioside** → 毒素經逆行運輸進入 ER
+  - A 次單位使 **Gsα 持續活化** → **cAMP 上升** → **CFTR** 開啟，大量氯離子與水分泌
+- 臨床：大量「**米湯樣**」水瀉，可一天數公升 → 脫水、休克；黏膜組織幾乎正常
+- 治療重點：**口服或靜脈補液**
+
+{{< fig "17.28" >}}
+
+#### Bacterial Enterocolitis（細菌性腸炎）
+
+| 病原 | 重點 |
+|---|---|
+| **Campylobacter jejuni** | 已開發國家最常見的細菌性腸炎；家禽、未消毒牛奶；併發 **reactive arthritis**、**Guillain-Barré syndrome** |
+| **Shigella** | 極少菌量即可感染；侵犯**遠端結腸**，血便（痢疾）；可併發 HUS |
+| **Salmonella（非傷寒）** | 雞蛋、家禽；自限性腸胃炎 |
+| **Salmonella Typhi（傷寒）** | 侵犯**迴腸 Peyer patches**，沿腸軸形成橢圓形潰瘍；全身性發燒、玫瑰疹；可成為**膽囊帶原者** |
+| **Yersinia** | 侵犯迴腸與闌尾、腸繫膜淋巴結 → 類似闌尾炎 |
+| **E. coli** | ETEC：旅行者腹瀉（毒素型）；**EHEC（O157:H7）**：Shiga-like toxin，血便、**HUS**；EIEC：類似 Shigella |
+| **Clostridioides difficile** | **抗生素相關**；毒素造成**偽膜性大腸炎**——由纖維素、黏液與發炎細胞組成的「**火山爆發狀**」滲出物 |
+
+{{< fig "17.29" >}}
+{{< fig "17.30" >}}
+
+#### Whipple Disease
+
+- 由革蘭氏陽性放線菌 **Tropheryma whipplei** 引起，好發於中年白人男性
+- 小腸**固有層充滿泡沫狀巨噬細胞**，內含 **PAS 陽性**、耐澱粉酶的顆粒（細菌） → 淋巴回流受阻
+- 臨床：**吸收不良**、腹瀉、體重減輕，合併**關節炎**、淋巴結腫大、**神經系統**與心臟症狀
+- 需與 HIV 患者的 **Mycobacterium avium complex** 區分：後者巨噬細胞也呈泡沫狀，但**抗酸染色陽性**
+
+{{< fig "17.31" >}}
+
+#### Viral and Parasitic Enteritis（病毒與寄生蟲性腸炎）
+
+- **Norovirus**：成人非細菌性腸胃炎最常見原因，常見於郵輪、學校、安養機構的群聚感染
+- **Rotavirus**：嬰幼兒嚴重腹瀉的主要原因，疫苗已大幅降低發生率
+- **Adenovirus**：兒童腹瀉第二常見
+- **Giardia lamblia**：最常見的致病性腸道寄生蟲；汙染水源；附著於十二指腸上皮，**不侵入**，造成吸收不良；IgA 缺乏者易感
+- **Entamoeba histolytica**：盲腸與升結腸**燒瓶狀（flask-shaped）潰瘍**；可經門脈形成**肝膿瘍**
+- **Cryptosporidium**：免疫不全者慢性腹瀉
+- 腸道蠕蟲：Ascaris、Strongyloides（可**自體感染**，免疫抑制者致命的 hyperinfection）、鉤蟲（**缺鐵性貧血**）、Enterobius（肛門搔癢）
+
+{{< fig "17.32" >}}
+
+#### Summary: 感染性腸炎
+
+- **霍亂**靠毒素提高 cAMP、打開 CFTR，造成米湯樣水瀉，黏膜幾乎正常。
+- **C. difficile** 造成抗生素相關偽膜性大腸炎；**EHEC** 可併發 HUS；**Campylobacter** 可併發 Guillain-Barré。
+- **Whipple disease**：固有層 PAS 陽性泡沫狀巨噬細胞、吸收不良加關節與神經症狀。
+- Norovirus 是成人群聚腸胃炎最常見原因；Giardia 是最常見的致病性腸道寄生蟲。
+
+### Inflammatory Bowel Disease（發炎性腸道疾病）
 
 - **慢性**、反覆發作的腸道發炎，源自**遺傳易感**宿主對**腸道共生菌**的不當黏膜免疫反應
 - 兩大類：**Crohn disease** 與 **ulcerative colitis**；少數無法區分（indeterminate colitis）
@@ -471,7 +521,7 @@ TocOpen: false
 
 {{< fig "17.33" >}}
 
-### Crohn Disease
+#### Crohn Disease
 
 - 可侵犯**消化道任何部位**（口腔到肛門）；最常見為**迴腸末端與盲腸**，其次為只侵犯大腸或只侵犯小腸
 - **形態學**：
@@ -491,7 +541,7 @@ TocOpen: false
 {{< fig "17.34" >}}
 {{< fig "17.35" >}}
 
-### Ulcerative Colitis（潰瘍性大腸炎）
+#### Ulcerative Colitis（潰瘍性大腸炎）
 
 - **只侵犯大腸**，**從直腸開始**往近端**連續**延伸（直腸炎 → 左側大腸炎 → 全大腸炎）；嚴重全大腸炎可有輕微的迴腸末端發炎（**倒流性迴腸炎**）
 - **形態學**：
@@ -523,7 +573,7 @@ TocOpen: false
 
 **腸外表現（兩者都可）**：**遊走性多關節炎**、**僵直性脊椎炎**與薦腸關節炎、**葡萄膜炎**、皮膚病灶（**結節性紅斑**、**壞疽性膿皮症**）、**原發性硬化性膽管炎**、杵狀指、血栓風險上升
 
-### Colitis-Associated Neoplasia（大腸炎相關腫瘤）
+#### Colitis-Associated Neoplasia（大腸炎相關腫瘤）
 
 - 長期 IBD 增加**大腸癌**風險，與下列相關：
   - **病程**：發病 **8–10 年**後風險開始上升
@@ -535,7 +585,7 @@ TocOpen: false
 
 {{< fig "17.38" >}}
 
-### Other Causes of Chronic Colitis（其他慢性大腸炎）
+#### Other Causes of Chronic Colitis（其他慢性大腸炎）
 
 - **Diversion colitis（轉流性大腸炎）**：手術使糞流改道後，遠端腸段缺乏短鏈脂肪酸而發炎，淋巴濾泡增生
 - **Microscopic colitis**：見上方
@@ -545,7 +595,7 @@ TocOpen: false
 
 {{< fig "17.39" >}}
 
-### Summary: 發炎性腸道疾病
+#### Summary: 發炎性腸道疾病
 
 - 遺傳（NOD2、autophagy）、屏障缺陷、菌叢失衡與 Th17／Th1 反應；吸菸增加 Crohn、降低 UC。
 - Crohn：任何部位、迴腸末端、跳躍、透壁、鵝卵石、肉芽腫、瘻管與狹窄、creeping fat、肛周病灶、B12 與膽酸吸收不良。
@@ -553,69 +603,7 @@ TocOpen: false
 - 腸外表現：關節炎、脊椎炎、葡萄膜炎、結節性紅斑、壞疽性膿皮症、PSC。
 - 大腸炎相關癌：病程 8–10 年後、範圍越大越高；TP53 早期。
 
----
-
-## Infectious Enterocolitis（感染性腸炎）
-
-腸道感染是全球腹瀉與兒童死亡的重要原因，以**開發中國家**、**5 歲以下兒童**最嚴重。
-
-### Cholera（霍亂）
-
-- **Vibrio cholerae**，經汙染的水與食物傳播
-- 細菌**不侵入**上皮，靠**霍亂毒素**致病：
-  - B 次單位結合 **GM1 ganglioside** → 毒素經逆行運輸進入 ER
-  - A 次單位使 **Gsα 持續活化** → **cAMP 上升** → **CFTR** 開啟，大量氯離子與水分泌
-- 臨床：大量「**米湯樣**」水瀉，可一天數公升 → 脫水、休克；黏膜組織幾乎正常
-- 治療重點：**口服或靜脈補液**
-
-{{< fig "17.28" >}}
-
-### Bacterial Enterocolitis（細菌性腸炎）
-
-| 病原 | 重點 |
-|---|---|
-| **Campylobacter jejuni** | 已開發國家最常見的細菌性腸炎；家禽、未消毒牛奶；併發 **reactive arthritis**、**Guillain-Barré syndrome** |
-| **Shigella** | 極少菌量即可感染；侵犯**遠端結腸**，血便（痢疾）；可併發 HUS |
-| **Salmonella（非傷寒）** | 雞蛋、家禽；自限性腸胃炎 |
-| **Salmonella Typhi（傷寒）** | 侵犯**迴腸 Peyer patches**，沿腸軸形成橢圓形潰瘍；全身性發燒、玫瑰疹；可成為**膽囊帶原者** |
-| **Yersinia** | 侵犯迴腸與闌尾、腸繫膜淋巴結 → 類似闌尾炎 |
-| **E. coli** | ETEC：旅行者腹瀉（毒素型）；**EHEC（O157:H7）**：Shiga-like toxin，血便、**HUS**；EIEC：類似 Shigella |
-| **Clostridioides difficile** | **抗生素相關**；毒素造成**偽膜性大腸炎**——由纖維素、黏液與發炎細胞組成的「**火山爆發狀**」滲出物 |
-
-{{< fig "17.29" >}}
-{{< fig "17.30" >}}
-
-### Whipple Disease
-
-- 由革蘭氏陽性放線菌 **Tropheryma whipplei** 引起，好發於中年白人男性
-- 小腸**固有層充滿泡沫狀巨噬細胞**，內含 **PAS 陽性**、耐澱粉酶的顆粒（細菌） → 淋巴回流受阻
-- 臨床：**吸收不良**、腹瀉、體重減輕，合併**關節炎**、淋巴結腫大、**神經系統**與心臟症狀
-- 需與 HIV 患者的 **Mycobacterium avium complex** 區分：後者巨噬細胞也呈泡沫狀，但**抗酸染色陽性**
-
-{{< fig "17.31" >}}
-
-### Viral and Parasitic Enteritis（病毒與寄生蟲性腸炎）
-
-- **Norovirus**：成人非細菌性腸胃炎最常見原因，常見於郵輪、學校、安養機構的群聚感染
-- **Rotavirus**：嬰幼兒嚴重腹瀉的主要原因，疫苗已大幅降低發生率
-- **Adenovirus**：兒童腹瀉第二常見
-- **Giardia lamblia**：最常見的致病性腸道寄生蟲；汙染水源；附著於十二指腸上皮，**不侵入**，造成吸收不良；IgA 缺乏者易感
-- **Entamoeba histolytica**：盲腸與升結腸**燒瓶狀（flask-shaped）潰瘍**；可經門脈形成**肝膿瘍**
-- **Cryptosporidium**：免疫不全者慢性腹瀉
-- 腸道蠕蟲：Ascaris、Strongyloides（可**自體感染**，免疫抑制者致命的 hyperinfection）、鉤蟲（**缺鐵性貧血**）、Enterobius（肛門搔癢）
-
-{{< fig "17.32" >}}
-
-### Summary: 感染性腸炎
-
-- **霍亂**靠毒素提高 cAMP、打開 CFTR，造成米湯樣水瀉，黏膜幾乎正常。
-- **C. difficile** 造成抗生素相關偽膜性大腸炎；**EHEC** 可併發 HUS；**Campylobacter** 可併發 Guillain-Barré。
-- **Whipple disease**：固有層 PAS 陽性泡沫狀巨噬細胞、吸收不良加關節與神經症狀。
-- Norovirus 是成人群聚腸胃炎最常見原因；Giardia 是最常見的致病性腸道寄生蟲。
-
----
-
-## Sigmoid Diverticular Disease（乙狀結腸憩室病）
+### Sigmoid Diverticular Disease（乙狀結腸憩室病）
 
 - 指結腸黏膜與黏膜下層經肌層**向外突出**形成的**假性憩室**（後天性，不含全層肌肉）
 - 西方國家 60 歲以上**超過一半**；與**低纖維飲食**有關
@@ -631,13 +619,13 @@ TocOpen: false
 
 {{< fig "17.40" >}}
 
-### Summary: 憩室病
+#### Summary: 憩室病
 
 - 乙狀結腸憩室是**假性憩室**，因肌層在血管穿入處較弱加上低纖維飲食造成高腸內壓。
 - 併發症：憩室炎（左下腹痛）、穿孔、膿瘍、瘻管、出血。
 - 對照：**Meckel diverticulum** 是先天性**真性憩室**。
 
-## Colonic Polyps and Neoplastic Disease（結腸息肉與腫瘤）
+### Polyps and Neoplastic Disease（息肉與腫瘤）
 
 **息肉（polyp）** 指突出於黏膜表面的腫塊，最常見於結腸與直腸。
 
@@ -645,7 +633,7 @@ TocOpen: false
 - 性質分類：**非腫瘤性**（hyperplastic、inflammatory、hamartomatous）與**腫瘤性**（adenoma、sessile serrated lesion）
 - 臨床重點：腫瘤性息肉是大腸直腸癌的前驅病灶，這是大腸鏡篩檢與息肉切除能降低癌症死亡率的原因
 
-### Hyperplastic Polyps（增生性息肉）
+#### Hyperplastic Polyps（增生性息肉）
 
 - 最常見的非腫瘤性息肉，好發於 **50–60 歲**，多在**左側結腸與直腸**
 - 通常很小（**<5 mm**），常多發
@@ -655,7 +643,7 @@ TocOpen: false
 
 {{< fig "17.41" >}}
 
-### Inflammatory Polyps（發炎性息肉）
+#### Inflammatory Polyps（發炎性息肉）
 
 - 代表：**solitary rectal ulcer syndrome**，與排便時恥骨直腸肌放鬆不良有關 → 直腸前壁反覆受傷、潰瘍、修復
 - **三聯徵**：直腸出血、黏液分泌、直腸前壁發炎性病灶
@@ -664,11 +652,11 @@ TocOpen: false
 
 {{< fig "17.42" >}}
 
-### Hamartomatous Polyps（錯構瘤性息肉）
+#### Hamartomatous Polyps（錯構瘤性息肉）
 
 錯構瘤性息肉可以是散發，也可以是遺傳症候群的一部分。症候群型的重要性在於**腸道內外的癌症風險**。
 
-#### Juvenile Polyps（幼年性息肉）
+##### Juvenile Polyps（幼年性息肉）
 
 - **最常見的錯構瘤性息肉**；散發型多見於 **<5 歲**兒童，常在**直腸**，表現為直腸出血
 - **形態學**：有蒂、表面光滑、偏紅；切面可見<strong>囊狀擴張的腺體</strong>，充滿黏液與發炎碎屑；固有層水腫、發炎
@@ -676,7 +664,7 @@ TocOpen: false
 
 {{< fig "17.43" >}}
 
-#### Peutz-Jeghers Syndrome
+##### Peutz-Jeghers Syndrome
 
 - 體染色體顯性，**STK11（LKB1）** 失去功能突變
 - 多發性胃腸道錯構瘤性息肉（**小腸最多**）+ **口唇、口腔黏膜、手腳的色素斑**（mucocutaneous hyperpigmentation）
@@ -686,14 +674,14 @@ TocOpen: false
 
 {{< fig "17.44" >}}
 
-#### 其他錯構瘤性息肉症候群
+##### 其他錯構瘤性息肉症候群
 
 | 症候群 | 基因 | 重點 |
 |---|---|---|
 | **Cowden syndrome** | PTEN | 錯構瘤性息肉、皮膚 trichilemmoma；乳癌、甲狀腺濾泡癌、子宮內膜癌風險上升 |
 | **Cronkhite-Canada syndrome** | 非遺傳 | 中年發病；息肉合併指甲萎縮、掉髮、皮膚色素沉著，可因吸收不良致死 |
 
-### Neoplastic Polyps — Adenomas（腺瘤）
+#### Neoplastic Polyps — Adenomas（腺瘤）
 
 - **最常見的腫瘤性息肉**，也是多數大腸直腸癌的前驅病灶
 - 盛行率隨年齡上升：**50 歲時約 30–50%** 的西方成人有腺瘤 → 建議中年起大腸鏡篩檢（美國自 45 歲起）
@@ -715,7 +703,7 @@ TocOpen: false
 {{< fig "17.46" >}}
 {{< fig "17.47" >}}
 
-### Sessile Serrated Lesions（無蒂鋸齒狀病灶）
+#### Sessile Serrated Lesions（無蒂鋸齒狀病灶）
 
 - 舊稱 sessile serrated adenoma；好發於**右側結腸**
 - **形態學**：鋸齒狀輪廓<strong>貫穿整個隱窩</strong>，包括底部；隱窩底部擴張、向側邊生長，呈 **L 形或倒 T 形（boot-shaped）**
@@ -723,7 +711,7 @@ TocOpen: false
 - 是**微衛星不穩定（MSI）／CIMP 路徑**大腸癌的前驅病灶，常帶 **BRAF V600E** 突變
 - 大腸鏡下扁平、不明顯，容易漏看
 
-### Familial Syndromes（家族性症候群）
+#### Familial Syndromes（家族性症候群）
 
 | | Familial Adenomatous Polyposis（FAP） | Lynch Syndrome（HNPCC） |
 |---|---|---|
@@ -741,7 +729,7 @@ TocOpen: false
 
 {{< fig "17.48" >}}
 
-### Colorectal Adenocarcinoma（大腸直腸腺癌）
+#### Colorectal Adenocarcinoma（大腸直腸腺癌）
 
 **流行病學**：
 - **最常見的胃腸道惡性腫瘤**，約占全部癌症死亡的 10%
@@ -786,7 +774,7 @@ TocOpen: false
 
 {{< fig "17.53" >}}
 
-### Tumors of the Anal Canal（肛門管腫瘤）
+#### Tumors of the Anal Canal（肛門管腫瘤）
 
 - 肛門管上 1/3 為柱狀上皮、中段為移行帶、下段為鱗狀上皮 → 可發生不同類型的癌
 - **Squamous cell carcinoma**：最常見；與 **HPV（尤其 HPV-16）** 強烈相關，前驅病灶為 anal intraepithelial neoplasia；**HIV 感染者與男男性行為者**風險上升
@@ -795,7 +783,7 @@ TocOpen: false
 
 {{< fig "17.54" >}}
 
-### Summary: 結腸息肉與腫瘤
+#### Summary: 結腸息肉與腫瘤
 
 - **Hyperplastic polyp** 小、左側、鋸齒只在隱窩上段，無惡性潛能；**sessile serrated lesion** 右側、鋸齒貫穿整個隱窩、底部呈 L/倒 T 形，是 MSI/CIMP 路徑的前驅病灶。
 - **Juvenile polyp**：兒童直腸、囊狀擴張腺體；症候群型（SMAD4/BMPR1A）有癌症風險。**Peutz-Jeghers**：STK11、口唇色素斑、樹枝狀平滑肌，多器官癌症風險。
