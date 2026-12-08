@@ -2,7 +2,7 @@
 
 這些圖片目前放在各章最後的「原書圖片」區，因為筆記還沒有對應段落。補寫該主題後，把 `{{< fig "N.M" >}}` 移到新段落即可。
 
-共 72 張。
+共 60 張。
 
 | 章 | 圖號 | 原書圖說 |
 |---|---|---|
@@ -57,18 +57,6 @@
 | 22 | 22.13 | Endocervical polyp composed of a dense fibrous stroma covered with endocervical  |
 | 23 | 23.10 | Gynecomastia |
 | 24 | 24.7 | Adamantinomatous craniopharyngioma, demonstrating characteristic compact, lamell |
-| 25 | 25.2 | Melanocytic nevus, junctional type |
-| 25 | 25.3 | Melanocytic nevus, compound type |
-| 25 | 25.4 | Maturation sequence of nondysplastic melanocytic nevi |
-| 25 | 25.10 | Cylindroma and trichoepithelioma |
-| 25 | 25.11 | Diverse adnexal tumors |
-| 25 | 25.16 | Benign fibrous histiocytoma (dermatofibroma) |
-| 25 | 25.17 | Dermatofibrosarcoma protuberans |
-| 25 | 25.18 | Cutaneous T-cell lymphoma |
-| 25 | 25.19 | Mastocytosis |
-| 25 | 25.20 | Ichthyosis. Note prominent fish-like scales (A) and compacted, thickened stratum |
-| 25 | 25.35 | Epidermolysis bullosa |
-| 25 | 25.36 | Porphyria. A noninflammatory blister at the dermoepidermal junction; note the se |
 | 26 | 26.12 | Hyperparathyroidism with osteoclasts boring into the center of the trabeculum (d |
 | 26 | 26.13 | Resected rib, harboring an expansile brown tumor adjacent to the costal cartilag |
 | 26 | 26.14 | Mechanisms of renal osteodystrophy involve homeostasis and endocrine signaling b |
