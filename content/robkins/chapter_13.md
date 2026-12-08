@@ -19,6 +19,35 @@ TocOpen: false
 {{< fig "13.1" >}}
 {{< fig "13.4" >}}
 
+### Reactive Proliferations（反應性白血球增多與淋巴結炎）
+
+**Leukocytosis（白血球增多）的常見原因**：
+
+| 類型 | 常見原因 |
+|---|---|
+| **嗜中性白血球增多** | 急性細菌感染（化膿菌）、組織壞死（心肌梗塞、燒傷）、類固醇、壓力 |
+| **嗜酸性白血球增多** | **過敏**（氣喘、藥物）、**寄生蟲**、部分皮膚病、Hodgkin 與部分 T 細胞淋巴瘤、血管炎 |
+| **嗜鹼性白血球增多** | 罕見，提示**骨髓增生性腫瘤**（如 CML） |
+| **單核球增多** | 慢性感染（結核、心內膜炎、立克次體、瘧疾）、膠原血管病、IBD |
+| **淋巴球增多** | 慢性免疫刺激（結核、布氏桿菌）、**病毒感染**（A 型肝炎、CMV、EBV）、百日咳 |
+
+- 嚴重感染時周邊血可見**未成熟嗜中性白血球增加（左移）**、**毒性顆粒**、**Döhle bodies**（胞質中的擴張內質網）
+- **類白血病反應（leukemoid reaction）**：白血球極高、類似白血病，但為反應性；可用 **CML 的 BCR-ABL** 等檢查區分
+
+**Lymphadenitis（淋巴結炎）**：
+- **急性非特異性淋巴結炎**：引流區域的細菌感染（如頸部牙齒或扁桃腺感染）→ 淋巴結腫大、**疼痛**；嚴重者形成膿瘍
+- **慢性非特異性淋巴結炎**的三種型態：
+  - **濾泡增生**：B 細胞反應 → 大而形狀不一的生發中心，含可染體巨噬細胞；見於類風濕性關節炎、弓蟲症、HIV 早期。需與濾泡性淋巴瘤區分（反應性濾泡**BCL2 陰性**、極性保留）
+  - **副皮質區增生**：T 細胞反應 → 見於病毒感染（EBV）、疫苗、藥物（phenytoin）
+  - **竇組織球增生**：淋巴竇擴張、充滿組織球；常見於癌症引流淋巴結
+- **Cat-scratch disease（貓抓病）**：**Bartonella henselae**；兒童頸部或腋下淋巴結腫大；**星狀壞死性肉芽腫**（中央嗜中性白血球）
+
+**Hemophagocytic lymphohistiocytosis（HLH，噬血球症候群）**：
+- **巨噬細胞過度活化**與細胞激素風暴（IFN-γ、TNF、IL-6）造成的全身發炎症候群
+- 原發型：**穿孔素**等細胞毒殺功能基因缺陷（兒童）；續發型：**EBV** 等感染、淋巴瘤、自體免疫疾病
+- 表現：發燒、**肝脾腫大**、**全血球減少**、**ferritin 極高**、高三酸甘油酯、低纖維蛋白原、DIC；骨髓中可見**巨噬細胞吞噬血球**
+- 致死率高，需免疫抑制或化療，原發型需骨髓移植
+
 ### Leukopenia 與 Neutropenia
 
 **Neutropenia（嗜中性球減少症）**：絕對嗜中性球計數（ANC）<1500/μL；<500/μL 為嚴重 neutropenia，感染風險大幅增加。
@@ -73,7 +102,6 @@ TocOpen: false
 {{< fig "13.7" >}}
 {{< fig "13.8" >}}
 {{< fig "13.9" >}}
-{{< fig "13.17" >}}
 {{< fig "13.30" >}}
 {{< fig "13.31" >}}
 {{< fig "13.33" >}}
@@ -137,7 +165,6 @@ TocOpen: false
 
 {{< fig "13.2" >}}
 {{< fig "13.12" >}}
-{{< fig "13.42" >}}
 
 ### 彌漫性大型 B 細胞淋巴瘤（Diffuse Large B-Cell Lymphoma，DLBCL）
 
@@ -150,8 +177,6 @@ TocOpen: false
 
 {{< fig "13.13" >}}
 {{< fig "13.14" >}}
-{{< fig "13.18" >}}
-{{< fig "13.19" >}}
 
 ### 濾泡性淋巴瘤（Follicular Lymphoma，FL）
 
@@ -187,6 +212,48 @@ TocOpen: false
 
 {{< fig "13.16" >}}
 
+### Other Mature B-Cell Neoplasms（其他成熟 B 細胞腫瘤）
+
+**Chronic lymphocytic leukemia／small lymphocytic lymphoma（CLL／SLL）補充**：
+- 同一疾病，周邊血淋巴球 >5,000/μL 稱 CLL，以淋巴結為主稱 SLL
+- 淋巴結內小而圓的成熟淋巴球瀰漫浸潤，散在較大的前淋巴球形成**增殖中心（proliferation centers）**——具診斷性
+- 周邊血抹片可見**污漬細胞（smudge cells）**
+- **低丙球蛋白血症**（感染）、**自體免疫溶血性貧血**與血小板低下
+- 約 5–10% 轉變為侵襲性的 DLBCL（**Richter transformation**）
+- 預後與 del(17p)／TP53、IGHV 未突變相關；BTK 抑制劑（ibrutinib）有效
+
+**Hairy cell leukemia（毛細胞白血病）**：
+- 少見、惰性；中年男性
+- 腫瘤細胞有細**毛狀胞質突起**；**BRAF V600E** 突變（幾乎全部）；**TRAP**、CD11c、CD25、CD103 陽性
+- 浸潤骨髓（**骨髓抽吸常抽不到：dry tap**）、**脾臟紅髓**（明顯脾腫大）
+- **全血球減少**（含**單核球減少**），感染；**淋巴結腫大少見**
+- 對 cladribine 等嘌呤類似物治療效果極佳
+
+{{< fig "13.17" >}}
+
+**Marginal zone lymphomas（邊緣區淋巴瘤）**：
+- 惰性 B 細胞淋巴瘤，常在**慢性發炎或自體免疫**的部位發生：
+  - **MALT 淋巴瘤**：**胃**（**H. pylori**，根除細菌可使早期腫瘤消退）、唾液腺（**Sjögren**）、甲狀腺（**Hashimoto**）、眼附屬器
+  - 結節性與脾臟邊緣區淋巴瘤
+- 演變：反應性增生 → 多株 → 單株（t(11;18) 等易位使腫瘤不再依賴 H. pylori）
+- 可轉變為 DLBCL
+
+### T-Cell and NK-Cell Neoplasms（T 細胞與 NK 細胞腫瘤）
+
+- 在西方國家約占 NHL 的 10%，在**亞洲較常見**；整體預後比 B 細胞淋巴瘤差
+- **Peripheral T-cell lymphoma, not otherwise specified（PTCL-NOS）**：無法歸入特定類型的成熟 T 細胞淋巴瘤；淋巴結架構破壞，大小不一的 T 細胞，混雜嗜酸性白血球與巨噬細胞；常有全身症狀；預後差
+- **Anaplastic large cell lymphoma（ALCL，未分化大細胞淋巴瘤）**：
+  - 大型細胞、豐富胞質，常見**馬蹄形核（hallmark cells）**；**CD30 強陽性**
+  - **ALK 陽性**型（t(2;5)，NPM-ALK）：兒童與年輕人，**預後佳**
+  - ALK 陰性型預後較差；**乳房植入物相關 ALCL** 多在植入物周圍積液
+- **Adult T-cell leukemia/lymphoma（ATLL）**：**HTLV-1** 感染（日本南部、加勒比海）；CD4+ T 細胞，核呈**花瓣狀（flower cells）**；皮膚病變、淋巴結與肝脾腫大、**高血鈣**；預後極差
+- **Mycosis fungoides／Sézary syndrome**：皮膚 CD4+ T 細胞淋巴瘤（見第 25 章）
+- **Extranodal NK/T-cell lymphoma, nasal type**：**亞洲**較常見；**EBV** 相關；侵犯**鼻腔**等上呼吸消化道，造成**破壞性中線病灶**；腫瘤細胞侵犯血管造成大片壞死
+- **Large granular lymphocytic leukemia**：惰性；嗜中性白血球低下，常合併類風濕性關節炎（Felty）
+
+{{< fig "13.18" >}}
+{{< fig "13.19" >}}
+
 ### Hodgkin Lymphoma（何杰金淋巴瘤）
 
 **Reed-Sternberg（RS）cells** 是診斷的病理學依據：
@@ -204,7 +271,6 @@ TocOpen: false
 | **Lymphocyte-depleted（淋巴球缺失型）** | RS cells 豐富，淋巴球稀少；與 HIV 相關 | 不良 |
 | **Nodular lymphocyte-predominant（結節性淋巴球優勢型，NLPHL）** | **LP cells（popcorn cells）**——多葉核、嗜鹼性核仁（表達 CD20+，不表達 CD15/CD30）| 預後極佳（即使不治療） |
 
-{{< fig "13.23" >}}
 {{< fig "13.24" >}}
 {{< fig "13.25" >}}
 {{< fig "13.26" >}}
@@ -259,6 +325,8 @@ TocOpen: false
 - **IgM 是大分子（五聚體）**→容易造成**高黏滯症候群（hyperviscosity syndrome）**——視覺障礙（視網膜靜脈曲張、「sausage-link」）、神經症狀（眩暈、意識障礙）、出血傾向（黏膜）
 - 與 Multiple myeloma 不同：通常**無溶骨性病變**；骨髓侵犯（lymphoplasmacytic infiltration）
 
+{{< fig "13.23" >}}
+
 ---
 
 ## Histiocytic Neoplasms（組織球腫瘤）
@@ -304,6 +372,22 @@ TocOpen: false
 
 ---
 
+## Thymus（胸腺）
+
+- 胸腺是 **T 細胞發育**的場所；由上皮細胞網架與大量發育中的胸腺細胞組成；成年後逐漸被脂肪取代
+- **發育異常**：**DiGeorge syndrome**（22q11.2 缺失）——胸腺與副甲狀腺發育不全 → T 細胞缺乏與低血鈣
+- **胸腺增生**：出現含**生發中心的淋巴濾泡**；**重症肌無力**約 65% 有此變化，也見於 Graves、SLE
+- **Thymoma（胸腺瘤）**：
+  - 源自**胸腺上皮**細胞的腫瘤，腫瘤內夾雜不同比例的**非腫瘤性**胸腺 T 細胞
+  - 多見 40 歲以上；位於**前縱膈**
+  - 分類：**有被膜的非侵襲性胸腺瘤**（多為良性）、**侵襲性胸腺瘤**（侵出被膜到周圍組織）、**胸腺癌**（細胞學明顯惡性，多為鱗狀細胞癌型態）
+  - 臨床：約 40% 因壓迫症狀（咳嗽、呼吸困難、上腔靜脈症候群）發現；約 30–45% 合併**重症肌無力**；也可合併低丙球蛋白血症、純紅血球再生不良、其他自體免疫疾病（胸腺上皮無法正常篩選自體反應 T 細胞）
+- 前縱膈腫塊的鑑別口訣「4T」：**thymoma、teratoma（生殖細胞腫瘤）、thyroid（胸骨後甲狀腺腫）、terrible lymphoma**
+
+{{< fig "13.42" >}}
+
+---
+
 ## Summary
 
 - AML 是成人急性白血病，染色體易位（t(15;17)→APL 對 ATRA 有反應）是預後關鍵；ALL 是兒童最常見的癌症
@@ -311,6 +395,10 @@ TocOpen: false
 - 其他 MPN：PV（JAK2 V617F、EPO 低、血栓）、ET（血小板增多）、PMF（骨髓纖維化、巨大脾腫大、淚滴狀紅血球）
 - Langerhans cell histiocytosis：BRAF V600E、CD1a／langerin、Birbeck granules；從單一溶骨性病灶到致命的多系統型
 - 脾臟只有終末動脈，梗塞呈楔形；無脾者易受莢膜菌嚴重感染
+- 反應性變化：類白血病反應、濾泡增生（BCL2 陰性）、貓抓病星狀肉芽腫；HLH 為巨噬細胞過度活化、ferritin 極高
+- 毛細胞白血病：BRAF V600E、TRAP、dry tap、脾腫大、單核球減少；MALT 淋巴瘤與 H. pylori、Sjögren、Hashimoto 相關
+- T 細胞腫瘤：ALCL（CD30、ALK 陽性預後好）、ATLL（HTLV-1、高血鈣）、鼻型 NK/T 細胞淋巴瘤（EBV）
+- 胸腺瘤：胸腺上皮腫瘤、前縱膈、合併重症肌無力
 - 淋巴瘤的鑑別需確認克隆性（IgH/TCR gene rearrangement）；反應性增生保留架構、為多克隆性
 - DLBCL 是最常見的 NHL；FL 由 t(14;18)→BCL2 過度表達引起，是不可根治的惰性淋巴瘤
 - Burkitt lymphoma 是生長最快的腫瘤，t(8;14)(MYC-IgH)；星空現象是形態學特徵
