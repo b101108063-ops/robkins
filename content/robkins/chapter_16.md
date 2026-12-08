@@ -16,7 +16,7 @@ TocOpen: false
 
 ---
 
-## Teeth and Supporting Structures（牙齒與支持結構疾病）
+## Diseases of Teeth and Supporting Structures（牙齒與支持結構疾病）
 
 ### Caries
 
@@ -60,7 +60,10 @@ Periodontitis 是影響牙齒支持結構（牙周韌帶、齒槽骨與牙骨質
 - **Caries** 是 35 歲以下牙齒喪失的最常見原因，主要由口腔細菌發酵糖類產生的酸破壞牙齒結構引起。
 - **Gingivitis** 是口腔黏膜周圍的常見可逆性炎症，與牙菌斑與牙結石堆積相關。
 - **Periodontitis** 是一種慢性炎症，可導致牙齒支持結構破壞與最終牙齒脫落。
-## Inflammatory/Reactive Lesions（口腔發炎病灶）
+
+---
+
+## Inflammatory/Reactive Lesions（發炎／反應性病灶）
 
 ### Aphthous Ulcers（Canker Sores）
 
@@ -77,6 +80,37 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 - 多數在 7-10 天內自發消退但可復發
 
 {{< fig "16.1" >}}
+
+### Proliferative Lesions（纖維性增生病灶）
+
+#### Fibromas
+
+- **Fibromas** 是黏膜下結節性纖維組織團塊
+- 由慢性刺激引起反應性結締組織增生形成
+- 最常發生在沿咬合線的頰黏膜
+- 治療：完整手術切除並去除刺激源
+
+{{< fig "16.2" >}}
+
+#### Pyogenic Granuloma
+
+- 一種發炎性病灶，常見於兒童、年輕成人與孕婦的牙齦（pregnancy tumor）
+- **形態學**：富血管性，通常潰瘍，紅至紫色
+- 組織學檢查顯示類似肉芽組織的未成熟血管增殖
+- 可消退、成熟為緻密纖維團塊或發展為 peripheral ossifying fibroma
+- 治療：完整手術切除
+
+{{< fig "16.3" >}}
+
+### Summary: 口腔發炎病灶
+
+- **Aphthous ulcers** 是疼痛的淺表潰瘍，原因不明，部分可能與全身性疾病相關。
+- **Herpes simplex virus** 引起自限性感染，表現為皰疹（「唇瘡」），可復發並在神經節中潛伏。
+- **口腔念珠菌病**可能在口腔微生物叢改變時發生，免疫抑制個體可能發生侵襲性疾病。
+
+---
+
+## Infections（口腔感染）
 
 ### Herpes Simplex Virus Infections
 
@@ -116,33 +150,43 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 - 輕度免疫抑制或虛弱個體（如糖尿病患者）通常保持淺表
 - 嚴重免疫抑制時可能蔓延到深部（器官移植或造血幹細胞移植受者、嗜中性球減少患者、化療導致免疫抑制者或 AIDS 患者）
 
-### Summary: 口腔發炎病灶
+### Deep Fungal Infections
 
-- **Aphthous ulcers** 是疼痛的淺表潰瘍，原因不明，部分可能與全身性疾病相關。
-- **Herpes simplex virus** 引起自限性感染，表現為皰疹（「唇瘡」），可復發並在神經節中潛伏。
-- **口腔念珠菌病**可能在口腔微生物叢改變時發生，免疫抑制個體可能發生侵襲性疾病。
-## Proliferative and Neoplastic Lesions（口腔增生病灶與腫瘤）
+- Histoplasmosis、blastomycosis、coccidioidomycosis、cryptococcosis、zygomycosis、aspergillosis 好侵犯口腔與頭頸部
+- 隨 AIDS、癌症治療、器官移植等免疫不全人口增加而增加
 
-### 纖維性增生病灶
+---
 
-#### Fibromas
+## Oral Manifestations of Systemic Disease（全身疾病的口腔表現）
 
-- **Fibromas** 是黏膜下結節性纖維組織團塊
-- 由慢性刺激引起反應性結締組織增生形成
-- 最常發生在沿咬合線的頰黏膜
-- 治療：完整手術切除並去除刺激源
+口腔病灶常是全身疾病的第一個徵象。
 
-{{< fig "16.2" >}}
+| 全身疾病 | 口腔表現 |
+|---|---|
+| **Scarlet fever** | **Raspberry tongue**（火紅、乳突明顯）；**strawberry tongue**（白苔中透出充血乳突） |
+| **Measles** | 口腔斑疹先於皮疹；Stensen duct 附近頰黏膜潰瘍 = **Koplik spots** |
+| **Infectious mononucleosis** | 急性咽扁桃腺炎伴灰白滲出膜、頸部淋巴結腫大、**軟顎瘀點** |
+| **Diphtheria** | 扁桃腺與後咽髒白色、堅韌的纖維化膿性**偽膜** |
+| **HIV** | 伺機性口腔感染（herpes、Candida、黴菌）、**Kaposi sarcoma**、**hairy leukoplakia** |
+| **Lichen planus** | 網狀、蕾絲樣白色角化病灶；>50% 皮膚 lichen planus 病人有口腔病灶 |
+| **Pemphigus / bullous pemphigoid** | 易破的水皰，留下充血糜爛（需組織學區分） |
+| **Erythema multiforme** | 斑丘疹與水皰；廣泛黏膜皮膚侵犯 = **Stevens-Johnson syndrome** |
+| **Agranulocytosis、aplastic anemia、leukemia** | 嚴重牙齦炎、咽炎、扁桃腺炎，可延伸成頸部蜂窩組織炎（**Ludwig angina**） |
+| **Monocytic leukemia** | 白血病細胞浸潤造成**牙齦腫大** |
+| **Melanotic pigmentation** | **Addison disease**、hemochromatosis、McCune-**Albright** syndrome、**Peutz-Jeghers syndrome** |
+| **Phenytoin** | 顯著的牙齦纖維性增生 |
+| **Pregnancy** | 牙齦 pyogenic granuloma（**pregnancy tumor**） |
+| **Rendu-Osler-Weber syndrome** | AD；口腔與唇黏膜下多發先天性 telangiectasias |
 
-#### Pyogenic Granuloma
+### Hairy Leukoplakia
 
-- 一種發炎性病灶，常見於兒童、年輕成人與孕婦的牙齦（pregnancy tumor）
-- **形態學**：富血管性，通常潰瘍，紅至紫色
-- 組織學檢查顯示類似肉芽組織的未成熟血管增殖
-- 可消退、成熟為緻密纖維團塊或發展為 peripheral ossifying fibroma
-- 治療：完整手術切除
+- 由 **EBV** 引起，幾乎都在**舌側緣**；見於免疫不全者——HIV 病人出現時可能預示進展為 AIDS，也見於癌症治療、移植後免疫抑制、高齡
+- 外觀：白色、融合、毛絨狀（「hairy」）角化增厚；**無法刮除**（對比 thrush 可刮除）
+- 組織學：hyperparakeratosis、acanthosis，上棘層有 **「balloon cells」**；病灶細胞可偵測 EBV RNA／蛋白；合併念珠菌感染會更「毛」
 
-{{< fig "16.3" >}}
+---
+
+## Precancerous and Cancerous Lesions（癌前與癌病灶）
 
 ### Leukoplakia and Erythroplakia
 
@@ -207,42 +251,6 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 
 ---
 
-## Oral Manifestations of Systemic Disease（全身疾病的口腔表現）
-
-口腔病灶常是全身疾病的第一個徵象。
-
-| 全身疾病 | 口腔表現 |
-|---|---|
-| **Scarlet fever** | **Raspberry tongue**（火紅、乳突明顯）；**strawberry tongue**（白苔中透出充血乳突） |
-| **Measles** | 口腔斑疹先於皮疹；Stensen duct 附近頰黏膜潰瘍 = **Koplik spots** |
-| **Infectious mononucleosis** | 急性咽扁桃腺炎伴灰白滲出膜、頸部淋巴結腫大、**軟顎瘀點** |
-| **Diphtheria** | 扁桃腺與後咽髒白色、堅韌的纖維化膿性**偽膜** |
-| **HIV** | 伺機性口腔感染（herpes、Candida、黴菌）、**Kaposi sarcoma**、**hairy leukoplakia** |
-| **Lichen planus** | 網狀、蕾絲樣白色角化病灶；>50% 皮膚 lichen planus 病人有口腔病灶 |
-| **Pemphigus / bullous pemphigoid** | 易破的水皰，留下充血糜爛（需組織學區分） |
-| **Erythema multiforme** | 斑丘疹與水皰；廣泛黏膜皮膚侵犯 = **Stevens-Johnson syndrome** |
-| **Agranulocytosis、aplastic anemia、leukemia** | 嚴重牙齦炎、咽炎、扁桃腺炎，可延伸成頸部蜂窩組織炎（**Ludwig angina**） |
-| **Monocytic leukemia** | 白血病細胞浸潤造成**牙齦腫大** |
-| **Melanotic pigmentation** | **Addison disease**、hemochromatosis、McCune-**Albright** syndrome、**Peutz-Jeghers syndrome** |
-| **Phenytoin** | 顯著的牙齦纖維性增生 |
-| **Pregnancy** | 牙齦 pyogenic granuloma（**pregnancy tumor**） |
-| **Rendu-Osler-Weber syndrome** | AD；口腔與唇黏膜下多發先天性 telangiectasias |
-
-### Hairy Leukoplakia
-
-- 由 **EBV** 引起，幾乎都在**舌側緣**；見於免疫不全者——HIV 病人出現時可能預示進展為 AIDS，也見於癌症治療、移植後免疫抑制、高齡
-- 外觀：白色、融合、毛絨狀（「hairy」）角化增厚；**無法刮除**（對比 thrush 可刮除）
-- 組織學：hyperparakeratosis、acanthosis，上棘層有 **「balloon cells」**；病灶細胞可偵測 EBV RNA／蛋白；合併念珠菌感染會更「毛」
-
-### Deep Fungal Infections
-
-- Histoplasmosis、blastomycosis、coccidioidomycosis、cryptococcosis、zygomycosis、aspergillosis 好侵犯口腔與頭頸部
-- 隨 AIDS、癌症治療、器官移植等免疫不全人口增加而增加
-
----
-
----
-
 ## Odontogenic Cysts and Tumors（牙源性囊腫與腫瘤）
 
 ### 發育性囊腫
@@ -296,11 +304,9 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 
 ---
 
-## Upper Airways（上呼吸道：鼻、咽、喉）
+## Nose（鼻）
 
-### Nose
-
-#### Inflammatory Lesions
+### Inflammatory Lesions
 
 | 疾病 | 重點 |
 |---|---|
@@ -317,23 +323,27 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 
 {{< fig "16.8" >}}
 
-#### Necrotizing Lesions of the Nose and Upper Airways
+### Necrotizing Lesions of the Nose and Upper Airways
 
 壞死性潰瘍病灶的三大原因：
 1. **急性黴菌感染**（包括 **mucormycosis**），尤其糖尿病與免疫抑制者
 2. **Granulomatosis with polyangiitis**（舊稱 Wegener granulomatosis）
 3. **Extranodal NK/T-cell lymphoma, nasal type**：腫瘤細胞帶 **EBV**；好發**亞洲或拉丁美洲裔**男性 40–60 歲；常合併潰瘍與細菌感染；未治療幾乎必死；局部病例可放療控制，但易復發
 
-### Nasopharynx
+---
 
-#### Inflammatory Lesions
+## Nasopharynx（鼻咽）
+
+### Inflammatory Lesions
 
 - **Pharyngitis、tonsillitis** 常伴病毒性上呼吸道感染：rhinovirus、echovirus、adenovirus 最常見，其次 influenza、RSV
 - 細菌：**β-hemolytic streptococci** 最常見，其次 S. aureus；可見滲出物與偽膜
 - **Follicular tonsillitis**：扁桃腺（反應性淋巴增生）腫大，隱窩冒出滲出物點點
 - 鏈球菌咽喉炎的重要性在於晚期後遺症：**rheumatic fever**、**glomerulonephritis**
 
-#### Tumors of the Nose, Sinuses, and Nasopharynx
+---
+
+## Tumors of the Nose, Sinuses, and Nasopharynx（鼻、鼻竇與鼻咽腫瘤）
 
 | 腫瘤 | 族群／部位 | 關鍵特徵 |
 |---|---|---|
@@ -347,7 +357,7 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 {{< fig "16.10" >}}
 {{< fig "16.11" >}}
 
-#### Nasopharyngeal Carcinoma
+### Nasopharyngeal Carcinoma
 
 - 三大特色：**地理分布特殊**、緊鄰淋巴組織、與 **EBV** 相關
 - 組織型：**keratinizing SCC**、**nonkeratinizing SCC**、**basaloid SCC**（「lymphoepithelioma」為已不使用的舊稱）
@@ -364,9 +374,11 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 
 {{< fig "16.12" >}}
 
-### Larynx
+---
 
-#### Inflammatory Lesions
+## Larynx（喉）
+
+### Inflammatory Lesions
 
 - **Laryngitis**：過敏、病毒、細菌、化學刺激；常伴上呼吸道感染、**菸害**、**胃食道逆流**；也見於 TB、diphtheria
 - 嬰幼兒氣道小 → 黏膜充血水腫可造成阻塞
@@ -374,7 +386,7 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
   - **Croup** = 兒童 laryngotracheobronchitis，**吸氣性喘鳴（inspiratory stridor）**
 - 重度吸菸者的 laryngitis 易發生鱗狀化生甚至癌
 
-#### Reactive Nodules（Vocal Cord Nodules and Polyps）
+### Reactive Nodules（Vocal Cord Nodules and Polyps）
 
 - 好發**重度吸菸者**或**用聲過度**者（**singer's nodules**），成人為主
 - 位於真聲帶，數毫米、光滑圓形；改變音質、進行性**聲音沙啞**
@@ -382,7 +394,7 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 - 組織學：鱗狀上皮覆蓋（可角化、增生、輕度 dysplasia）+ 疏鬆黏液樣結締組織核心
 - **癌化風險幾乎為零**
 
-#### Squamous Papilloma and Papillomatosis
+### Squamous Papilloma and Papillomatosis
 
 - 良性，位於真聲帶，柔軟外生性，**很少 >1 cm**；手指狀突起 + 纖維血管核心 + 規則鱗狀上皮
 - 成人多單發；兒童常多發 = **juvenile laryngeal papillomatosis**，由 **HPV 6、11** 經產道垂直感染
@@ -390,7 +402,7 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 
 {{< fig "16.13" >}}
 
-#### Carcinoma of the Larynx
+### Carcinoma of the Larynx
 
 - **Hyperplasia → dysplasia → carcinoma in situ → invasive carcinoma** 演進
   - 無 dysplasia 的增生幾乎不會惡化
