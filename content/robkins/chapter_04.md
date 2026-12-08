@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## Edema（水腫）
+## Edema and Effusions（水腫與積液）
 
 ### 定義與概覽
 
@@ -77,6 +77,7 @@ TocOpen: false
 - 嚴重時導致腦疝（herniation through foramen magnum），壓迫腦幹致死
 
 ---
+
 ## Hyperemia and Congestion（充血與鬱血）
 
 兩者都是組織中**血量增加**，但機制不同：
@@ -99,44 +100,13 @@ TocOpen: false
 
 ---
 
-## Hemorrhage（出血）
+## Hemostasis, Hemorrhagic Disorders, and Thrombosis（止血、出血性疾病與血栓）
 
-### 定義
-
-<strong>Hemorrhage（出血）</strong>是指血液從血管逸出，可由以下原因造成：
-- 血管壁損傷
-- 凝血機制缺陷
-- 慢性充血的微血管滲漏
-- 創傷、粥狀硬化、炎症或腫瘤侵蝕
-
-### 出血的類型
-
-| 類型 | 大小 | 形態 | 原因 |
-|------|------|------|------|
-| **Petechiae** | 1-2 mm | 皮膚、黏膜、漿膜上的微小出血 | 血小板減少、血小板功能缺陷、維生素C缺乏 |
-| **Purpura** | 3-5 mm | 較大的出血斑 | 同上+創傷、血管炎、血管脆弱性增加 |
-| **Ecchymoses** | 1-2 cm | 皮下血腫（瘀傷） | 外傷；顏色變化：血紅素（紅藍）→膽紅素（藍綠）→血鐵質（棕黃） |
-
-{{< fig "4.11" >}}
-
-### 臨床意義
-
-**出血的重要性取決於：**
-- **體積**：快速失血超過20%血量可導致低血量休克
-- **速度**：緩慢失血耐受性較好
-- **部位**：腦出血可致命；皮下出血可能無臨床重要性
-
-**其他表現形式：**
-- **Hematoma（血腫）**：組織內血液積聚
-- **體腔出血**：血胸、血心包、血腹、關節腔積血
-- **慢性外出血**（消化性潰瘍、月經過多）→缺鐵性貧血
-
----
-## Hemostasis（止血）
+### Normal Hemostasis（正常止血）
 
 {{< fig "4.4" >}}
 
-### 正常止血機制
+#### 正常止血機制
 
 <strong>Hemostasis（止血）</strong>是防止受損血管出血的精密協調過程，涉及血小板、凝血因子與內皮細胞。
 
@@ -164,7 +134,7 @@ TocOpen: false
    - 體內的抗凝機制（t-PA 等）限制血栓於受損部位
    - 最終由 fibrinolytic system 溶解血栓並修復組織
 
-### 血小板的功能
+#### 血小板的功能
 
 **結構**：骨髓中 megakaryocytes 脫落的無核盤狀碎片。
 
@@ -188,7 +158,7 @@ TocOpen: false
 
 {{< fig "4.5" >}}
 
-### Coagulation Cascade（凝血級聯）
+#### Coagulation Cascade（凝血級聯）
 
 凝血因子以順序性酶反應將 fibrinogen 轉化為不溶性纖維蛋白網。
 
@@ -214,7 +184,7 @@ TocOpen: false
 {{< fig "4.7" >}}
 {{< fig "4.9" >}}
 
-### Endothelium 的 dual role
+#### Endothelium 的 dual role
 
 內皮細胞是止血的核心調節者，同時具有抗血栓與促血栓特性：
 
@@ -233,16 +203,47 @@ TocOpen: false
 {{< fig "4.8" >}}
 {{< fig "4.10" >}}
 
----
-## Thrombosis（血栓形成）
+### Hemorrhagic Disorders（出血性疾病）
+
+#### 定義
+
+<strong>Hemorrhage（出血）</strong>是指血液從血管逸出，可由以下原因造成：
+- 血管壁損傷
+- 凝血機制缺陷
+- 慢性充血的微血管滲漏
+- 創傷、粥狀硬化、炎症或腫瘤侵蝕
+
+#### 出血的類型
+
+| 類型 | 大小 | 形態 | 原因 |
+|------|------|------|------|
+| **Petechiae** | 1-2 mm | 皮膚、黏膜、漿膜上的微小出血 | 血小板減少、血小板功能缺陷、維生素C缺乏 |
+| **Purpura** | 3-5 mm | 較大的出血斑 | 同上+創傷、血管炎、血管脆弱性增加 |
+| **Ecchymoses** | 1-2 cm | 皮下血腫（瘀傷） | 外傷；顏色變化：血紅素（紅藍）→膽紅素（藍綠）→血鐵質（棕黃） |
+
+{{< fig "4.11" >}}
+
+#### 臨床意義
+
+**出血的重要性取決於：**
+- **體積**：快速失血超過20%血量可導致低血量休克
+- **速度**：緩慢失血耐受性較好
+- **部位**：腦出血可致命；皮下出血可能無臨床重要性
+
+**其他表現形式：**
+- **Hematoma（血腫）**：組織內血液積聚
+- **體腔出血**：血胸、血心包、血腹、關節腔積血
+- **慢性外出血**（消化性潰瘍、月經過多）→缺鐵性貧血
+
+### Thrombosis（血栓形成）
 
 {{< fig "4.16" >}}
 
-### 定義
+#### 定義
 
 <strong>Thrombosis（血栓形成）</strong>是指在未受創傷、完整的血管內形成血塊（thrombus）。
 
-### Virchow's Triad
+#### Virchow's Triad
 
 血栓形成的三大主要異常：
 
@@ -252,7 +253,7 @@ TocOpen: false
 
 {{< fig "4.12" >}}
 
-### 內皮細胞損傷
+#### 內皮細胞損傷
 
 這是心臟與 arterial circulation 血栓形成的根本原因（高血流剪切力本身就會抑制血栓形成）。
 
@@ -261,12 +262,12 @@ TocOpen: false
 - 減少 protein C 與 tissue factor pathway inhibitor 的表達
 - 分泌 PAI，抑制纖溶
 
-### 血流異常
+#### 血流異常
 
 - **渦流（Turbulence）**：arterial/心內血栓；造成內皮活化與功能障礙，形成 stasis pockets
 - **停滯（Stasis）**：靜脈血栓形成的最重要因素；正常層流時血小板與紅血球集中於血管中央，與內皮隔離；stasis 使血小板靠近內皮並活化
 
-### 高凝狀態
+#### 高凝狀態
 
 **遺傳性：**
 - **Factor V Leiden**：對 activated protein C 的抵抗→靜脈血栓栓塞風險增加
@@ -282,7 +283,7 @@ TocOpen: false
 
 {{< fig "4.13" >}}
 
-### 血栓的形態與種類
+#### 血栓的形態與種類
 
 **Arterial/心內血栓**：
 - 在血流快速的環境中形成
@@ -319,13 +320,14 @@ TocOpen: false
 {{< fig "4.15" >}}
 
 ---
-## Thromboembolism（血栓栓塞）
+
+## Embolism（栓塞）
 
 ### 定義與類型
 
 <strong>Thromboembolism（血栓栓塞症）</strong>是指血栓脫落後隨血流遷移並堵塞遠端血管。
 
-### 靜脈血栓栓塞症（VTE）
+### Pulmonary Embolism and Venous Thromboembolism（肺栓塞與靜脈血栓栓塞）
 
 **深層靜脈血栓形成（DVT）**：
 - 最常見於小腿深層靜脈
@@ -338,7 +340,7 @@ TocOpen: false
 - 臨床表現：呼吸困難、胸痛、發紺、心搏過速
 - 大塊栓塞可導致急性右心衰竭與猝死
 
-### 其他類型的栓塞（Other Forms of Embolism）
+### Systemic, Fat, Air, and Amniotic Fluid Embolism（其他類型的栓塞）
 
 - **Systemic thromboembolism（全身性血栓栓塞）**：約 80% 來自**心內附壁血栓**（左心室梗塞後、心房顫動、擴張的左心房），其餘來自主動脈瘤、潰瘍的粥狀斑塊、瓣膜贅生物；<strong>反常栓塞（paradoxical embolism）</strong>是靜脈栓子經心內缺損（開放性卵圓孔、心室中隔缺損）進入動脈系統；主要栓塞到**下肢**（約 75%）與**腦**
 - **Fat and marrow embolism（脂肪與骨髓栓塞）**：
@@ -362,7 +364,9 @@ TocOpen: false
   - 原因：產科或腹腔鏡手術、胸壁外傷、中心靜脈導管操作
   - **減壓病（decompression sickness，潛水夫病）**：從高壓環境（潛水）太快上升 → 溶在血液與組織中的**氮氣**形成氣泡 → 肌肉與關節疼痛（「the bends」）、肺水腫與呼吸困難（「the chokes」）；慢性型為**沉箱病**，造成**骨缺血性壞死**（股骨頭、肱骨頭）；治療為**高壓氧艙**
 
-### 梗死（Infarction）
+---
+
+## Infarction（梗塞）
 
 血栓栓塞導致遠端組織缺血，若缺血持續超過組織耐受臨界值（通常約6小時），則發生**組織梗死（infarction）**。
 
@@ -391,6 +395,7 @@ TocOpen: false
 {{< fig "4.20" >}}
 
 ---
+
 ## Shock（休克）
 
 ### 定義與分期
@@ -444,6 +449,7 @@ TocOpen: false
 - **心**：心肌抑制
 
 ---
+
 ## Summary
 
 - Edema 源於 hydrostatic pressure 與 colloid osmotic pressure 之間的失衡；可分為 transudate 與 exudate

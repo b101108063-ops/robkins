@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## Causes of Cell Injury（細胞損傷的原因）
+## Overview of Cellular Responses to Stress and Noxious Stimuli（細胞對壓力與傷害刺激的反應）
 
 {{< fig "2.4" >}}
 
@@ -42,6 +42,7 @@ TocOpen: false
 {{< fig "2.2" >}}
 
 ---
+
 ## Reversible Cell Injury（可逆性細胞損傷）
 
 {{< fig "2.3" >}}
@@ -65,7 +66,10 @@ TocOpen: false
 當細胞暴露於特定藥物（如 barbiturates）時，平滑內質網（smooth ER）會增生，這是內質網中執行藥物代謝（cytochrome P-450 系統）的部分。這種適應提升了細胞對持續化學暴露的耐受力。
 
 ---
-## Irreversible Cell Injury（不可逆損傷的轉折點）
+
+## Cell Death（細胞死亡）
+
+### From Reversible to Irreversible Injury（不可逆損傷的轉折點）
 
 當細胞進入不可逆損傷階段，即使移除有害刺激也無法恢復。此階段的標誌包括：
 
@@ -75,17 +79,16 @@ TocOpen: false
 
 臨床上，心肌細胞缺血 1–2 分鐘後即失去收縮能力，但需缺血 20–30 分鐘才會死亡——功能喪失遠早於形態學可見的細胞死亡。
 
----
-## Necrosis（壞死）
+### Necrosis（壞死）
 
 {{< fig "2.9" >}}
 {{< fig "2.11" >}}
 
-### 定義與基本概念
+#### 定義與基本概念
 
 Necrosis 是細胞死亡的一種形式，以細胞膜結構破壞、細胞內酶漏出並消化自身為特徵。由於細胞內容物外漏，necrosis 必然伴隨周圍組織的**炎症反應（inflammation）**——這是區分 necrosis 與 apoptosis 的關鍵。
 
-### 發生機制
+#### 發生機制
 
 壞死發生的根本原因是 **ATP 生成的衰竭**：
 - 缺氧或粒線體毒素破壞粒線體功能
@@ -94,7 +97,7 @@ Necrosis 是細胞死亡的一種形式，以細胞膜結構破壞、細胞內�
 
 {{< fig "2.21" >}}
 
-### 形態學特徵
+#### 形態學特徵
 
 **細胞質變化：**
 - 嗜酸性增加（eosin 染色加深）
@@ -110,7 +113,7 @@ Necrosis 是細胞死亡的一種形式，以細胞膜結構破壞、細胞內�
 **壞死細胞的結局：**
 - 被吞噬細胞吞噬或在鈣離子存在下與脂肪酸結合→鈣化（dystrophic calcification）
 
-### 壞死組織型態的六種模式
+#### 壞死組織型態的六種模式
 
 | 壞死類型 | 典型情境 | 關鍵特徵 |
 |---------|---------|---------|
@@ -125,10 +128,9 @@ Necrosis 是細胞死亡的一種形式，以細胞膜結構破壞、細胞內�
 {{< fig "2.8" >}}
 {{< fig "2.10" >}}
 
----
-## Apoptosis（細胞凋亡）
+### Apoptosis（細胞凋亡）
 
-### 定義與基本概念
+#### 定義與基本概念
 
 Apoptosis（細胞凋亡）是一種受調控的 cell death 形式，細胞啟動自身酶系統降解核 DNA 與細胞質蛋白。**細胞膜保持完整**，細胞碎片以 apoptotic bodies 的形式被迅速吞噬，因此**不伴隨發炎反應**。
 
@@ -136,9 +138,9 @@ Apoptosis 在生理與病理情境中均扮演關鍵角色：
 - 生理上：發育過程中的結構重塑、免疫系統消除自體反應淋巴球、組織平衡
 - 病理上：DNA 損傷、錯誤折疊蛋白累積、病毒感染後清除受感染細胞
 
-### 兩種主要活化途徑
+#### 兩種主要活化途徑
 
-#### 內在性（粒線體）途徑
+##### 內在性（粒線體）途徑
 
 這是大多數生理與病理情境下 apoptosis 的主要途徑。
 
@@ -151,7 +153,7 @@ Apoptosis 在生理與病理情境中均扮演關鍵角色：
 - Cytochrome c 與 Apaf-1 形成 apoptosome，激活 **caspase-9**
 - 級聯反應激活 effector caspases（caspase-3、-6、-7）→細胞核與細胞質蛋白被切割，細胞碎片形成 apoptotic bodies
 
-#### 外在性（死亡受體）途徑
+##### 外在性（死亡受體）途徑
 
 許多細胞表面表達 **死亡受體（death receptors）**，屬於 TNF receptor 家族。
 
@@ -165,7 +167,7 @@ Apoptosis 在生理與病理情境中均扮演關鍵角色：
 
 {{< fig "2.15" >}}
 
-### Apoptosis 的特徵比較
+#### Apoptosis 的特徵比較
 
 | 特徵 | Apoptosis | Necrosis |
 |------|----------|---------|
@@ -180,16 +182,15 @@ Apoptosis 在生理與病理情境中均扮演關鍵角色：
 {{< fig "2.13" >}}
 {{< fig "2.14" >}}
 
----
-## Other Regulated Cell Death Pathways（其他受調控的細胞死亡）
+### Other Mechanisms of Cell Death（其他細胞死亡機制）
 
-### Necroptosis
+#### Necroptosis
 
 - 由 **TNF receptor**  engagement 啟動，但與外在性 apoptosis 不同的是，**RIP kinases** 被激活
 - 導致細胞結構溶解（類似 necrosis），同時具有 apoptosis 的受調控特徵
 - 被假設在缺血-再灌注損傷及 TNF 驅動的發炎疾病中扮演重要角色
 
-### Pyroptosis
+#### Pyroptosis
 
 - 與 **inflammasome**（細胞質危險信號感知複合體）的活化密切相關
 - 激活 caspase-1（及相關 caspase-11/4/5）
@@ -197,7 +198,7 @@ Apoptosis 在生理與病理情境中均扮演關鍵角色：
 - 名稱來自希臘文「pyro」（火），反映其與發熱的關聯
 - 是宿主對某些感染微生物的防禦機制
 
-### Autophagy
+### Autophagy（自噬）
 
 Autophagy（「自己吃自己」）是細胞透過溶酶體降解自身組分的過程，在營養匱乏時提供生存優勢。
 
@@ -307,7 +308,7 @@ Autophagy（「自己吃自己」）是細胞透過溶酶體降解自身組分�
 
 ---
 
-## Clinicopathologic Correlations（臨床病理相關性）
+## Clinicopathologic Correlations: Selected Examples of Cell Injury and Death（臨床病理相關性）
 
 ### Hypoxia and Ischemia（缺氧與缺血）
 
@@ -347,7 +348,7 @@ Autophagy（「自己吃自己」）是細胞透過溶酶體降解自身組分�
 
 ---
 
-## Cellular Adaptations（細胞適應）
+## Adaptations of Cellular Growth and Differentiation（細胞生長與分化的適應）
 
 面對增加的 workload、hormonal stimulation 或環境 stress，細胞可啟動一系列適應性變化，以維持生存並滿足功能需求。
 
@@ -417,6 +418,7 @@ Autophagy（「自己吃自己」）是細胞透過溶酶體降解自身組分�
 細胞大小、形狀、排列失去正常一致性，且細胞核與細胞質比例增大。這是一種**癌前病變（premalignant lesion）**，可見於宮頸，子宮內膜及呼吸道。
 
 ---
+
 ## Intracellular Accumulations（細胞內堆積）
 
 {{< fig "2.29" >}}
@@ -457,7 +459,8 @@ Autophagy（「自己吃自己」）是細胞透過溶酶體降解自身組分�
 {{< fig "2.33" >}}
 
 ---
-### Pathologic Calcification（病理性鈣化）
+
+## Pathologic Calcification（病理性鈣化）
 
 鈣鹽異常沉積在組織中，常伴隨鐵、鎂等礦物質。
 
@@ -501,6 +504,7 @@ Autophagy（「自己吃自己」）是細胞透過溶酶體降解自身組分�
 SASP 可誘導鄰近細胞的衰老樣變化，並激活免疫系統清除衰老細胞，但也可促進慢性發炎與組織功能障礙。
 
 ---
+
 ## Summary
 
 - Cell injury 的根本原因是 ATP 生成受損或細胞膜、粒線體、細胞核結構的破壞
