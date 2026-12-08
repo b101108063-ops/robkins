@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## Innate Immunity
+## Innate Immunity（先天免疫）
 
 {{< fig "6.1" >}}
 
@@ -45,9 +45,10 @@ PRRs 辨識兩類危險信號：
 - Caspase-1 切割 pro-IL-1β 為活性 IL-1β，誘導發炎與發燒
 
 {{< fig "6.2" >}}
+{{< fig "6.3" >}}
 
 ---
-## Adaptive Immunity
+## Adaptive Immunity（後天免疫）
 
 適應性免疫由淋巴球及其產物（抗體）執行，能識別幾乎無限多樣的抗原。
 
@@ -60,8 +61,9 @@ PRRs 辨識兩類危險信號：
 {{< fig "6.12" >}}
 
 ---
-## Cells and Tissues of the Immune System
+## Cells and Tissues of the Immune System（免疫系統的細胞與組織）
 
+{{< fig "6.8" >}}
 {{< fig "6.38" >}}
 
 ### T Lymphocytes
@@ -85,6 +87,7 @@ PRRs 辨識兩類危險信號：
 | **TH17** | IL-17、IL-22 | 招募嗜中性球，對抗細胞外細菌與真菌 |
 
 {{< fig "6.5" >}}
+{{< fig "6.11" >}}
 
 ### B Lymphocytes
 
@@ -121,7 +124,7 @@ NK cells 源自 common lymphoid progenitor，是固有免疫的重要細胞：
 {{< fig "6.4" >}}
 
 ---
-## Antigen-Presenting Cells（APCs）
+## Antigen-Presenting Cells（抗原呈現細胞，APCs）
 
 <strong>樹突細胞（DCs）</strong>是初始化 T cell 反應最重要的 APCs：
 - 存在於微生物入侵部位與所有組織的間隙
@@ -135,7 +138,7 @@ NK cells 源自 common lymphoid progenitor，是固有免疫的重要細胞：
 {{< fig "6.7" >}}
 
 ---
-## Cytokines
+## Cytokines（細胞激素）
 
 **細胞激素**是免疫系統的 messenger molecules，關鍵角色包括：
 
@@ -147,7 +150,7 @@ NK cells 源自 common lymphoid progenitor，是固有免疫的重要細胞：
 - **TGF-β、IL-10**：抑制並終止免疫反應
 
 ---
-## Hypersensitivity Reactions
+## Hypersensitivity Reactions（過敏反應）
 
 過度或不當的免疫反應導致組織損傷，稱為**過敏反應（hypersensitivity）**。
 
@@ -163,6 +166,8 @@ NK cells 源自 common lymphoid progenitor，是固有免疫的重要細胞：
 - 局部性：過敏性鼻炎、花粉症、氣喘、蕁麻疹
 
 **治療**：腎上腺素（緊急）、抗組織胺、糖皮質激素
+
+{{< fig "6.15" >}}
 
 ### Type II（Antibody-Mediated Cytotoxic）
 
@@ -206,9 +211,10 @@ NK cells 源自 common lymphoid progenitor，是固有免疫的重要細胞：
 - 慢性氣喘
 
 {{< fig "6.19" >}}
+{{< fig "6.20" >}}
 
 ---
-## Autoimmune Diseases
+## Autoimmune Diseases（自體免疫疾病）
 
 ### 發病機制
 
@@ -222,7 +228,14 @@ NK cells 源自 common lymphoid progenitor，是固有免疫的重要細胞：
 - **Peripheral tolerance failure**：Treg（regulatory T cells）功能缺陷、淋巴球活化閾值降低、分子模擬（外來抗原與自體抗原結構相似）
 - **Fas/FasL 途徑缺陷**：導致淋巴球凋亡清除失敗
 
+{{< fig "6.21" >}}
+{{< fig "6.22" >}}
+{{< fig "6.23" >}}
+
 ### 全身性自體免疫疾病
+
+{{< fig "6.29" >}}
+{{< fig "6.32" >}}
 
 #### Systemic Lupus Erythematosus（SLE）
 
@@ -246,6 +259,7 @@ SLE 是一種全身性自體免疫疾病，特徵為<strong>抗核抗體（ANAs�
 - WHO 分類：Class I-VI
 - Class III/IV（proliferative lupus nephritis）最嚴重
 
+{{< fig "6.24" >}}
 {{< fig "6.25" >}}
 {{< fig "6.26" >}}
 {{< fig "6.27" >}}
@@ -279,7 +293,7 @@ SLE 是一種全身性自體免疫疾病，特徵為<strong>抗核抗體（ANAs�
 | **Goodpasture syndrome** | Type IV collagen（腎絲球與肺泡基底膜） | 抗基底膜抗體→腎炎、肺出血 |
 
 ---
-## Immunodeficiency Disorders
+## Immunodeficiency Disorders（免疫缺陷）
 
 ### 先天性免疫缺乏
 
@@ -310,8 +324,15 @@ SLE 是一種全身性自體免疫疾病，特徵為<strong>抗核抗體（ANAs�
 - 伺機性腫瘤：Kaposi sarcoma（非何杰金淋巴瘤）、Burkitt lymphoma
 - 體重減輕、慢性腹瀉、認知功能障礙
 
+{{< fig "6.39" >}}
+{{< fig "6.40" >}}
+{{< fig "6.41" >}}
+{{< fig "6.42" >}}
+{{< fig "6.43" >}}
+{{< fig "6.44" >}}
+
 ---
-## Transplant Rejection
+## Transplant Rejection（移植排斥）
 
 {{< fig "6.33" >}}
 {{< fig "6.34" >}}
@@ -324,6 +345,8 @@ SLE 是一種全身性自體免疫疾病，特徵為<strong>抗核抗體（ANAs�
 | **Hyperacute rejection** | 分鐘至數小時 | 預存抗體（ABO 或抗-HLA）結合移植血管內皮→補體活化→血栓形成 | 廣泛血栓、缺血性壞死 |
 | **Acute rejection** | 數天至數週 | T cells（細胞性）或抗體（體液性）攻擊移植器官 | 間隙淋巴球浸潤（細胞性）或血管炎（體液性） |
 | **Chronic rejection** | 數月至數年 | 抗體對血管內皮慢性損傷→fibrosis、atherosclerosis | 血管周圍纖維化、實質萎縮 |
+
+{{< fig "6.37" >}}
 
 ### 免疫抑制治療
 
@@ -351,26 +374,8 @@ SLE 是一種全身性自體免疫疾病，特徵為<strong>抗核抗體（ANAs�
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
-{{< fig "6.3" >}}
-{{< fig "6.8" >}}
-{{< fig "6.11" >}}
-{{< fig "6.15" >}}
-{{< fig "6.20" >}}
-{{< fig "6.21" >}}
-{{< fig "6.22" >}}
-{{< fig "6.23" >}}
-{{< fig "6.24" >}}
-{{< fig "6.29" >}}
-{{< fig "6.32" >}}
-{{< fig "6.37" >}}
-{{< fig "6.39" >}}
-{{< fig "6.40" >}}
-{{< fig "6.41" >}}
-{{< fig "6.42" >}}
-{{< fig "6.43" >}}
-{{< fig "6.44" >}}
 {{< fig "6.45" >}}
 {{< fig "6.46" >}}
 {{< fig "6.47" >}}

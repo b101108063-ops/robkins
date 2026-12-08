@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## Environmental Diseases
+## Environmental Diseases（環境疾病）
 
 ### Physical Injuries
 
@@ -85,9 +85,13 @@ TocOpen: false
 {{< fig "9.17" >}}
 {{< fig "9.18" >}}
 {{< fig "9.19" >}}
+{{< fig "9.20" >}}
 
 ---
-## Nutritional Diseases
+## Nutritional Diseases（營養疾病）
+
+{{< fig "9.21" >}}
+{{< fig "9.22" >}}
 
 ### 肥胖（Obesity）
 
@@ -201,7 +205,7 @@ Wernicke-Korsakoff 症候群最常見於慢性酒精中毒者（因酒精減少 
 見 Chapter 12——缺鐵性貧血。
 
 ---
-## Toxic Disorders
+## Toxic Disorders（中毒疾病）
 
 ### 藥物毒性
 
@@ -249,6 +253,10 @@ Wernicke-Korsakoff 症候群最常見於慢性酒精中毒者（因酒精減少 
 | **砷（Arsenic）** | 農藥（含砷殺蟲劑）、污染水源、某些傳統藥物 | **急性**：嚴重胃腸道炎症（嘔吐、腹瀉、米湯樣便）、心臟毒性、意識障礙；**慢性**：**Mee lines**（指甲白色橫紋）、**Raindrop pigmentation**（雨滴狀色素沉著）、末梢神經病變（感覺異常、無力）、增加皮膚癌與肺癌風險 |
 | **鎘（Cadmium）** | 工業（電鍍、焊接）、吸菸、食物（污染土壤種植的作物） | **腎臟**：近端腎小管損傷（Fanconi 症候群——aminoaciduria、glycosuria、phosphaturia、骨質軟化）；**肺臟**：吸入性肺炎、肺癌；**骨骼**：軟骨病與骨質疏鬆（itai-itai disease） |
 
+{{< fig "9.4" >}}
+{{< fig "9.5" >}}
+{{< fig "9.6" >}}
+
 ---
 ## Summary
 
@@ -265,18 +273,12 @@ Wernicke-Korsakoff 症候群最常見於慢性酒精中毒者（因酒精減少 
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
 {{< fig "9.1" >}}
 {{< fig "9.2" >}}
 {{< fig "9.3" >}}
-{{< fig "9.4" >}}
-{{< fig "9.5" >}}
-{{< fig "9.6" >}}
 {{< fig "9.7" >}}
 {{< fig "9.8" >}}
 {{< fig "9.10" >}}
 {{< fig "9.14" >}}
-{{< fig "9.20" >}}
-{{< fig "9.21" >}}
-{{< fig "9.22" >}}

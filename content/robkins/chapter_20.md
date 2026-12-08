@@ -21,11 +21,11 @@ TocOpen: false
 
 ---
 
-## 1. 臨床症候群與腎絲球損傷
+## Clinical Manifestations of Renal Diseases（臨床症候群與腎絲球損傷）
 
 {{< fig "20.47" >}}
 
-### 1.1 Nephrotic Syndrome
+### Nephrotic Syndrome
 
 Nephrotic syndrome 的四大特徵：
 
@@ -44,7 +44,7 @@ Nephrotic syndrome 的四大特徵：
 
 ---
 
-### 1.2 Nephritic Syndrome
+### Nephritic Syndrome
 
 Nephritic syndrome 的特徵：
 
@@ -59,7 +59,7 @@ Nephritic syndrome 的特徵：
 
 ---
 
-### 1.3 其他臨床表現
+### 其他臨床表現
 
 | 臨床表現 | 特點 |
 |----------|------|
@@ -71,9 +71,9 @@ Nephritic syndrome 的特徵：
 | **腎結石（Nephrolithiasis）** | 泌尿道收集系統中形成結石，表現為腎絞痛與血尿 |
 
 ---
-## 2. 腎絲球疾病
+## Glomerular Diseases（腎絲球疾病）
 
-### 2.1 腎絲球顯微結構
+### 腎絲球顯微結構
 
 腎絲球由毛細血管網組成，外覆兩層上皮細胞：
 
@@ -96,7 +96,7 @@ Nephritic syndrome 的特徵：
 
 ---
 
-### 2.2 腎絲球損傷機制
+### 腎絲球損傷機制
 
 大多數原發性與續發性腎絲球疾病的發病都有**免疫機制**參與。兩種抗體在腎絲球沉積的機制已確認：
 
@@ -155,9 +155,11 @@ Nephritic syndrome 的特徵：
 | **T 淋巴細胞與血小板** | 參與腎絲球損傷 |
 | **腎絲球固有細胞** | 上皮、mesangial 與內皮細胞可被刺激分泌細胞激素、花生四烯酸代謝物、生長因子、一氧化氮 |
 
+{{< fig "20.6" >}}
+
 ---
 
-### 2.3 Podocyte 損傷
+### Podocyte 損傷
 
 **損傷原因：** 抗 podocyte 抗原的抗體、毒素、特定細胞激素，或循環因子（如某些 FSGS 病例）
 
@@ -165,9 +167,11 @@ Nephritic syndrome 的特徵：
 
 **關鍵連結：** Slit diaphragm 的喪失與蛋白尿的發生高度相關。Slit diaphragm 結構成分（如 **nephrin**、**podocin**）的 germline 突變也與罕見遺傳性 nephrotic syndrome 相關。
 
+{{< fig "20.7" >}}
+
 ---
 
-### 2.4 臨床症候群與腎絲球損傷機制摘要
+### 臨床症候群與腎絲球損傷機制摘要
 
 | 重點 | 說明 |
 |------|------|
@@ -177,9 +181,9 @@ Nephritic syndrome 的特徵：
 | **補體單獨活化** | 後天或遺傳缺陷可在無抗體的情況下活化補體 |
 
 ---
-## 3. 原發性腎絲球疾病
+## Primary Glomerular Diseases（原發性腎絲球疾病）
 
-### 3.1 Minimal-Change Disease（MCD）
+### Minimal-Change Disease（MCD）
 
 **定義：** 相對良性疾病，是兒童 nephrotic syndrome 最常見的原因。光學顯微鏡下腎絲球外觀正常，電子顯微鏡可見瀰漫性 podocyte 足狀突起 washout。可發生在任何年齡，但 **1–7 歲**最常見。
 
@@ -219,7 +223,7 @@ Nephritic syndrome 的特徵：
 
 ---
 
-### 3.2 Focal Segmental Glomerulosclerosis（FSGS）
+### Focal Segmental Glomerulosclerosis（FSGS）
 
 **定義：** 特徵是部分（非全部）腎絲球硬化，且只涉及每個受影響腎絲球的一部分。可為<strong>原發（特發）</strong>或**續發**於 HIV 感染、heroin 濫用、其他 GN 形式、腎元喪失的適應不良或遺傳形式。
 
@@ -267,7 +271,7 @@ Nephritic syndrome 的特徵：
 
 ---
 
-### 3.3 Membranous Nephropathy（MN）
+### Membranous Nephropathy（MN）
 
 **定義：** 特徵是沿 GBM **subepithelial** 位置有含免疫球蛋白的沉積物。初期光學顯微鏡下腎絲球可能正常，充分發展病例顯示毛細血管壁瀰漫性增厚。
 
@@ -320,7 +324,7 @@ Nephritic syndrome 的特徵：
 
 ---
 
-### 3.4 Membranoproliferative Glomerulonephritis（MPGN）
+### Membranoproliferative Glomerulonephritis（MPGN）
 
 **定義：** 在組織學上表現為 GBM 與 mesangium 的改變以及腎絲球細胞增殖。約佔兒童與成人特發性 nephrotic syndrome 的 **5%–10%**。
 
@@ -363,7 +367,7 @@ Nephritic syndrome 的特徵：
 
 ---
 
-### 3.5 C3 Glomerulopathy
+### C3 Glomerulopathy
 
 **定義：** 包括 **dense deposit disease**（前 MPGN II 型）與 **C3 glomerulonephritis**，屬相對罕見疾病，有共同的臨床、組織學與致病特徵，由**補體替代途徑的調控失常**引起。
 
@@ -389,7 +393,7 @@ Nephritic syndrome 的特徵：
 
 ---
 
-### 3.6 Acute Postinfectious（Poststreptococcal）Glomerulonephritis
+### Acute Postinfectious（Poststreptococcal）Glomerulonephritis
 
 **定義：** 由腎絲球中免疫複合體沉積引起，導致腎絲球細胞增殖與損傷及白血球浸潤（尤其 neutrophils）。典型見於 poststreptococcal GN，β-溶血性鏈球菌的特定「nephritogenic」菌株可引發腎絲球疾病。
 
@@ -429,7 +433,7 @@ Nephritic syndrome 的特徵：
 
 ---
 
-### 3.7 IgA Nephropathy
+### IgA Nephropathy
 
 **定義：** 復發性顯微鏡或肉眼血尿最常見原因之一，也是全球腎穿刺最常發現的腎絲球疾病。通常影響兒童與年輕成人，在非特異性上呼吸道感染後 **1–2 天內**以肉眼血尿發病。
 
@@ -473,7 +477,7 @@ Nephritic syndrome 的特徵：
 
 ---
 
-### 3.8 Hereditary Nephritis（遺傳性腎炎）
+### Hereditary Nephritis（遺傳性腎炎）
 
 **定義：** 由 GBM 蛋白編碼基因突變引起的一組腎絲球疾病。最常見：**Alport syndrome** 與 **thin basement membrane disease**。
 
@@ -500,7 +504,7 @@ Nephritic syndrome 的特徵：
 
 ---
 
-### 3.9 Rapidly Progressive Glomerulonephritis（RPGN）
+### Rapidly Progressive Glomerulonephritis（RPGN）
 
 **定義：** 特徵是 **crescents** 存在（crescentic GN），多數似乎是免疫學媒介的。臨床特徵是腎功能快速喪失、nephritic syndrome 的實驗室發現，通常有嚴重寡尿。**不及治療，可在數週至數月內快速導致腎衰竭。**
 
@@ -529,9 +533,9 @@ Nephritic syndrome 的特徵：
 | 治療 | **Anti-GBM 病變**對血漿置換有反應；其他類型通常無反應 |
 
 ---
-## 4. 腎小管間質疾病
+## Diseases Affecting Tubules and Interstitium（腎小管間質疾病）
 
-### 4.1 Acute Pyelonephritis（急性腎盂腎炎）
+### Acute Pyelonephritis（急性腎盂腎炎）
 
 **定義：** 腎臟的急性感染性炎症，主要由細膀胱向上蔓延到腎臟集合系統引起。
 
@@ -554,7 +558,9 @@ Nephritic syndrome 的特徵：
 | **肉眼** | 膿腫形成與受影響區域的黃白色條紋 |
 | **顯微鏡** | 間質膿性滲出物，腎小管腔中充滿**中性白血球**；較大的膿腫可能破入皮質或穿透腎包膜 |
 
-### 4.2 Chronic Pyelonephritis（慢性腎盂腎炎）
+{{< fig "20.28" >}}
+
+### Chronic Pyelonephritis（慢性腎盂腎炎）
 
 **定義：** 腎臟的慢性疤痕化過程，通常與復發性泌尿道感染或 **vesicoureteral reflux** 相關。
 
@@ -563,11 +569,11 @@ Nephritic syndrome 的特徵：
 | **機制** | 膀胱輸尿管逆流（VUR）使尿液從膀胱回流到輸尿管與腎盂；是兒童慢性腎盂腎炎最重要原因 |
 | **形態學** | 腎臟不對稱疤痕化，與受影響區域的乳頭收縮相關；顯微鏡下：間質纖維化、腎小管萎縮（伴甲狀腺膠質的「thyroidization」）、慢性炎症細胞浸潤與血管增厚 |
 
-### 4.3 Tubulointerstitial Nephritis（間質性腎炎）
+### Tubulointerstitial Nephritis（間質性腎炎）
 
 | 類型 | 說明 |
 |------|------|
-| **急性過敏性間質性腎炎** | 常見的藥物不良反應；由 **β-lactam 抗生素**、**NSAIDs**、**磺胺類**藥物與多种其他藥物引起；形態學：間質水腫、**CD4+ T 細胞**為主的浸潤與嗜酸性白血球 |
+| **急性過敏性間質性腎炎** | 常見的藥物不良反應；由 **β-lactam 抗生素**、**NSAIDs**、**磺胺類**藥物與多種其他藥物引起；形態學：間質水腫、**CD4+ T 細胞**為主的浸潤與嗜酸性白血球 |
 | **TINU syndrome** | 間質性腎炎-葡萄膜炎症候群；自體免疫疾病，特發性或與其他自體免疫疾病相關 |
 
 {{< fig "20.32" >}}
@@ -581,9 +587,9 @@ Nephritic syndrome 的特徵：
 | **間質性腎炎** | 可由藥物過敏（NSAIDs、β-lactams）、感染或自體免疫引起 |
 
 ---
-## 5. 腎臟血管疾病
+## Diseases Involving Blood Vessels（腎臟血管疾病）
 
-### 5.1 Hypertensive Nephrosclerosis（高血壓性腎硬化）
+### Hypertensive Nephrosclerosis（高血壓性腎硬化）
 
 **定義：** 長期未控制的高血壓導致腎臟小血管（特別是小葉間動脈與小輸入小動脈）受損。
 
@@ -595,8 +601,9 @@ Nephritic syndrome 的特徵：
 > 高血壓性腎硬化是終末期腎臟疾病**越來越常見**的原因。
 
 {{< fig "20.35" >}}
+{{< fig "20.36" >}}
 
-### 5.2 Thrombotic Microangiopathy（血栓性微血管病變，TMA）
+### Thrombotic Microangiopathy（血栓性微血管病變，TMA）
 
 **定義：** 涉及腎臟微血管床，表現為血管內皮損傷導致**纖維素性血栓形成**與**紅血球破碎（schistocytes）**。
 
@@ -617,9 +624,12 @@ Nephritic syndrome 的特徵：
 | **血栓性微血管病變** | 腎絲球與腎臟微血管的纖維素性血栓形成；可由 Shiga toxin、補體 dysregulation 或 ADAMTS13 缺乏引起 |
 
 ---
-## 6. 囊性疾病
+## Cystic Diseases of the Kidney（囊性疾病）
 
-### 6.1 Autosomal Dominant Polycystic Kidney Disease（ADPKD）
+{{< fig "20.42" >}}
+{{< fig "20.45" >}}
+
+### Autosomal Dominant Polycystic Kidney Disease（ADPKD）
 
 **定義：** 最常見的遺傳性腎臟疾病。主要由 **PKD1（約 85%）** 或 **PKD2（約 15%）** 基因突變引起，在美國影響約 50 萬人。
 
@@ -645,7 +655,7 @@ Nephritic syndrome 的特徵：
 
 ---
 
-### 6.2 Autosomal Recessive Polycystic Kidney Disease（ARPKD）
+### Autosomal Recessive Polycystic Kidney Disease（ARPKD）
 
 | 項目 | 說明 |
 |------|------|
@@ -656,14 +666,14 @@ Nephritic syndrome 的特徵：
 
 ---
 
-### 6.3 Medullary Cystic Kidney Disease
+### Medullary Cystic Kidney Disease
 
 **定義：** 包括 **medullary sponge kidney** 與 related disorders，涉及腎臟髓質的囊腫形成，導致腎小管功能障礙與**進行性腎功能喪失**。
 
 {{< fig "20.44" >}}
 
 ---
-## 7. 重要數值與分類總整理
+## Summary（重要數值與分類總整理）
 
 | 疾病 | 發生率 | 預後關鍵數據 |
 |------|--------|--------------|
@@ -677,7 +687,7 @@ Nephritic syndrome 的特徵：
 | **C3 Glomerulopathy** | 罕見 | 29% 中位 28 個月後 ESRD；85% 移植後復發 |
 
 ---
-## 8. 免疫螢光染色模式診斷要點
+## Review: Immunofluorescence Patterns（免疫螢光染色診斷要點）
 
 | 螢光模式 | 疾病 |
 |----------|------|
@@ -690,21 +700,15 @@ Nephritic syndrome 的特徵：
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
-{{< fig "20.6" >}}
-{{< fig "20.7" >}}
 {{< fig "20.21" >}}
 {{< fig "20.22" >}}
 {{< fig "20.23" >}}
-{{< fig "20.28" >}}
 {{< fig "20.33" >}}
-{{< fig "20.36" >}}
 {{< fig "20.37" >}}
 {{< fig "20.40" >}}
 {{< fig "20.41" >}}
-{{< fig "20.42" >}}
-{{< fig "20.45" >}}
 {{< fig "20.46" >}}
 {{< fig "20.48" >}}
 {{< fig "20.49" >}}

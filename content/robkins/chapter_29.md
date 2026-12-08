@@ -538,7 +538,7 @@ TocOpen: false
 
 ---
 
-## The End-Stage Eye: Phthisis Bulbi
+## The End-Stage Eye: Phthisis Bulbi（末期眼球：眼球癆）
 
 外傷、眼內發炎、慢性視網膜剝離等可導致眼球**萎縮變小且內部結構紊亂** = **phthisis bulbi**（先天小眼球通常內部結構正常）。
 

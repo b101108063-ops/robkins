@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## 血管的結構與功能
+## Vascular Structure and Function（血管的結構與功能）
 
 ### 血管壁的組成
 
@@ -46,6 +46,8 @@ TocOpen: false
 - 容量高——約容納 2/3 的循環血量（容量血管）
 - **Postcapillary venules**（毛細血管後靜脈）是炎症時血管通透性增加與 **leukocyte emigration（白細胞遷移）** 的主要發生部位
 
+{{< fig "11.1" >}}
+
 ### Endothelial Cells 的功能
 
 內皮細胞是血管系統的中央調節者，兼具分泌、屏障與免疫功能：
@@ -64,7 +66,7 @@ TocOpen: false
 {{< fig "11.2" >}}
 
 ---
-## 先天性血管異常
+## Congenital Vascular Anomalies（先天性血管異常）
 
 ### Berry Aneurysms（漿果樣動脈瘤）
 
@@ -90,7 +92,7 @@ TocOpen: false
 - 病理特徵：交替出現的增厚與薄弱區域（「string-of-beads」外觀——雷射血管造影）
 
 ---
-## 高血壓
+## Hypertensive Vascular Disease（高血壓）
 
 ### 定義與分類
 
@@ -127,6 +129,9 @@ TocOpen: false
 - Aldosterone：鈉瀦留、血容量增加
 
 **5. 環境因素**：高鹽飲食、肥胖、吸菸、缺乏運動、心理壓力
+
+{{< fig "11.4" >}}
+{{< fig "11.5" >}}
 
 ### 小血管病變（Arteriolosclerosis）
 
@@ -207,6 +212,7 @@ Atherosclerosis 被視為血管壁對內皮細胞損傷的**慢性炎症反應**
 
 {{< fig "11.3" >}}
 {{< fig "11.10" >}}
+{{< fig "11.12" >}}
 
 ### Plaque 的形態學
 
@@ -230,6 +236,7 @@ Atherosclerosis 被視為血管壁對內皮細胞損傷的**慢性炎症反應**
 
 {{< fig "11.7" >}}
 {{< fig "11.11" >}}
+{{< fig "11.13" >}}
 {{< fig "11.15" >}}
 {{< fig "11.16" >}}
 {{< fig "11.17" >}}
@@ -265,6 +272,7 @@ Atherosclerosis 被視為血管壁對內皮細胞損傷的**慢性炎症反應**
 - **Mycotic（黴菌性）**：感染性 endocarditis 的感染性栓子侵犯血管壁導致（並非真正黴菌感染）
 
 {{< fig "11.19" >}}
+{{< fig "11.21" >}}
 
 ### Dissection（血管剝離）
 
@@ -287,6 +295,8 @@ Atherosclerosis 被視為血管壁對內皮細胞損傷的**慢性炎症反應**
 - **Atherosclerosis**：破壞中膜（media）平滑肌；脂溶性毒素滲透至中膜
 - **系統性高血壓**：增加血管壁 shear stress，尤其是主動脈與其分支
 
+{{< fig "11.20" >}}
+
 ---
 ## Summary
 
@@ -307,15 +317,8 @@ Atherosclerosis 被視為血管壁對內皮細胞損傷的**慢性炎症反應**
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
-{{< fig "11.1" >}}
-{{< fig "11.4" >}}
-{{< fig "11.5" >}}
-{{< fig "11.12" >}}
-{{< fig "11.13" >}}
-{{< fig "11.20" >}}
-{{< fig "11.21" >}}
 {{< fig "11.24" >}}
 {{< fig "11.25" >}}
 {{< fig "11.26" >}}

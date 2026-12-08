@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## Congenital Anomalies
+## Congenital Anomalies（先天異常）
 
 美國約每 33 名新生兒中有 1 名有結構性出生缺陷。
 
@@ -27,6 +27,10 @@ TocOpen: false
 - **Deformation（變形）**：胎兒受異常生物力學壓迫（如，子宮約束導致腳變形）
 - **Sequence（序列）**：單一局部缺陷引發連鎖反應造成多發畸形（如 **Oligohydramnios/Potter sequence**）
 - **Malformation syndrome（畸形症候群）**：單一病因同時影響多種組織（如染色體異常、病毒感染）
+
+{{< fig "10.1" >}}
+{{< fig "10.2" >}}
+{{< fig "10.3" >}}
 
 ### Causes
 
@@ -46,7 +50,7 @@ TocOpen: false
 {{< fig "10.5" >}}
 
 ---
-## Perinatal Infections
+## Perinatal Infections（周產期感染）
 
 **Transcervical（ascending）infection（經宮頸上升性感染）：** 微生物從宮頸陰道向上擴散；胎兒吸入感染羊水或經過產道時感染；典型導致肺炎、敗血症、腦膜炎。
 
@@ -58,7 +62,7 @@ TocOpen: false
 晚期妊娠感染：主要為組織損傷與發炎（腦炎、脈絡膜視網膜炎、肝脾腫大、肺炎）。
 
 ---
-## Prematurity and Fetal Growth Restriction
+## Prematurity and Fetal Growth Restriction（早產與胎兒生長遲滯）
 
 ### Prematurity
 
@@ -78,7 +82,7 @@ TocOpen: false
 - **母體因素**：血管疾病（子癲前症、慢性高血壓）、血栓傾向、藥物與酒精、營養不良
 
 ---
-## Respiratory Distress Syndrome of the Newborn
+## Respiratory Distress Syndrome of the Newborn（新生兒呼吸窘迫症候群）
 
 又稱 **hyaline membrane disease（透明膜疾病）**，主要見於早產兒。
 
@@ -95,9 +99,10 @@ TocOpen: false
 - **Bronchopulmonary dysplasia**：肺泡間隔減少（大型、簡化肺泡結構）、微血管異常
 
 {{< fig "10.6" >}}
+{{< fig "10.7" >}}
 
 ---
-## Necrotizing Enterocolitis (NEC)
+## Necrotizing Enterocolitis（壞死性腸炎，NEC）
 
 早產兒最常見，主要與腸道餵食相關。**Platelet-activating factor（PAF）** 參與致病：增加黏膜通透性、促進腸細胞凋亡、破壞緊密連接。
 
@@ -106,7 +111,7 @@ TocOpen: false
 {{< fig "10.8" >}}
 
 ---
-## Sudden Infant Death Syndrome (SIDS)
+## Sudden Infant Death Syndrome（嬰兒猝死症，SIDS）
 
 **定義：** 1 歲以下嬰兒在經過完整調查（包括驗屍、死亡現場檢查、臨床病史回顧）後仍無法解釋的突發死亡。
 
@@ -123,7 +128,7 @@ TocOpen: false
 {{< fig "10.9" >}}
 
 ---
-## Fetal Hydrops
+## Fetal Hydrops（胎兒水腫）
 
 胎兒期體內液體不正常堆積，分為免疫性與非免疫性。
 
@@ -140,6 +145,7 @@ TocOpen: false
 **ABO 不相容：** 為目前最常見的免疫溶血病。幾乎僅發生於 O 型母親所生的 A 型或 B 型嬰兒；病情較 Rh 不相容輕微。
 
 {{< fig "10.10" >}}
+{{< fig "10.13" >}}
 
 ### Nonimmune Hydrops
 
@@ -151,7 +157,7 @@ TocOpen: false
 {{< fig "10.12" >}}
 
 ---
-## Pediatric Tumors
+## Pediatric Tumors（兒童腫瘤）
 
 兒童惡性腫瘤分布與成人截然不同：造血系統、神經組織、軟組織最常見，而非上皮性腫瘤（肺癌、結腸癌、攝護腺癌）。
 
@@ -160,6 +166,8 @@ TocOpen: false
 2. 遺傳異常或家族性腫瘤症候群比例高
 3. 胎兒與新生兒惡性腫瘤有自發性退化或分化為成熟組織的傾向
 4. 預後較好，須注意治療的長期副作用（包含第二腫瘤）
+
+{{< fig "10.22" >}}
 
 ### Neuroblastoma
 
@@ -201,17 +209,11 @@ TocOpen: false
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
-{{< fig "10.1" >}}
-{{< fig "10.2" >}}
-{{< fig "10.3" >}}
-{{< fig "10.7" >}}
-{{< fig "10.13" >}}
 {{< fig "10.14" >}}
 {{< fig "10.15" >}}
 {{< fig "10.16" >}}
 {{< fig "10.18" >}}
 {{< fig "10.19" >}}
 {{< fig "10.20" >}}
-{{< fig "10.22" >}}

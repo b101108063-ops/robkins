@@ -14,7 +14,7 @@ Inflammation（發炎）是血管化組織對感染與組織損傷的基本防�
 
 ---
 
-## Overview of Inflammation
+## Overview of Inflammation（發炎總論）
 
 {{< fig "3.10" >}}
 {{< fig "3.13" >}}
@@ -54,6 +54,9 @@ Inflammation 是血管化組織對感染與組織損傷的防禦性反應，其�
 - 伴隨更顯著的組織破壞
 - 特徵：**lymphocytes 與 macrophages** 浸潤，伴有**血管新生**與**纖維化（fibrosis）**
 
+{{< fig "3.14" >}}
+{{< fig "3.16" >}}
+
 ### 炎症作為疾病的成因
 
 炎症本質上是一把雙刃劍——正常時為保護性反應，但在某些情況下，炎症反應本身就成為疾病的根本原因：
@@ -76,7 +79,7 @@ Inflammation 是血管化組織對感染與組織損傷的防禦性反應，其�
 第五個表徵——**功能喪失（Functio laesa）**——由 Virchow（現代病理學之父）在19世紀末補充。
 
 ---
-## Causes of Inflammation
+## Causes of Inflammation（發炎的原因）
 
 炎症可由以下因素觸發：
 
@@ -88,7 +91,7 @@ Inflammation 是血管化組織對感染與組織損傷的防禦性反應，其�
 {{< fig "3.15" >}}
 
 ---
-## Recognition of Microbes and Damaged Cells
+## Recognition of Microbes and Damaged Cells（辨識微生物與受損細胞）
 
 ### 細胞受體
 
@@ -116,7 +119,7 @@ Inflammation 是血管化組織對感染與組織損傷的防禦性反應，其�
 - **C3a、C5a**（anaphylatoxins）直接作用於肥大細胞，誘導組織胺釋放
 
 ---
-## Acute Inflammation
+## Acute Inflammation（急性發炎）
 
 ### 血管反應
 
@@ -146,10 +149,11 @@ Inflammation 是血管化組織對感染與組織損傷的防禦性反應，其�
    - 液體與蛋白質通過內皮細胞運輸
    - 可能由 VEGF 等因子調控
 
+{{< fig "3.2" >}}
 {{< fig "3.3" >}}
 
 ---
-## Leukocyte Recruitment
+## Leukocyte Recruitment（白血球招募）
 
 {{< fig "3.4" >}}
 {{< fig "3.5" >}}
@@ -193,7 +197,7 @@ Leukocytes 穿越血管壁後，在 chemokines 等化學引誘物的梯度下向
 - **Monocytes/macrophages** 在 24–48 小時後逐漸取代 neutrophils
 
 ---
-## Phagocytosis and Intracellular Killing
+## Phagocytosis and Intracellular Killing（吞噬與胞內殺菌）
 
 {{< fig "3.8" >}}
 
@@ -246,7 +250,7 @@ NETosis 是一種新型的 neutrophil antimicrobial 機制：
 {{< fig "3.9" >}}
 
 ---
-## Chemical Mediators of Inflammation
+## Chemical Mediators of Inflammation（發炎化學介質）
 
 ### 組胺（Histamine）與血清素（Serotonin）
 
@@ -305,7 +309,7 @@ NETosis 是一種新型的 neutrophil antimicrobial 機制：
 - **Fibronolysis system**：plasmin 降解 fibrin，同時也產生血管活性肽
 
 ---
-## Chronic Inflammation
+## Chronic Inflammation（慢性發炎）
 
 ### 特徵
 
@@ -320,6 +324,8 @@ NETosis 是一種新型的 neutrophil antimicrobial 機制：
 - **纖維化（Fibrosis）**
 - 組織損傷與修復同時進行
 
+{{< fig "3.18" >}}
+
 ### Macrophages 的角色
 
 在慢性炎症中，macrophages 是核心角色：
@@ -328,6 +334,8 @@ NETosis 是一種新型的 neutrophil antimicrobial 機制：
 - 分泌生長因子（PDGF、TGF-β、FGF）促進組織修復與纖維化
 - 長期激活的 macrophages 可形成 **epithelioid cells**（上皮的巨噬細胞）和 **multinucleated giant cells**（如 Langhans giant cells）
 
+{{< fig "3.19" >}}
+{{< fig "3.20" >}}
 {{< fig "3.23" >}}
 
 ### Granulomatous Inflammation
@@ -347,7 +355,7 @@ NETosis 是一種新型的 neutrophil antimicrobial 機制：
 {{< fig "3.21" >}}
 
 ---
-## Tissue Repair
+## Tissue Repair（組織修復）
 
 炎症消除後，受損組織進入修復階段，修復的方式取決於以下因素：
 - 受損組織的再生能力
@@ -372,6 +380,9 @@ NETosis 是一種新型的 neutrophil antimicrobial 機制：
 - 富含新生毛細血管（hence「肉芽」外觀）
 - 活躍的 fibroblasts 與 macrophages
 - 逐漸轉變為緻密的疤痕組織
+
+{{< fig "3.27" >}}
+{{< fig "3.28" >}}
 
 ### 傷口癒合（Wound Healing）
 
@@ -404,6 +415,8 @@ NETosis 是一種新型的 neutrophil antimicrobial 機制：
 - **全身因素**：年齡、營養狀態（維生素C、蛋白質）、糖尿病、吸菸、免疫狀態
 - **局部因素**：感染、缺血、機械張力、異物、創傷性質
 
+{{< fig "3.31" >}}
+
 ---
 ## Summary
 
@@ -417,19 +430,3 @@ NETosis 是一種新型的 neutrophil antimicrobial 機制：
 - Granulomatous inflammation 是慢性炎症的特異形態，常見於結核等慢性感染
 - 組織修復包括再生（regeneration）與纖維化（fibrosis）兩種方式，取決於受損細胞的類型與組織環境
 - 傷口癒合經歷止血、炎症、增生與重塑四個階段
-
----
-
-## 原書圖片
-
-以下為本章其他原書圖片（依圖號排列）。
-
-{{< fig "3.2" >}}
-{{< fig "3.14" >}}
-{{< fig "3.16" >}}
-{{< fig "3.18" >}}
-{{< fig "3.19" >}}
-{{< fig "3.20" >}}
-{{< fig "3.27" >}}
-{{< fig "3.28" >}}
-{{< fig "3.31" >}}

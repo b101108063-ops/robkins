@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## The Genome
+## The Genome（基因體）
 
 ### DNA 的結構與功能
 
@@ -42,7 +42,7 @@ Chromatin 以兩種形式存在：
 - **拷貝數變異（CNV）**：大片段 DNA（1000 鹼基對至數百萬鹼基對）重複或缺失，約有一半的 CNV 涉及基因編碼序列，可能導致顯著的表型差異。
 
 ---
-## Epigenetics and Chromatin Regulation
+## Epigenetics and Chromatin Regulation（表觀遺傳與染色質調控）
 
 ### Epigenetics 的概念
 
@@ -66,10 +66,10 @@ Nucleosome 並非靜態結構，而是受多種後轉譯修飾（post-translatio
 
 ### 表觀遺傳與疾病
 
-由於表觀遺傳修飾是可逆的，這些機制成為重要的治療靶點。HDAC 抑制劑及 DNA 甲基化抑制劑已在多种癌症中使用。相較之下，基因突變一旦發生便難以逆轉，這是表觀遺傳學在治療上的最大優勢。
+由於表觀遺傳修飾是可逆的，這些機制成為重要的治療靶點。HDAC 抑制劑及 DNA 甲基化抑制劑已在多種癌症中使用。相較之下，基因突變一旦發生便難以逆轉，這是表觀遺傳學在治療上的最大優勢。
 
 ---
-## Noncoding RNA
+## Noncoding RNA（非編碼 RNA）
 
 基因體中大部分轉錄產物並不轉譯成蛋白質，而是以非編碼 RNA（noncoding RNA）的形式直接執行調控功能。
 
@@ -101,7 +101,7 @@ lncRNA 是超過 200 個核苷酸的非編碼 RNA，人類基因體中可能含�
 {{< fig "1.4" >}}
 
 ---
-## Gene Editing: CRISPR-Cas9
+## Gene Editing: CRISPR-Cas9（基因編輯）
 
 基因編輯技術的突破來自於對細菌適應性免疫系統的研究——CRISPR（clustered regularly interspaced short palindromic repeats）與 Cas9 核酸酶。
 
@@ -126,9 +126,11 @@ CRISPR-Cas9 技術的應用包括：
 同時，該技術也引發了關於基因改造倫理議題的社會討論。
 
 ---
-## Cellular Housekeeping
+## Cellular Housekeeping（細胞日常運作）
 
 所有細胞，不論分化程度高低，都需要執行維持生命的基本功能——這些被稱為「housekeeping」功能。
+
+{{< fig "1.6" >}}
 
 ### 主要胞器的體積分布（以肝細胞為例）
 
@@ -144,7 +146,7 @@ CRISPR-Cas9 技術的應用包括：
 | Endosomes | 1% |
 
 ---
-## Mitochondria
+## Mitochondria（粒線體）
 
 Mitochondria 是細胞的能量工廠，透過 oxidative phosphorylation 將營養物質氧化產生 ATP。每個細胞約含有數百至數千個 mitochondria，擁有自己的 DNA（mtDNA，為環狀雙股分子，編碼 37 個基因）。
 
@@ -159,9 +161,11 @@ Mitochondria 的重要功能包括：
 {{< fig "1.11" >}}
 
 ---
-## Proteasome 與 Lysosome：細胞的兩種降解系統
+## Proteasomes and Lysosomes（細胞的兩種降解系統）
 
 細胞同時運行兩套相互補充的蛋白質降解系統：
+
+{{< fig "1.10" >}}
 
 ### Proteasome
 
@@ -186,7 +190,7 @@ Lysosome 膜上的質子泵（H+-ATPase）維持其內部酸性環境。
 Peroxisome 含有 catalase 與其他氧化酶，專門處理極長鏈脂肪酸（very long-chain fatty acids）的 β-氧化，過程中產生過氧化氫（H₂O₂）。由於 catalase 可快速分解 H₂O₂，peroxisome 是細胞抵禦氧化壓力的重要胞器。
 
 ---
-## Plasma Membrane
+## Plasma Membrane（細胞膜）
 
 {{< fig "1.7" >}}
 
@@ -211,7 +215,9 @@ Plasma membrane 以磷脂雙分子層（phospholipid bilayer）為基礎，鑲�
 膜上膽固醇豐富的區域形成相對有序的微結構域，稱為 lipid rafts。這些區域富集特定種類的膜蛋白（如 GPI-anchored proteins），是訊號傳遞與膜運輸的重要平台。
 
 ---
-## 跨膜運輸
+## Membrane Transport（跨膜運輸）
+
+{{< fig "1.8" >}}
 
 ### 被動運輸
 
@@ -235,7 +241,7 @@ Plasma membrane 以磷脂雙分子層（phospholipid bilayer）為基礎，鑲�
 LDL receptor 缺陷導致家族性高膽固醇血症（familial hypercholesterolemia），是受體介導內吞失能的經典範例。
 
 ---
-## Cytoskeleton
+## Cytoskeleton（細胞骨架）
 
 細胞骨架是由三類蛋白質纖維組成的動力學系統，支撐細胞形態、驅動細胞運動，並負責胞器與分子貨物的細胞內運輸。
 
@@ -267,7 +273,7 @@ Nuclear lamins 維持核形態並參與基因轉錄調控。Lamins 突變導致�
 此外，microtubules 參與有絲分裂時姐妹染色單體的分離，以及纖毛（cilia）與鞭毛（flagella）的運動。Primary cilia 是位於大多數有核細胞表面的單一非運動性突起，調控細胞增殖與分化，其功能缺陷與多種發育異常相關。
 
 ---
-## Cell-Cell Interactions
+## Cell-Cell Interactions（細胞間交互作用）
 
 上皮細胞層與組織的整體性依賴三類細胞連接結構的協同作用：
 
@@ -287,7 +293,7 @@ Nuclear lamins 維持核形態並參與基因轉錄調控。Lamins 突變導致�
 由 six connexin 蛋白組成的 connexon（半通道）在兩相鄰細胞間配對，形成 1.5–2 nm 的親水性通道，允許離子、 nucleotides、胺基酸、維生素等小分子（<1 kDa）直接通過。在心肌組織中，gap junctions 使細胞間 Ca2+ 訊號同步傳遞，確保心肌以功能合胞體（functional syncytium）形式協調收縮。
 
 ---
-## Cellular Aging
+## Cellular Aging（細胞老化）
 
 ### 複製性衰老（Replicative Senescence）
 
@@ -321,17 +327,14 @@ Nuclear lamins 維持核形態並參與基因轉錄調控。Lamins 突變導致�
 - Plasma membrane 的磷脂雙分子層與整合膜蛋白共同執行識別、運輸與信號傳遞功能
 - Cytoskeleton（actin、intermediate filaments、microtubules）提供細胞結構支撐與運動能力
 - 細胞間連接（tight junctions、desmosomes、gap junctions）維護組織結構完整性與細胞通訊
-- 細胞老化由 telomere 縮短與多种 stress 共同驅動，腫瘤細胞透過 telomerase 活化逃脫此限制
+- 細胞老化由 telomere 縮短與多種 stress 共同驅動，腫瘤細胞透過 telomerase 活化逃脫此限制
 
 ---
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
-{{< fig "1.6" >}}
-{{< fig "1.8" >}}
-{{< fig "1.10" >}}
 {{< fig "1.12" >}}
 {{< fig "1.14" >}}
 {{< fig "1.15" >}}

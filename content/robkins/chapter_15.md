@@ -16,7 +16,7 @@ TocOpen: false
 
 ---
 
-## Atelectasis
+## Atelectasis（肺塌陷）
 
 Atelectasis（肺膨脹不全）指肺泡無法充分擴張或原本擴張的肺泡塌陷。根據發病機制可分為三型：
 
@@ -30,7 +30,7 @@ Atelectasis（除了 contraction 型）屬可逆性病變，應積極治療以�
 
 {{< fig "15.2" >}}
 
-## Acute Respiratory Distress Syndrome
+## Acute Respiratory Distress Syndrome（急性呼吸窘迫症候群）
 
 Acute respiratory distress syndrome（ARDS）是一種以急性進行性呼吸衰竭為特徵的臨床症候群，定義為在已知臨床損傷後 1 週內發生呼吸衰竭，胸部影像學顯示雙側 opacity，且無法完全用 effusions、atelectasis、心臟衰竭或液體過負荷解釋。根據 arterial blood oxygenation 下降的程度分為輕、中、重度。
 
@@ -46,6 +46,8 @@ ARDS 在顯微鏡下的表現稱為 diffuse alveolar damage（DAD）。ARDS 可�
 
 ARDS 急性期的肺臟外觀呈暗紅色、質地堅實、無氣且沉重。光學顯微鏡下可見 capillary congestion、alveolar epithelial cells 壞死、interstitial 與 intra-alveolar edema 和 hemorrhage，以及（尤其在 sepsis 情境下）neutrophils 在微血管中聚集。最具特徵性的發現是沿著擴張的 alveolar ducts 排列的 hyaline membranes。這些 membrane 由富含纖維素的 edema fluid 混合壞死上皮細胞碎片構成。在修復階段，type II pneumocytes 旺盛增殖以再生肺泡內壁。完全康復並不常見；更常見的是富含纖維素的滲出物機化為 intraalveolar fibrosis，導致 alveolar septa 因間質細胞增殖與膠原蛋白沉積而顯著增厚。
 
+{{< fig "15.3" >}}
+
 ### Clinical Features
 
 Acute lung injury或 ARDS 的臨床症候群在美國每年約影響 190,000 名病人。85% 的病例在初始損傷後 72 小時內發生。整體醫院死亡率為 38.5%（輕度 27%、中度 32%、重度 45%）。不良預後的預測因子包括高齡、菌血症（sepsis）與多重器官衰竭。多數在急性損傷後存活的病人可在 6 至 12 個月內恢復正常呼吸功能，但其餘者會發展為瀰漫性間質纖維化，導致慢性呼吸功能不全。
@@ -55,7 +57,7 @@ Acute lung injury或 ARDS 的臨床症候群在美國每年約影響 190,000 名
 - ARDS 是在 sepsis、嚴重創傷或瀰漫性肺臟感染背景下，由 diffuse alveolar damage 引起的漸進性呼吸功能不全臨床症候群。
 - **Neutrophils 及其釋放的產物**在 ARDS 致病機制中扮演關鍵角色，造成內皮與上皮細胞損傷。
 - 特異性組織學表現包括 alveolar edema、epithelial necrosis、neutrophils 聚集，以及沿肺泡壁與 duct 排列的 **hyaline membranes**。
-## Obstructive Versus Restrictive Pulmonary Diseases
+## Obstructive Versus Restrictive Pulmonary Diseases（阻塞性與限制性肺病）
 
 瀰漫性肺臟疾病可分為兩大類：
 
@@ -72,16 +74,16 @@ Acute lung injury或 ARDS 的臨床症候群在美國每年約影響 190,000 名
 
 - **Obstructive diseases**（emphysema、chronic bronchitis、asthma、bronchiectasis）以 FEV1/FVC 比值下降為特徵，代表性疾病為 COPD。
 - **Restrictive diseases**（間質性肺疾病、胸壁疾病、神經肌肉疾病）以 FVC 下降但 FEV1/FVC 比值正常為特徵。
-## Obstructive Lung (Airway) Diseases
+## Obstructive Lung (Airway) Diseases（阻塞性肺病）
 
-此類疾病群的原型——emphysema、chronic bronchitis、asthma 與 bronchiectasis——在臨床上與解剖上各有特色（Table 13.1），但相互重疊並不少見。
+此類疾病群的原型——emphysema、chronic bronchitis、asthma 與 bronchiectasis——在臨床上與解剖上各有特色，但相互重疊並不少見。
 
 值得注意的是，emphysema 是依據形態學與影像學特徵定義，而 chronic bronchitis 是依據臨床特徵定義。解剖分布也有所不同——chronic bronchitis 初期影響大氣道，emphysema 影響 acinus。儘管 emphysema 可能獨立於 chronic bronchitis 存在（尤其在遺傳性 α1-antitrypsin 缺乏症），兩種疾病通常同時發生——這幾乎可以確定是因為菸草吸菸是兩種疾病的主要共同原因。因此 emphysema 與 chronic bronchitis 常被歸為 chronic obstructive pulmonary disease（COPD）一族。COPD 的特徵是**不可逆**的氣流阻塞，這點與 asthma 的可逆性氣流阻塞不同。
 
 {{< fig "15.5" >}}
 {{< fig "15.10" >}}
 
-## Emphysema
+## Emphysema（肺氣腫）
 
 Emphysema 的特徵是**終末細支氣管遠端的氣腔永久性擴大**，伴隨其壁的結構破壞但無明顯纖維化。依解剖分布分類，acinus 是終末細支氣管遠端的結構，三至五個 acini 組成一個 lobule。
 
@@ -98,6 +100,7 @@ Emphysema 的特徵是**終末細支氣管遠端的氣腔永久性擴大**，伴
 
 - **Irregular emphysema**：acinus 不規則受侵犯，幾乎總是伴隨疤痕（如癒合的炎症性疾病）。臨床上無症狀，可能是最常見的 emphysema 形態。
 
+{{< fig "15.6" >}}
 {{< fig "15.7" >}}
 
 ### Pathogenesis
@@ -139,7 +142,7 @@ Emphysema 的特徵是**終末細支氣管遠端的氣腔永久性擴大**，伴
 - 吸菸與吸入污染物導致炎症細胞持續累積，釋放 elastases 等 proteases，不可逆損傷肺泡壁。
 - 單純 emphysema 病人表現胸腔容積增加、呼吸困難，休息時血氧相對正常（"pink puffers"）。
 - 多數 emphysema 病人同時有 chronic bronchitis 的臨床表現。
-## Chronic Bronchitis
+## Chronic Bronchitis（慢性支氣管炎）
 
 Chronic bronchitis 的診斷是基於臨床表現：連續至少 3 個月、連續至少 2 年有持續性 production cough。在吸菸者與空氣污染都市居民中常見；研究顯示 40–65 歲男性中有 20%–25% 患有此疾病。早期咳嗽咳出黏液痰，但氣流未阻塞。部分病人有氣道高反應性，伴隨間歇性 bronchospasm 與喘鳴（asthmatic bronchitis）；重度吸菸者常發展為慢性氣流阻塞，通常同時有 emphysema（COPD）。
 
@@ -161,7 +164,7 @@ Chronic bronchitis 的診斷是基於臨床表現：連續至少 3 個月、連�
 - **香菸吸菸是最重要的風險因素**；空氣污染物也有貢獻。
 - 慢性氣道阻塞主要來自小氣道疾病（chronic bronchiolitis）與並存的 emphysema。
 - 組織學顯示黏液分泌腺增大、goblet cell metaplasia 與支氣管壁纖維化。
-## Asthma
+## Asthma（氣喘）
 
 Asthma 是一種慢性炎症性氣道疾病，導致復發性喘鳴、呼吸困難、胸口緊縮感與咳嗽（尤其夜間或清晨）。Asthma 的特徵是：間歇性、可逆的氣道阻塞；伴有 eosinophils 的慢性支氣管炎症；支氣管平滑肌細胞肥大與高反應性；黏液分泌增加。許多細胞參與此炎症反應，尤其 eosinophils、mast cells、macrophages、lymphocytes、neutrophils 與上皮細胞。過去 4 十年間西方世界 asthma 發生率顯著增加，「hygiene hypothesis」或許可以部分解釋：生命早期缺乏暴露於感染原（與可能的非致病性微生物），導致免疫耐受缺陷與日後對免疫刺激的高反應性。
 
@@ -203,7 +206,7 @@ Asthma 是一種慢性炎症性氣道疾病，導致復發性喘鳴、呼吸困�
 - 非 atopic asthma 的觸發因子較不明確，包括病毒感染與吸入空氣污染物。
 - **Eosinophils** 是幾乎所有 asthma 亞型的關鍵炎症細胞；eosinophil 產物（如 major basic protein）造成氣道損傷。
 - Airway remodeling（sub-basement membrane thickening、支氣管腺體與平滑肌肥大）為阻塞性疾病添加了不可逆成分。
-## Bronchiectasis
+## Bronchiectasis（支氣管擴張）
 
 Bronchiectasis 是支氣管與細支氣管因平滑肌與支持彈性組織破壞而導致的永久性擴張，通常由慢性壞死性感染引起或與之相關。它不是原發性疾病，總是作為多種病因引起的持續性感染或阻塞的繼發表現。
 
@@ -219,7 +222,7 @@ Bronchiectasis 是支氣管與細支氣管因平滑肌與支持彈性組織破�
 
 ### Morphology
 
-Bronchiectasis 通常影響下葉雙側，尤其垂直走向的氣道。受腫瘤或異物吸入影響時，可能僅限於單一節段。最嚴重的受累見於更遠端支氣管與細支氣管。氣道可擴張至正常直徑的 4 倍，肉眼幾乎可追�至肋膜表面（正常肺臟中，細支氣管在距肋膜 2–3 cm 處即無法以肉眼追蹤）。
+Bronchiectasis 通常影響下葉雙側，尤其垂直走向的氣道。受腫瘤或異物吸入影響時，可能僅限於單一節段。最嚴重的受累見於更遠端支氣管與細支氣管。氣道可擴張至正常直徑的 4 倍，肉眼幾乎可追蹤至肋膜表面（正常肺臟中，細支氣管在距肋膜 2–3 cm 處即無法以肉眼追蹤）。
 
 組織學發現因疾病活動性與慢性程度而異。在 fully active 病例中，支氣管與細支氣管壁內 intense acute 與 chronic 炎症滲出物導致 lining epithelium 脫落與廣泛潰瘍。典型膿痰培養出混合菌叢。當癒合發生時，lining epithelium 可能完全再生；但通常損傷無法修復，異常擴張與疤痕持續存在。慢性病例中發生支氣管與細支氣管壁纖維化及支氣管周圍纖維化。
 
@@ -232,9 +235,9 @@ Bronchiectasis 的特徵是嚴重、持續性咳嗽伴隨咳出大量膿性、�
 - Bronchiectasis 是因支氣管平滑肌與彈性組織破壞導致的支氣管與細支氣管永久性擴張。
 - 主要由慢性壞死性感染或阻塞引起。
 - 特徵為咳大量膿痰；嚴重者可導致氣流阻塞、低氧血症與 cor pulmonale。
-## Chronic Interstitial (Restrictive, Infiltrative) Lung Diseases
+## Chronic Interstitial Lung Diseases（慢性間質性肺病）
 
-慢性間質性疾病是一組異質性疾病，特徵為雙側常為斑塊狀分佈、主要影響肺泡壁的肺部纖維化（Table 13.2）。此類疾病的共同特徵是 compliance 降低（肺臟僵硬），進而需要更大力氣呼吸（呼吸困難）。肺泡上皮與間質血管受損導致通氣-灌流比例異常，引起低氧血症。
+慢性間質性疾病是一組異質性疾病，特徵為雙側常為斑塊狀分佈、主要影響肺泡壁的肺部纖維化。此類疾病的共同特徵是 compliance 降低（肺臟僵硬），進而需要更大力氣呼吸（呼吸困難）。肺泡上皮與間質血管受損導致通氣-灌流比例異常，引起低氧血症。
 
 {{< fig "15.24" >}}
 
@@ -277,9 +280,9 @@ IPF 通常表現為隱襲性乾咳與進行性呼吸困難。多數病人吸氣�
 - 瀰漫性間質纖維化導致限制性肺疾病，特徵為 compliance 降低與 FVC 下降，但 FEV1/FVC 比值正常。
 - 引起瀰漫性間質纖維化的疾病多樣，共同致病因子是損傷肺泡導致 macrophages 活化與促纖維化細胞激素（如 TGF-β）的釋放。
 - **Idiopathic pulmonary fibrosis** 是限制性肺疾病的原型，特徵為斑塊狀間質纖維化、fibroblastic foci 與囊狀空間（honeycomb lung）形成。此組織學模式稱為 usual interstitial pneumonia（UIP）。
-## Pneumoconioses
+## Pneumoconioses（塵肺症）
 
-Pneumoconiosis 是吸入礦物粉塵引起的肺臟疾病。這個術語已擴展到包括有機和無機顆粒物質引起的疾病。 Mineral dust pneumoconioses——煤塵、silica 與石棉引起的三大常見型——通常源於職業暴露（Table 13.3）。
+Pneumoconiosis 是吸入礦物粉塵引起的肺臟疾病。這個術語已擴展到包括有機和無機顆粒物質引起的疾病。 Mineral dust pneumoconioses——煤塵、silica 與石棉引起的三大常見型——通常源於職業暴露。
 
 ### Pathogenesis
 
@@ -300,6 +303,7 @@ Pneumoconiosis 是吸入礦物粉塵引起的肺臟疾病。這個術語已擴�
 Silicosis 由吸入游離二氧化硅粉塵引起，見於：噴砂、採石、採礦、石頭切割、鑄造工作、陶瓷工作。Silica 顆粒被 alveolar macrophages 吞噬，釋放促纖維化介質並活化 inflammasome。典型病變是**silicotic nodules**——同心圓排列的致密膠原纖維，中心可能有 silica 顆粒。周圍肺實質可見 emphysema。Silicosis 與肺癌風險增加相關，與結核病易感性增加也相關。
 
 {{< fig "15.18" >}}
+{{< fig "15.19" >}}
 
 ### Asbestosis
 
@@ -308,6 +312,9 @@ Silicosis 由吸入游離二氧化硅粉塵引起，見於：噴砂、採石、�
 石棉纖維被 alveolar macrophages 吞噬，但因其長度與耐久性難以清除。Macrophages 損傷與 release of fibrogenic mediators（如 fibronectin、PDGF、TGF-β）導致肺泡壁纖維化。典型病變是**asbestos bodies**——被鐵蛋白與蛋白質 coating 包覆的石棉纖維（ferruginous bodies），以及**coal ash**斑塊（胸膜下區域嗜銀性纖維化斑塊）。
 
 石棉暴露的主要臨床後果包括：asbestosis（肺纖維化）、良性胸膜疾病（胸腔積液、胸膜斑塊）、malignant mesothelioma 與肺癌/喉癌。**Mesothelioma** 是來源於胸膜漿細胞的 aggressive 惡性腫瘤，幾乎只與石棉暴露相關（不吸菸者也會發生，與肺癌不同）。肺癌與石棉暴露有倍增效應，吸菸者風險最高。
+
+{{< fig "15.20" >}}
+{{< fig "15.21" >}}
 
 ### Summary: Pneumoconioses
 
@@ -320,14 +327,9 @@ Silicosis 由吸入游離二氧化硅粉塵引起，見於：噴砂、採石、�
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
 {{< fig "15.1" >}}
-{{< fig "15.3" >}}
-{{< fig "15.6" >}}
-{{< fig "15.19" >}}
-{{< fig "15.20" >}}
-{{< fig "15.21" >}}
 {{< fig "15.22" >}}
 {{< fig "15.23" >}}
 {{< fig "15.27" >}}
