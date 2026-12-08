@@ -29,6 +29,7 @@
 - 第 15 章新增 sarcoidosis／hypersensitivity pneumonitis、肺栓塞／肺高壓／肺泡出血、肺部感染（細菌、病毒、院內、吸入、地方性黴菌、免疫不全）、肺移植、肺癌／類癌／轉移瘤、胸膜積液／孤立性纖維瘤／間皮瘤；本章圖片已全部歸位。
 - 第 28 章新增 prion diseases、multiple sclerosis、神經退化性疾病（Alzheimer、FTLD、Parkinson、MSA、Huntington、ALS）、leukodystrophies、thiamine／B12 缺乏與酒精中毒，CNS 腫瘤補 medulloblastoma、PCNSL、meningioma、轉移瘤；本章圖片已全部歸位。
 - 第 20 章新增急性腎小管損傷、尿酸腎病變、腎動脈狹窄／粥狀栓塞／瀰漫性皮質壞死、尿路阻塞與結石、腎細胞癌與腎盂泌尿上皮癌；本章圖片已全部歸位。
+- 第 11 章新增血管炎（大／中／小血管、ANCA、Buerger）、雷諾現象、靜脈與淋巴管疾病、血管腫瘤（hemangioma、bacillary angiomatosis、Kaposi、angiosarcoma）、血管介入病理；本章圖片已全部歸位。
 
 ## 章節對照（Basic 24 章 → PBoD 29 章）
 

@@ -2,7 +2,7 @@
 
 這些圖片目前放在各章最後的「原書圖片」區，因為筆記還沒有對應段落。補寫該主題後，把 `{{< fig "N.M" >}}` 移到新段落即可。
 
-共 84 張。
+共 72 張。
 
 | 章 | 圖號 | 原書圖說 |
 |---|---|---|
@@ -33,18 +33,6 @@
 | 10 | 10.18 | The many clinical manifestations of mutations in the cystic fibrosis Zabner J: P |
 | 10 | 10.19 | End-stage pancreatic disease in cystic fibrosis |
 | 10 | 10.20 | Lungs of a patient who died of cystic fibrosis |
-| 11 | 11.24 | Vascular sites typically involved with the more common forms of substantial over |
-| 11 | 11.25 | Giant cell (temporal) arteritis |
-| 11 | 11.26 | Takayasu arteritis |
-| 11 | 11.27 | Polyarteritis nodosa |
-| 11 | 11.28 | Antineutrophil cytoplasmic antibody–associated small vessel vasculitis |
-| 11 | 11.29 | Thromboangiitis obliterans (Buerger disease) |
-| 11 | 11.30 | Raynaud phenomenon |
-| 11 | 11.31 | Hemangiomas |
-| 11 | 11.32 | Bacillary angiomatosis |
-| 11 | 11.33 | Kaposi sarcoma |
-| 11 | 11.34 | Angiosarcoma |
-| 11 | 11.36 | Intimal hyperplasia at the distal anastomosis of a synthetic femoral-popliteal g |
 | 12 | 12.22 | Acute and chronic rheumatic heart disease |
 | 12 | 12.26 | Carcinoid heart disease |
 | 12 | 12.27 | Complications of artificial heart valves |
