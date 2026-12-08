@@ -2,7 +2,7 @@
 
 這些圖片目前放在各章最後的「原書圖片」區，因為筆記還沒有對應段落。補寫該主題後，把 `{{< fig "N.M" >}}` 移到新段落即可。
 
-共 111 張。
+共 97 張。
 
 | 章 | 圖號 | 原書圖說 |
 |---|---|---|
@@ -103,17 +103,3 @@
 | 26 | 26.48 | Pseudogout. (A) Deposits are present in cartilage and consist of amorphous basop |
 | 26 | 26.53 | Rhabdomyosarcoma |
 | 27 | 27.14 | Schwannoma and plexiform neurofibroma |
-| 28 | 28.33 | Pathogenesis of prion disease |
-| 28 | 28.34 | Prion disease |
-| 28 | 28.35 | Protein aggregation in Alzheimer disease |
-| 28 | 28.36 | Alzheimer disease with cortical atrophy most evident on the right, where meninge |
-| 28 | 28.37 | Alzheimer disease |
-| 28 | 28.38 | Frontotemporal lobar degenerations (FTLDs) |
-| 28 | 28.39 | Parkinson disease |
-| 28 | 28.40 | Multiple system atrophy (MSA) |
-| 28 | 28.41 | Huntington disease |
-| 28 | 28.42 | Amyotrophic lateral sclerosis |
-| 28 | 28.43 | Krabbe disease |
-| 28 | 28.44 | Alcoholic cerebellar degeneration |
-| 28 | 28.51 | Medulloblastoma |
-| 28 | 28.52 | (A) Resected meningioma specimen showing rounded contour and and numerous psammo |

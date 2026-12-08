@@ -27,6 +27,7 @@
 - 已無待歸位圖片的章節（03、05、07、08、14、16、19、29）移除了「原書圖片」區。
 - 第 17 章補完：Ménétrier／Zollinger-Ellison、胃 NET／GIST、Meckel／Hirschsprung、感染性腸炎、乙狀結腸憩室病；本章圖片已全部歸位。
 - 第 15 章新增 sarcoidosis／hypersensitivity pneumonitis、肺栓塞／肺高壓／肺泡出血、肺部感染（細菌、病毒、院內、吸入、地方性黴菌、免疫不全）、肺移植、肺癌／類癌／轉移瘤、胸膜積液／孤立性纖維瘤／間皮瘤；本章圖片已全部歸位。
+- 第 28 章新增 prion diseases、multiple sclerosis、神經退化性疾病（Alzheimer、FTLD、Parkinson、MSA、Huntington、ALS）、leukodystrophies、thiamine／B12 缺乏與酒精中毒，CNS 腫瘤補 medulloblastoma、PCNSL、meningioma、轉移瘤；本章圖片已全部歸位。
 
 ## 章節對照（Basic 24 章 → PBoD 29 章）
 
