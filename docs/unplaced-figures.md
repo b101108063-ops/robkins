@@ -2,7 +2,7 @@
 
 這些圖片目前放在各章最後的「原書圖片」區，因為筆記還沒有對應段落。補寫該主題後，把 `{{< fig "N.M" >}}` 移到新段落即可。
 
-共 97 張。
+共 84 張。
 
 | 章 | 圖號 | 原書圖說 |
 |---|---|---|
@@ -58,19 +58,6 @@
 | 18 | 18.37 | Von Meyenburg complex (bile duct hamartoma) |
 | 18 | 18.39 | Congenital hepatic fibrosis |
 | 18 | 18.46 | Eclampsia. Subcapsular hematoma dissecting under Glisson capsule in a fatal case |
-| 20 | 20.21 | Postulated sequence in ischemic or toxic acute tubular injury |
-| 20 | 20.22 | Patterns of tubular damage in ischemic and toxic acute tubular injury |
-| 20 | 20.23 | Acute tubular injury |
-| 20 | 20.33 | Granulomatous inflammation outlines the slender urate crystals in the renal medu |
-| 20 | 20.37 | Fibromuscular dysplasia of the renal artery, medial type (elastic tissue stain) |
-| 20 | 20.40 | Diffuse cortical necrosis |
-| 20 | 20.41 | Atheroembolus with typical cholesterol clefts in an interlobar artery |
-| 20 | 20.46 | Obstructive lesions of the urinary tract |
-| 20 | 20.48 | Nephrolithiasis |
-| 20 | 20.49 | Cytogenetics (blue) and genetics (red) of clear cell versus papillary Hospital,  |
-| 20 | 20.50 | Renal cell carcinoma |
-| 20 | 20.51 | Renal cell carcinoma |
-| 20 | 20.52 | Urothelial carcinoma of the renal pelvis |
 | 21 | 21.2 | Exstrophy of the bladder in a newborn boy |
 | 21 | 21.11 | Carcinoma of urethra with typical fungating growth pattern (arrow) |
 | 21 | 21.13 | Bowen disease (carcinoma in situ) of the penis |
