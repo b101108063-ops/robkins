@@ -35,6 +35,7 @@
 - 第 1 章新增細胞訊息傳遞（受體種類）、生長因子表、細胞外基質與膠原合成、細胞週期與檢查點、組織增殖能力分類、幹細胞；本章圖片已全部歸位。
 - 第 9 章新增氣候變遷、毒物暴露與 xenobiotic 代謝、空氣汙染、吸菸、成癮藥物（cocaine、opioids、amphetamines、大麻）；本章圖片已全部歸位。
 - 第 13 章新增 PV／ET／PMF 比較、Langerhans cell histiocytosis、脾臟（結構、脾腫大、梗塞、無脾）；本章圖片已全部歸位。
+- 第 10 章新增先天代謝異常與其他遺傳疾病（PKU、galactosemia、cystic fibrosis），遺傳機制與第 5 章互相參照；本章圖片已全部歸位。
 
 ## 章節對照（Basic 24 章 → PBoD 29 章）
 
