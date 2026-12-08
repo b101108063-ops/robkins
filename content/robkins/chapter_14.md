@@ -12,13 +12,13 @@ TocOpen: false
 
 本章介紹紅血球疾病與出血疾病。貧血依機轉分為失血、溶血（hereditary spherocytosis、sickle cell anemia、thalassemia、G6PD deficiency、PNH、免疫性溶血）與紅血球生成減少（iron deficiency、anemia of chronic disease、megaloblastic anemia、aplastic anemia）三大類；出血疾病則涵蓋止血機轉、凝血檢驗、血小板減少（ITP、HIT、TTP）、凝血因子缺乏（hemophilia、von Willebrand disease）與 DIC。
 
----
-
-## Red Cell Disorders（紅血球疾病）
-
 {{< fig "14.2" >}}
 
-### Anemia：分類與臨床表現
+---
+
+## Anemias（貧血）
+
+### Classification and Clinical Features of Anemia（貧血的分類與臨床表現）
 
 <strong>貧血（Anemia）</strong>是指血液攜氧能力降低，以血紅蛋白濃度、紅血球計數或紅血球比容（hematocrit）低於正常為定義。臨床症狀取決於貧血發生的速度與嚴重程度：急性大量失血以低血容量休克為主，慢性貧血則以組織缺氧症狀（疲乏、呼吸困難、心搏過速）為主。
 
@@ -37,23 +37,12 @@ TocOpen: false
   - **巨球的（Macrocytic，MCV >100 fL）**：Megaloblastic anemia（維生素 B12、folate 缺乏）、骨髓發育不良症候群（MDS）、酒精性肝病、甲狀腺機能減退
 - **MCH（Mean Corpuscular Hemoglobin）** 與 **MCHC（Mean Corpuscular Hemoglobin Concentration）**：協助區分小球性低色素性與其他小球性貧血
 
-### Anemia of Blood Loss（失血性貧血）
+### Anemia of Blood Loss: Hemorrhage（失血性貧血）
 
 - **急性失血**：主要危險是**血容量不足**（休克）而非貧血；剛出血時血比容正常，經 2–3 天液體從組織間隙移入血管後才下降；**EPO** 上升使網狀紅血球在 5–7 天達高峰；可有血小板與白血球反應性增加
 - **慢性失血**：鐵逐漸耗盡 → **缺鐵性貧血**（如消化道或月經失血）
 
-### Other Hemolytic Anemias（其他溶血性貧血）
-
-- **Hemolytic anemia from mechanical trauma（機械性溶血）**：
-  - **人工心瓣膜**或嚴重狹窄瓣膜造成的亂流
-  - **Microangiopathic hemolytic anemia（MAHA，微血管病性溶血）**：紅血球在**微血管內被纖維素或血栓切割**；見於 **DIC、TTP、HUS**、惡性高血壓、SLE、瀰漫性癌症
-  - 周邊抹片特徵：**裂片紅血球（schistocytes）**——**頭盔細胞**、三角形細胞、毛刺細胞
-- **Malaria（瘧疾）**：紅血球內寄生直接破壞紅血球；<strong>惡性瘧（P. falciparum）</strong>感染的紅血球黏附在微血管（腦性瘧疾）；鐮刀型特質與 G6PD 缺乏可提供部分保護（見第 8 章）
-- **其他**：遺傳性橢圓形紅血球增多症、丙酮酸激酶缺乏、感染（Clostridium 毒素）、蛇毒
-
-**Hemolytic anemia 的共同檢驗特徵**：**網狀紅血球增加**、間接膽紅素上升、LDH 上升、**haptoglobin 下降**；血管內溶血另有**血紅素血症、血紅素尿**與**含鐵血黃素尿**
-
-### 溶血性貧血（Hemolytic Anemia）
+### Hemolytic Anemias（溶血性貧血）
 
 溶血是紅血球在網狀內皮系統（主要是脾臟）或血管內被提前破壞的過程。
 
@@ -140,7 +129,18 @@ TocOpen: false
 {{< fig "14.14" >}}
 {{< fig "14.15" >}}
 
-### 紅血球生成減少性貧血
+### Other Hemolytic Anemias（其他溶血性貧血）
+
+- **Hemolytic anemia from mechanical trauma（機械性溶血）**：
+  - **人工心瓣膜**或嚴重狹窄瓣膜造成的亂流
+  - **Microangiopathic hemolytic anemia（MAHA，微血管病性溶血）**：紅血球在**微血管內被纖維素或血栓切割**；見於 **DIC、TTP、HUS**、惡性高血壓、SLE、瀰漫性癌症
+  - 周邊抹片特徵：**裂片紅血球（schistocytes）**——**頭盔細胞**、三角形細胞、毛刺細胞
+- **Malaria（瘧疾）**：紅血球內寄生直接破壞紅血球；<strong>惡性瘧（P. falciparum）</strong>感染的紅血球黏附在微血管（腦性瘧疾）；鐮刀型特質與 G6PD 缺乏可提供部分保護（見第 8 章）
+- **其他**：遺傳性橢圓形紅血球增多症、丙酮酸激酶缺乏、感染（Clostridium 毒素）、蛇毒
+
+**Hemolytic anemia 的共同檢驗特徵**：**網狀紅血球增加**、間接膽紅素上升、LDH 上升、**haptoglobin 下降**；血管內溶血另有**血紅素血症、血紅素尿**與**含鐵血黃素尿**
+
+### Anemias of Diminished Erythropoiesis（紅血球生成減少性貧血）
 
 #### Iron Deficiency Anemia（缺鐵性貧血）
 
@@ -205,7 +205,9 @@ TocOpen: false
 - **慢性腎病**：EPO 製造減少 → 正球性貧血；以 EPO 治療
 - **慢性肝病、內分泌疾病**（甲狀腺功能低下）
 
-### Polycythemia（紅血球增多症）
+---
+
+## Polycythemia（紅血球增多症）
 
 | 分類 | 機轉 | 原因 |
 |---|---|---|
@@ -216,7 +218,7 @@ TocOpen: false
 
 ---
 
-## Bleeding Disorders（止血與出血性疾病）
+## Bleeding Disorders: Hemorrhagic Diatheses（出血性疾病）
 
 ### 止血系統概述
 
@@ -246,7 +248,18 @@ TocOpen: false
 | **Bleeding time** | Platelet function 與血管完整性（受血小板數量與功能、血管收縮能力影響）|
 | **Thrombin time（TT）** | Fibrinogen → fibrin conversion；延長見於低/異常 fibrinogen、DIC、paraprotein 干擾 |
 
-### 血小板減少（Thrombocytopenia）
+### Bleeding Disorders Caused by Vessel Wall Abnormalities（血管壁異常造成的出血）
+
+- 常見但通常輕微：**皮膚與黏膜點狀出血與紫斑**；血小板數與凝血檢查**多正常**
+- **感染**：腦膜炎雙球菌血症、立克次體、感染性心內膜炎 → 血管炎或 DIC
+- **藥物反應**：免疫複合體沉積造成的**過敏性血管炎**
+- <strong>壞血病（vitamin C 缺乏）</strong>與 **Ehlers-Danlos syndrome**：膠原缺陷使血管脆弱
+- **Cushing syndrome** 與老年：膠原支撐減少
+- **IgA vasculitis（Henoch-Schönlein purpura）**：兒童；可觸及紫斑（臀部、下肢）、關節痛、腹痛、腎絲球腎炎
+- **Hereditary hemorrhagic telangiectasia（遺傳性出血性微血管擴張症，Osler-Weber-Rendu）**：體染色體顯性（**ENG、ACVRL1**，TGF-β 路徑）；皮膚黏膜**擴張薄壁血管** → 反覆**鼻出血**、腸胃道出血；可合併肺、腦、肝的動靜脈畸形
+- **血管周圍類澱粉沉積**（AL 型）：眼周紫斑
+
+### Thrombocytopenia（血小板減少）
 
 **原因（三大機制）：**
 - **生成減少**：化療、骨髓衰竭、營養缺乏（B12/folate）、先天性（MARCH 症候群）
@@ -269,7 +282,25 @@ TocOpen: false
 - **臨床五聯症**（經典）：血小板減少（schistocytes/Helmet cells + 溶血）；微血管病性溶血性貧血（MAHA）；神經系統症狀（headache、意識障礙、stroke）；腎功能障礙；發燒
 - **治療**：血漿置換（plasma exchange）——去除自體免疫抗體 + 補充 ADAMTS13
 
-### 凝血因子缺乏
+### Defective Platelet Functions（血小板功能異常）
+
+- **先天性**：
+  - **Bernard-Soulier syndrome**：**GpIb-IX** 缺乏 → 無法黏附到 vWF；**巨大血小板**、血小板數偏低
+  - **Glanzmann thrombasthenia**：**GpIIb-IIIa** 缺乏 → 無法聚集
+  - 儲存池缺陷：顆粒釋放異常
+- **後天性**：
+  - **Aspirin**：不可逆地抑制 **COX** → TXA2 減少（作用持續血小板壽命約 7–10 天）；其他 NSAIDs 可逆
+  - **尿毒症**：多種血小板功能缺陷
+  - 抗血小板藥物（clopidogrel 等）
+- 典型表現：**黏膜出血**（鼻出血、牙齦出血、月經過多）、皮膚瘀斑；**出血時間延長**而血小板數正常
+
+**HUS（溶血性尿毒症候群）**：
+- 與 TTP 同屬**血栓性微血管病變**：微血管病性溶血、血小板減少、器官（尤其**腎臟**）損傷
+- **典型 HUS**：兒童，**EHEC（O157:H7）Shiga-like toxin** 傷害內皮 → 血性腹瀉後急性腎衰竭；多可恢復
+- **非典型 HUS**：**補體調控蛋白**（factor H、I、CD46）缺陷 → 反覆發作，預後較差；以補體抑制劑（eculizumab）治療
+- TTP 與 HUS 的差別：TTP 以 **ADAMTS13 缺乏**、神經症狀為主；HUS 以腎衰竭為主、ADAMTS13 正常
+
+### Hemorrhagic Diatheses Related to Abnormalities in Clotting Factors（凝血因子異常）
 
 **Hemophilia A**：Factor VIII 缺乏（X 連鎖隱性——影響男性）
 **Hemophilia B**：Factor IX 缺乏（Christmas disease——X 連鎖隱性）
@@ -289,34 +320,15 @@ TocOpen: false
 
 {{< fig "14.26" >}}
 
-### Bleeding Disorders Caused by Vessel Wall Abnormalities（血管壁異常造成的出血）
+### Disseminated Intravascular Coagulation（瀰漫性血管內凝血，DIC）
 
-- 常見但通常輕微：**皮膚與黏膜點狀出血與紫斑**；血小板數與凝血檢查**多正常**
-- **感染**：腦膜炎雙球菌血症、立克次體、感染性心內膜炎 → 血管炎或 DIC
-- **藥物反應**：免疫複合體沉積造成的**過敏性血管炎**
-- <strong>壞血病（vitamin C 缺乏）</strong>與 **Ehlers-Danlos syndrome**：膠原缺陷使血管脆弱
-- **Cushing syndrome** 與老年：膠原支撐減少
-- **IgA vasculitis（Henoch-Schönlein purpura）**：兒童；可觸及紫斑（臀部、下肢）、關節痛、腹痛、腎絲球腎炎
-- **Hereditary hemorrhagic telangiectasia（遺傳性出血性微血管擴張症，Osler-Weber-Rendu）**：體染色體顯性（**ENG、ACVRL1**，TGF-β 路徑）；皮膚黏膜**擴張薄壁血管** → 反覆**鼻出血**、腸胃道出血；可合併肺、腦、肝的動靜脈畸形
-- **血管周圍類澱粉沉積**（AL 型）：眼周紫斑
+- **全身性凝血系統激活**→微血栓沉積於小血管（組織缺血、器官功能障礙）→**凝血因子與血小板耗竭**→**出血**
+- **臨床**：出血（瘀斑、紫斑、靜脈穿刺部位滲血、臟器出血）與**血栓栓塞**同時出現
+- **實驗室**：PT↑、PTT↑、fibrinogen↓（被消耗）、D-dimer↑（纖溶標記）、血小板↓、schistocytes（裂紅血球——血流的機械力將紅血球切斷）
+- **觸發因素**：敗血症（最常見——endotoxin 激活凝血）、產科併發症（羊水栓塞、胎盤早期剝離、子癲前症——組織因子釋放）、廣泛性癌症（ mucin-producing adenocarcinomas——組織因子）、嚴重創傷/燒傷
+- **治療**：**根本病因的治療**（最關鍵）——移除觸發因素；支持性治療（輸血[Fresh frozen plasma、platelet concentrate、cryoprecipitate 提供 fibrinogen]）
 
-### Platelet Function Disorders（血小板功能異常）
-
-- **先天性**：
-  - **Bernard-Soulier syndrome**：**GpIb-IX** 缺乏 → 無法黏附到 vWF；**巨大血小板**、血小板數偏低
-  - **Glanzmann thrombasthenia**：**GpIIb-IIIa** 缺乏 → 無法聚集
-  - 儲存池缺陷：顆粒釋放異常
-- **後天性**：
-  - **Aspirin**：不可逆地抑制 **COX** → TXA2 減少（作用持續血小板壽命約 7–10 天）；其他 NSAIDs 可逆
-  - **尿毒症**：多種血小板功能缺陷
-  - 抗血小板藥物（clopidogrel 等）
-- 典型表現：**黏膜出血**（鼻出血、牙齦出血、月經過多）、皮膚瘀斑；**出血時間延長**而血小板數正常
-
-**HUS（溶血性尿毒症候群）**：
-- 與 TTP 同屬**血栓性微血管病變**：微血管病性溶血、血小板減少、器官（尤其**腎臟**）損傷
-- **典型 HUS**：兒童，**EHEC（O157:H7）Shiga-like toxin** 傷害內皮 → 血性腹瀉後急性腎衰竭；多可恢復
-- **非典型 HUS**：**補體調控蛋白**（factor H、I、CD46）缺陷 → 反覆發作，預後較差；以補體抑制劑（eculizumab）治療
-- TTP 與 HUS 的差別：TTP 以 **ADAMTS13 缺乏**、神經症狀為主；HUS 以腎衰竭為主、ADAMTS13 正常
+{{< fig "14.27" >}}
 
 ### Complications of Transfusion（輸血併發症）
 
@@ -327,16 +339,6 @@ TocOpen: false
 - **TRALI（輸血相關急性肺損傷）**：輸血後 6 小時內的急性肺水腫；捐血者的抗 HLA 或抗嗜中性白血球抗體活化受者肺部嗜中性白血球；死亡率約 5%
 - **TACO**：輸液過多造成的循環超載
 - **感染**：細菌污染（血小板製品室溫保存風險最高）、病毒（現已極少）
-
-### 瀰漫性血管內凝血（Disseminated Intravascular Coagulation，DIC）
-
-- **全身性凝血系統激活**→微血栓沉積於小血管（組織缺血、器官功能障礙）→**凝血因子與血小板耗竭**→**出血**
-- **臨床**：出血（瘀斑、紫斑、靜脈穿刺部位滲血、臟器出血）與**血栓栓塞**同時出現
-- **實驗室**：PT↑、PTT↑、fibrinogen↓（被消耗）、D-dimer↑（纖溶標記）、血小板↓、schistocytes（裂紅血球——血流的機械力將紅血球切斷）
-- **觸發因素**：敗血症（最常見——endotoxin 激活凝血）、產科併發症（羊水栓塞、胎盤早期剝離、子癲前症——組織因子釋放）、廣泛性癌症（ mucin-producing adenocarcinomas——組織因子）、嚴重創傷/燒傷
-- **治療**：**根本病因的治療**（最關鍵）——移除觸發因素；支持性治療（輸血[Fresh frozen plasma、platelet concentrate、cryoprecipitate 提供 fibrinogen]）
-
-{{< fig "14.27" >}}
 
 ---
 

@@ -18,7 +18,15 @@ TocOpen: false
 
 ---
 
-## Clinical Presentations of Breast Disease（臨床表現）
+## Disorders of Development（發育異常）
+
+- **Milk line remnants（副乳頭／副乳）**：沿腋下到鼠蹊的乳線上出現多餘的乳頭或乳腺組織；可在經期疼痛，也會發生與正常乳房相同的疾病
+- **Accessory axillary breast tissue（腋下副乳組織）**：腋下乳腺組織，有時在懷孕或哺乳時才變明顯
+- **Congenital nipple inversion（先天性乳頭內陷）**：常見，多可在懷孕或牽拉後矯正；重點是與**後天的乳頭內縮**區分（後者可能是潛藏癌症或發炎造成的牽扯）
+
+---
+
+## Clinical Presentations of Breast Disease（乳房疾病的臨床表現）
 
 - 常見症狀：**疼痛**（多與月經週期相關，通常為良性）、**發炎**、**乳頭分泌物**、**可觸及的團塊**
 - **大多數有症狀的乳房病灶（>90%）是良性的**；可觸及團塊為癌症的比例隨年齡上升
@@ -26,14 +34,6 @@ TocOpen: false
 - **乳房攝影篩檢**：可在可觸及之前發現癌症，常以**密度增加**或**鈣化**表現；乳癌篩檢使早期與原位癌的比例大增
 
 {{< fig "23.2" >}}
-
----
-
-## Disorders of Development（發育異常）
-
-- **Milk line remnants（副乳頭／副乳）**：沿腋下到鼠蹊的乳線上出現多餘的乳頭或乳腺組織；可在經期疼痛，也會發生與正常乳房相同的疾病
-- **Accessory axillary breast tissue（腋下副乳組織）**：腋下乳腺組織，有時在懷孕或哺乳時才變明顯
-- **Congenital nipple inversion（先天性乳頭內陷）**：常見，多可在懷孕或牽拉後矯正；重點是與**後天的乳頭內縮**區分（後者可能是潛藏癌症或發炎造成的牽扯）
 
 ---
 

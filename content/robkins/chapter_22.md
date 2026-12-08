@@ -448,9 +448,7 @@ TocOpen: false
 
 ---
 
-## Diseases of Pregnancy（妊娠疾病）
-
-### Placental Structure and Twin Placentation（胎盤結構與雙胞胎胎盤）
+## Diseases of Pregnancy: Placental Structure（妊娠疾病：胎盤結構與雙胞胎胎盤）
 
 - 胎盤由**絨毛**構成：中央為胎兒血管與間質，外覆**細胞滋養層**與**融合滋養層**（分泌 hCG），浸在母體血池（絨毛間隙）中
 - 絨毛外滋養層侵入**子宮螺旋動脈**，把它們改造成**大口徑、低阻力**的血管——這個過程失敗與子癲前症、胎兒生長遲滯相關
@@ -463,7 +461,9 @@ TocOpen: false
 {{< fig "22.47" >}}
 {{< fig "22.48" >}}
 
-### Disorders of Early Pregnancy（早期妊娠疾病）
+---
+
+## Disorders of Early Pregnancy（早期妊娠疾病）
 
 - **Spontaneous abortion（自然流產）**：約 10–15% 臨床上確認的懷孕；早期流產最常見原因是**胎兒染色體異常**（約 50%）；其他為黃體期不足、子宮結構異常（黏膜下肌瘤、中隔）、抗磷脂質抗體症候群等母體因素、感染
 - **Ectopic pregnancy（子宮外孕）**：
@@ -472,7 +472,9 @@ TocOpen: false
   - 輸卵管壁無法承受滋養層侵犯 → 約 6 週時**破裂、腹腔大出血**，是**懷孕早期孕婦死亡**的重要原因
   - 臨床：停經、下腹痛、陰道出血；hCG 上升但超音波看不到子宮內妊娠囊
 
-### Disorders of Late Pregnancy（晚期妊娠疾病）
+---
+
+## Disorders of Late Pregnancy（晚期妊娠疾病）
 
 **Placental infections（胎盤感染）**：
 - **上行性感染**（最常見）：細菌經陰道子宮頸上行 → **急性絨毛膜羊膜炎**（胎膜與絨毛板嗜中性白血球浸潤）→ 早期破水、**早產**；胎兒可有臍帶炎
@@ -499,7 +501,9 @@ TocOpen: false
 
 {{< fig "22.51" >}}
 
-### Gestational Trophoblastic Disease（妊娠滋養層疾病）
+---
+
+## Gestational Trophoblastic Disease（妊娠滋養層疾病）
 
 - 滋養層組織異常增生；共同特徵是**血清 hCG 上升**，且比正常懷孕高（可用來追蹤治療）
 - 亞洲國家發生率較高

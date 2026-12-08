@@ -50,6 +50,147 @@ TocOpen: false
 
 ---
 
+## Disorders of Pigmentation and Melanocytes（色素與黑色素細胞疾病）
+
+### Melanocytic Nevi（黑色素細胞痣）
+
+- **任何**黑色素細胞的良性增生；最常見的人類腫瘤之一
+- 多數帶有活化型 **BRAF**（少數 **NRAS**）突變，但之後進入<strong>老化（senescence）</strong>而停止生長
+- **演進（成熟）順序**：
+  - **Junctional nevus**：黑色素細胞巢位於**表皮真皮交界**；平坦、均勻色素的小斑點
+  - **Compound nevus**：細胞巢同時在交界處與**真皮**；略隆起
+  - **Intradermal nevus**：細胞巢**只在真皮**；最隆起、色素較淡
+- 深入真皮的痣細胞越來越小、色素越少、排列成索狀，類似神經組織——這種**由淺到深逐漸成熟**的現象是**良性的重要指標**（黑色素瘤缺乏成熟）
+- **Dysplastic nevus**：較大（常 >5 mm）、數量多、色素不均、邊緣不規則；組織學有結構與細胞異型；家族性多發者（**CDKN2A** 突變）的黑色素瘤風險明顯上升，但單一 dysplastic nevus 轉成黑色素瘤的機會很低
+
+{{< fig "25.2" >}}
+{{< fig "25.3" >}}
+{{< fig "25.4" >}}
+
+### Melanoma（黑色素瘤）
+
+**黑色素瘤**是黑色素細胞來源的惡性腫瘤，是**皮膚癌死亡的第三大原因**。
+
+**致病因子**：
+- **UV 光暴露**
+- **家族史**
+- **黑色素細胞痣**
+- **免疫抑制**
+
+**形態學**：
+- 水平（radial）生長階段 → 垂直（vertical）生長階段
+- 侵襲到真皮乳頭的腫瘤細胞形成**小簇或小結**
+
+**預後因素**：
+- **Breslow 厚度**（測量從顆粒層到最深浸潤的厚度）
+- **潰瘍**
+- **淋巴結轉移**
+
+{{< fig "25.5" >}}
+{{< fig "25.6" >}}
+{{< fig "25.7" >}}
+{{< fig "25.8" >}}
+
+---
+
+## Benign Epithelial and Adnexal Tumors（良性上皮與附屬器腫瘤）
+
+- **Seborrheic keratosis（脂漏性角化症）**：中老年人最常見的良性上皮腫瘤；軀幹、臉部的<strong>「貼上去」般</strong>的褐色斑塊；組織學為基底樣細胞增生，夾有<strong>角質囊腫（horn cysts）</strong>
+  - 短時間內大量突然出現（**Leser-Trélat sign**）可能是胃腸道腺癌等內臟惡性腫瘤的副腫瘤表現
+- **Acanthosis nigricans**：頸部、腋下、鼠蹊等皺摺處增厚、**天鵝絨狀**色素沉著；多為良性（**肥胖、胰島素阻抗**、內分泌疾病），少數為惡性型（成人胃腺癌最常見）
+- **附屬器腫瘤（adnexal tumors）**：源自毛囊、皮脂腺、汗腺；多為良性，但外觀常與基底細胞癌相似
+  - **Cylindroma**：外泌汗腺或頂泌汗腺來源，常多發於**頭皮**（「頭巾狀腫瘤」，turban tumor）；家族型與 **CYLD** 突變相關
+  - **Trichoepithelioma**：毛囊來源，多發於臉部；可與 cylindroma 一起出現於 **Brooke-Spiegler syndrome**（CYLD）
+  - **Sebaceous adenoma**：可能是 **Muir-Torre syndrome**（Lynch 症候群變型）的線索
+  - 其他：syringoma（眼周）、pilomatricoma（毛母質瘤）、apocrine 腫瘤
+
+{{< fig "25.10" >}}
+{{< fig "25.11" >}}
+
+---
+
+## Premalignant and Malignant Epidermal Tumors（癌前與惡性表皮腫瘤）
+
+### Actinic Keratosis（日光性角化病）
+
+日光性角化病是由 **UV 誘導的 DNA 損傷**引起的**癌前病變**。
+
+**致病機制**：
+- 通常由**慢性陽光暴露**引起
+- 與 **TP53 突變**相關
+- 進展為鱗狀細胞癌的比率：**每年 0.1-2.6%**
+
+{{< fig "25.9" >}}
+{{< fig "25.12" >}}
+
+### Squamous Cell Carcinoma（鱗狀細胞癌）
+
+鱗狀細胞癌是發生在陽光暴露部位的常見腫瘤，通常發生在**老年人**。
+
+**致病機制**：
+- 主要由 **UV 光暴露**引起
+- 常見突變：**TP53、RAS、Notch receptor**
+- **免疫抑制**（特別是器官移植受者）增加發生率
+
+**形態學**：
+- 鱗狀細胞癌 in situ：界線清楚、紅、鱗屑斑塊
+- **侵襲性鱗狀細胞癌**：結節性，常鱗屑，可能潰瘍
+
+**臨床特徵**：
+- 通常發現時**小且可切除**
+- 轉移到區域淋巴結的可能性與**厚度**和**皮下浸潤程度**相關
+
+{{< fig "25.1" >}}
+{{< fig "25.13" >}}
+
+### Basal Cell Carcinoma（基底細胞癌）
+
+基底細胞癌是一種常見的**生長緩慢的癌症**，**罕見轉移**。
+
+**致病機制**：
+- **分子標誌**：**PTCH1**（腫瘤抑制基因）功能缺失突變
+- PTCH1 陰性調節 **Hedgehog 信號**
+- PTCH1 突變 → 組成性 Hedgehog 通路激活
+
+**形態學**：
+- **珍珠樣丘疹**，常有顯著的擴張真皮下血管（毛細血管擴張）
+- 腫瘤細胞類似正常的**表皮基底細胞層**或**毛囊胚芽元素**
+
+{{< fig "25.14" >}}
+{{< fig "25.15" >}}
+
+---
+
+## Tumors of the Dermis（真皮腫瘤）
+
+- **Benign fibrous histiocytoma（dermatofibroma，皮膚纖維瘤）**：成人**下肢**常見的小而硬、褐色結節；側壓時中央凹陷（dimple sign）；真皮內梭形細胞，表皮增生；良性
+- **Dermatofibrosarcoma protuberans（隆突性皮膚纖維肉瘤，DFSP）**：生長緩慢的**低惡性度**肉瘤；多在軀幹；細胞排列成**車輪狀（storiform）**，**CD34 陽性**，深入皮下脂肪呈蜂巢狀浸潤
+  - 多數帶有 **COL1A1-PDGFB** 融合基因 → 對 imatinib 有反應
+  - **局部復發**常見，轉移少見；需廣泛切除
+
+{{< fig "25.16" >}}
+{{< fig "25.17" >}}
+
+---
+
+## Tumors of Cellular Migrants to the Skin（皮膚的血液細胞腫瘤）
+
+- **Mycosis fungoides（蕈狀肉芽腫，皮膚 T 細胞淋巴瘤）**：
+  - 源自 **CD4+ 皮膚歸巢 T 細胞**
+  - 病程：紅斑期（patch）→ 斑塊期（plaque）→ 腫瘤期（tumor），常歷時多年
+  - 組織學：**Sézary-Lutzner 細胞**（腦迴狀核）浸潤表皮，形成 **Pautrier microabscesses**
+  - **Sézary syndrome**：紅皮症加上周邊血液出現 Sézary 細胞，預後較差
+- **Mastocytosis（肥大細胞增生症）**：
+  - 皮膚或全身肥大細胞增生；多帶有 **KIT** 活化突變
+  - 兒童多為皮膚型（**urticaria pigmentosa**，色素性蕁麻疹），預後好；成人較常見全身型
+  - **Darier sign**：摩擦病灶後局部出現風疹塊（肥大細胞釋放組織胺）
+  - 全身症狀：潮紅、搔癢、低血壓、腹瀉
+
+{{< fig "25.18" >}}
+{{< fig "25.19" >}}
+
+---
+
 ## Disorders of Epidermal Maturation（表皮成熟障礙）
 
 ### Ichthyosis（魚鱗癬）
@@ -135,6 +276,8 @@ TocOpen: false
 - CD8+ T 細胞與 **granulysin** 造成廣泛角質細胞凋亡 → 全層表皮壞死、**表皮下水泡**
 - 臨床：發燒、皮膚疼痛、大片剝離（**Nikolsky sign** 陽性）、**兩處以上黏膜**糜爛（口、眼、生殖器）；TEN 死亡率可達 30%（感染、體液流失），按燒傷照護
 
+---
+
 ## Chronic Inflammatory Dermatoses（慢性發炎性皮膚病）
 
 ### 牛皮癬（Psoriasis）
@@ -189,64 +332,13 @@ TocOpen: false
 - **盤狀紅斑性狼瘡（discoid LE）**：多侷限於皮膚，約 10% 進展為全身性；臉與頭皮的鱗屑性紅斑，留下疤痕與**疤痕性禿髮**
 - 組織學：**介面性皮膚炎**（基底細胞空泡變性）、血管與附屬器周圍淋巴球浸潤、真皮黏液沉積；直接免疫螢光在真皮表皮交界見 **IgG 與補體帶狀沉積（lupus band）**
 
-### Acne Vulgaris（尋常性痤瘡）
-
-- 青春期幾乎普遍；**毛囊皮脂腺單位**的慢性發炎
-- 四大機轉：**雄性素**刺激皮脂分泌、毛囊**角化異常**阻塞開口（粉刺）、**Cutibacterium acnes** 增殖、發炎反應
-- 非發炎性的開放（黑頭）與閉鎖（白頭）粉刺 → 發炎性丘疹、膿皰、結節囊腫、疤痕
-- 藥物（類固醇、lithium、雄性素）可誘發；isotretinoin 治療（致畸胎）
-
-### Panniculitis（脂膜炎）
-
-- **Erythema nodosum（結節性紅斑）**：**最常見的脂膜炎**；小腿前側**疼痛的紅色結節**，不潰破、數週消退不留疤；與**鏈球菌感染**、**結核**、**sarcoidosis**、**IBD**、藥物（口服避孕藥、sulfonamides）、懷孕相關；組織學為**中隔性脂膜炎**
-- **Erythema induratum**：小腿**後側**；**小葉性脂膜炎**伴血管炎與壞死，可潰破；與結核過敏相關
-- 其他：胰臟疾病（胰酵素外漏）、冷傷害、外傷
-
 ### 總結：慢性發炎性皮膚病
 
 - **牛皮癬**是 T 細胞媒介的發炎性皮膚病，特徵為表皮增殖與銀白色鱗屑
 - **扁平苔蘚**是 CD8+ T 細胞媒介的細胞毒性反應，特徵為紫、多角形平面丘疹與 Wickham striae
-## Infectious Dermatoses（傳染性皮膚病）
 
-{{< fig "25.39" >}}
+---
 
-### 膿痂疹（Impetigo）
-
-膿痂疹是最常見的細菌性皮膚感染之一，主要見於**兒童**。
-
-**致病生物**：
-- 通常為 **Staphylococcus aureus** 或 **Streptococcus pyogenes**
-
-**形態學**：
-- 嗜中性粒細胞在 stratum corneum 下積聚 → **subcorneal pustule**
-- 非特異性反應性表皮改變與淺表真皮炎症
-
-**臨床特徵**：
-- 常從單一小斑開始，快速發展為較大病變，覆蓋**蜂蜜色痂**
-
-### 黴菌感染
-
-黴菌感染從**淺表**（Tinea 或 Candida）到**危及生命**（免疫抑制個體中的 Aspergillus）。
-
-**形態學**：
-- 淺表感染：常與表皮內**嗜中性粒細胞浸潤**相關
-- 深部黴菌感染：更大組織損傷，常為**肉芽腫性反應**
-
-{{< fig "25.40" >}}
-
-### Other Infections（其他感染）
-
-- **Molluscum contagiosum（傳染性軟疣）**：痘病毒；**中央凹陷**的珍珠狀丘疹；表皮細胞內大型嗜伊紅胞質包涵體（**molluscum bodies**）；兒童與免疫不全者多發
-- **Scabies（疥瘡）**：疥蟎在角質層挖隧道；指縫、腕部、腰部、生殖器**夜間劇癢**；可群聚感染；免疫不全或老年人可發生**結痂型（挪威疥）**
-- **Cellulitis 與 erysipelas**：見第 8 章
-
-### 疣（Verrucae）
-
-疣是由 **HPV** 引起的鱗狀上皮細胞增殖性病變。
-
-**形態學**：
-- 表皮增生，伴有起伏的（verrucous/papillomatous）特徵
-- **Koilocytosis**：淺表表皮細胞層中的細胞質空泡化
 ## Blistering (Bullous) Diseases（水皰性疾病）
 
 {{< fig "25.27" >}}
@@ -324,134 +416,68 @@ TocOpen: false
 {{< fig "25.35" >}}
 {{< fig "25.36" >}}
 
-## Tumors of the Skin（皮膚腫瘤）
+---
 
-### 良性上皮與附屬器腫瘤（Benign Epithelial and Adnexal Tumors）
+## Disorders of Epidermal Appendages（表皮附屬器疾病）
 
-- **Seborrheic keratosis（脂漏性角化症）**：中老年人最常見的良性上皮腫瘤；軀幹、臉部的<strong>「貼上去」般</strong>的褐色斑塊；組織學為基底樣細胞增生，夾有<strong>角質囊腫（horn cysts）</strong>
-  - 短時間內大量突然出現（**Leser-Trélat sign**）可能是胃腸道腺癌等內臟惡性腫瘤的副腫瘤表現
-- **Acanthosis nigricans**：頸部、腋下、鼠蹊等皺摺處增厚、**天鵝絨狀**色素沉著；多為良性（**肥胖、胰島素阻抗**、內分泌疾病），少數為惡性型（成人胃腺癌最常見）
-- **附屬器腫瘤（adnexal tumors）**：源自毛囊、皮脂腺、汗腺；多為良性，但外觀常與基底細胞癌相似
-  - **Cylindroma**：外泌汗腺或頂泌汗腺來源，常多發於**頭皮**（「頭巾狀腫瘤」，turban tumor）；家族型與 **CYLD** 突變相關
-  - **Trichoepithelioma**：毛囊來源，多發於臉部；可與 cylindroma 一起出現於 **Brooke-Spiegler syndrome**（CYLD）
-  - **Sebaceous adenoma**：可能是 **Muir-Torre syndrome**（Lynch 症候群變型）的線索
-  - 其他：syringoma（眼周）、pilomatricoma（毛母質瘤）、apocrine 腫瘤
+### Acne Vulgaris（尋常性痤瘡）
 
-{{< fig "25.10" >}}
-{{< fig "25.11" >}}
+- 青春期幾乎普遍；**毛囊皮脂腺單位**的慢性發炎
+- 四大機轉：**雄性素**刺激皮脂分泌、毛囊**角化異常**阻塞開口（粉刺）、**Cutibacterium acnes** 增殖、發炎反應
+- 非發炎性的開放（黑頭）與閉鎖（白頭）粉刺 → 發炎性丘疹、膿皰、結節囊腫、疤痕
+- 藥物（類固醇、lithium、雄性素）可誘發；isotretinoin 治療（致畸胎）
 
-### 日光性角化病（Actinic Keratosis）
+---
 
-日光性角化病是由 **UV 誘導的 DNA 損傷**引起的**癌前病變**。
+## Panniculitis（脂膜炎）
 
-**致病機制**：
-- 通常由**慢性陽光暴露**引起
-- 與 **TP53 突變**相關
-- 進展為鱗狀細胞癌的比率：**每年 0.1-2.6%**
+- **Erythema nodosum（結節性紅斑）**：**最常見的脂膜炎**；小腿前側**疼痛的紅色結節**，不潰破、數週消退不留疤；與**鏈球菌感染**、**結核**、**sarcoidosis**、**IBD**、藥物（口服避孕藥、sulfonamides）、懷孕相關；組織學為**中隔性脂膜炎**
+- **Erythema induratum**：小腿**後側**；**小葉性脂膜炎**伴血管炎與壞死，可潰破；與結核過敏相關
+- 其他：胰臟疾病（胰酵素外漏）、冷傷害、外傷
 
-{{< fig "25.9" >}}
-{{< fig "25.12" >}}
+---
 
-### 鱗狀細胞癌（Skin Squamous Cell Carcinoma）
+## Infection（皮膚感染）
 
-鱗狀細胞癌是發生在陽光暴露部位的常見腫瘤，通常發生在**老年人**。
+{{< fig "25.39" >}}
 
-**致病機制**：
-- 主要由 **UV 光暴露**引起
-- 常見突變：**TP53、RAS、Notch receptor**
-- **免疫抑制**（特別是器官移植受者）增加發生率
+### 膿痂疹（Impetigo）
+
+膿痂疹是最常見的細菌性皮膚感染之一，主要見於**兒童**。
+
+**致病生物**：
+- 通常為 **Staphylococcus aureus** 或 **Streptococcus pyogenes**
 
 **形態學**：
-- 鱗狀細胞癌 in situ：界線清楚、紅、鱗屑斑塊
-- **侵襲性鱗狀細胞癌**：結節性，常鱗屑，可能潰瘍
+- 嗜中性粒細胞在 stratum corneum 下積聚 → **subcorneal pustule**
+- 非特異性反應性表皮改變與淺表真皮炎症
 
 **臨床特徵**：
-- 通常發現時**小且可切除**
-- 轉移到區域淋巴結的可能性與**厚度**和**皮下浸潤程度**相關
+- 常從單一小斑開始，快速發展為較大病變，覆蓋**蜂蜜色痂**
 
-{{< fig "25.1" >}}
-{{< fig "25.13" >}}
+### 黴菌感染
 
-### 基底細胞癌（Basal Cell Carcinoma）
-
-基底細胞癌是一種常見的**生長緩慢的癌症**，**罕見轉移**。
-
-**致病機制**：
-- **分子標誌**：**PTCH1**（腫瘤抑制基因）功能缺失突變
-- PTCH1 陰性調節 **Hedgehog 信號**
-- PTCH1 突變 → 組成性 Hedgehog 通路激活
+黴菌感染從**淺表**（Tinea 或 Candida）到**危及生命**（免疫抑制個體中的 Aspergillus）。
 
 **形態學**：
-- **珍珠樣丘疹**，常有顯著的擴張真皮下血管（毛細血管擴張）
-- 腫瘤細胞類似正常的**表皮基底細胞層**或**毛囊胚芽元素**
+- 淺表感染：常與表皮內**嗜中性粒細胞浸潤**相關
+- 深部黴菌感染：更大組織損傷，常為**肉芽腫性反應**
 
-{{< fig "25.14" >}}
-{{< fig "25.15" >}}
+{{< fig "25.40" >}}
 
-### 黑色素細胞痣（Melanocytic Nevus）
+### Other Infections（其他感染）
 
-- **任何**黑色素細胞的良性增生；最常見的人類腫瘤之一
-- 多數帶有活化型 **BRAF**（少數 **NRAS**）突變，但之後進入<strong>老化（senescence）</strong>而停止生長
-- **演進（成熟）順序**：
-  - **Junctional nevus**：黑色素細胞巢位於**表皮真皮交界**；平坦、均勻色素的小斑點
-  - **Compound nevus**：細胞巢同時在交界處與**真皮**；略隆起
-  - **Intradermal nevus**：細胞巢**只在真皮**；最隆起、色素較淡
-- 深入真皮的痣細胞越來越小、色素越少、排列成索狀，類似神經組織——這種**由淺到深逐漸成熟**的現象是**良性的重要指標**（黑色素瘤缺乏成熟）
-- **Dysplastic nevus**：較大（常 >5 mm）、數量多、色素不均、邊緣不規則；組織學有結構與細胞異型；家族性多發者（**CDKN2A** 突變）的黑色素瘤風險明顯上升，但單一 dysplastic nevus 轉成黑色素瘤的機會很低
+- **Molluscum contagiosum（傳染性軟疣）**：痘病毒；**中央凹陷**的珍珠狀丘疹；表皮細胞內大型嗜伊紅胞質包涵體（**molluscum bodies**）；兒童與免疫不全者多發
+- **Scabies（疥瘡）**：疥蟎在角質層挖隧道；指縫、腕部、腰部、生殖器**夜間劇癢**；可群聚感染；免疫不全或老年人可發生**結痂型（挪威疥）**
+- **Cellulitis 與 erysipelas**：見第 8 章
 
-{{< fig "25.2" >}}
-{{< fig "25.3" >}}
-{{< fig "25.4" >}}
+### 疣（Verrucae）
 
-### 黑色素瘤（Melanoma）
-
-**黑色素瘤**是黑色素細胞來源的惡性腫瘤，是**皮膚癌死亡的第三大原因**。
-
-**致病因子**：
-- **UV 光暴露**
-- **家族史**
-- **黑色素細胞痣**
-- **免疫抑制**
+疣是由 **HPV** 引起的鱗狀上皮細胞增殖性病變。
 
 **形態學**：
-- 水平（radial）生長階段 → 垂直（vertical）生長階段
-- 侵襲到真皮乳頭的腫瘤細胞形成**小簇或小結**
-
-**預後因素**：
-- **Breslow 厚度**（測量從顆粒層到最深浸潤的厚度）
-- **潰瘍**
-- **淋巴結轉移**
-
-{{< fig "25.5" >}}
-{{< fig "25.6" >}}
-{{< fig "25.7" >}}
-{{< fig "25.8" >}}
-
-### 真皮腫瘤（Tumors of the Dermis）
-
-- **Benign fibrous histiocytoma（dermatofibroma，皮膚纖維瘤）**：成人**下肢**常見的小而硬、褐色結節；側壓時中央凹陷（dimple sign）；真皮內梭形細胞，表皮增生；良性
-- **Dermatofibrosarcoma protuberans（隆突性皮膚纖維肉瘤，DFSP）**：生長緩慢的**低惡性度**肉瘤；多在軀幹；細胞排列成**車輪狀（storiform）**，**CD34 陽性**，深入皮下脂肪呈蜂巢狀浸潤
-  - 多數帶有 **COL1A1-PDGFB** 融合基因 → 對 imatinib 有反應
-  - **局部復發**常見，轉移少見；需廣泛切除
-
-{{< fig "25.16" >}}
-{{< fig "25.17" >}}
-
-### 皮膚的血液細胞腫瘤（Tumors of Cellular Immigrants to the Skin）
-
-- **Mycosis fungoides（蕈狀肉芽腫，皮膚 T 細胞淋巴瘤）**：
-  - 源自 **CD4+ 皮膚歸巢 T 細胞**
-  - 病程：紅斑期（patch）→ 斑塊期（plaque）→ 腫瘤期（tumor），常歷時多年
-  - 組織學：**Sézary-Lutzner 細胞**（腦迴狀核）浸潤表皮，形成 **Pautrier microabscesses**
-  - **Sézary syndrome**：紅皮症加上周邊血液出現 Sézary 細胞，預後較差
-- **Mastocytosis（肥大細胞增生症）**：
-  - 皮膚或全身肥大細胞增生；多帶有 **KIT** 活化突變
-  - 兒童多為皮膚型（**urticaria pigmentosa**，色素性蕁麻疹），預後好；成人較常見全身型
-  - **Darier sign**：摩擦病灶後局部出現風疹塊（肥大細胞釋放組織胺）
-  - 全身症狀：潮紅、搔癢、低血壓、腹瀉
-
-{{< fig "25.18" >}}
-{{< fig "25.19" >}}
+- 表皮增生，伴有起伏的（verrucous/papillomatous）特徵
+- **Koilocytosis**：淺表表皮細胞層中的細胞質空泡化
 
 ### Summary: 皮膚疾病
 

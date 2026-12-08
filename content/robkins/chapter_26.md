@@ -18,7 +18,7 @@ TocOpen: false
 
 ---
 
-## Bone Structure and Biology（骨骼的結構與生物學）
+## Basic Structure and Function of Bone（骨骼的結構與功能）
 
 ### 骨細胞
 
@@ -68,7 +68,9 @@ TocOpen: false
 
 {{< fig "26.4" >}}
 
-## Congenital Disorders of Bone and Cartilage（先天性骨與軟骨疾病）
+---
+
+## Developmental Disorders of Bone and Cartilage（骨與軟骨發育異常）
 
 ### 第一型膠原蛋白疾病（Osteogenesis Imperfecta）
 
@@ -103,7 +105,9 @@ TocOpen: false
 {{< fig "26.7" >}}
 {{< fig "26.8" >}}
 
-## Metabolic Bone Diseases（代謝性骨疾病）
+---
+
+## Metabolic Diseases of Bone（代謝性骨疾病）
 
 ### Osteoporosis 與 Osteopenia
 
@@ -171,9 +175,7 @@ TocOpen: false
 
 {{< fig "26.14" >}}
 
----
-
-## Paget Disease of Bone（骨 Paget 病）
+### Paget Disease of Bone（骨 Paget 病）
 
 Paget disease 是骨頭增加但不協調、不結構穩定的疾病。
 
@@ -195,6 +197,8 @@ Paget disease 是骨頭增加但不協調、不結構穩定的疾病。
 {{< fig "26.16" >}}
 {{< fig "26.17" >}}
 {{< fig "26.34" >}}
+
+---
 
 ## Fractures（骨折）
 
@@ -268,7 +272,10 @@ Paget disease 是骨頭增加但不協調、不結構穩定的疾病。
 - **骨髓炎**是骨的感染，可由血行傳播、相鄰部位延伸或直接植入引起
 - **S. aureus** 是最常見的致病菌
 - 形態學可見 **sequestrum**（壞死骨片段）與 **involucrum**（包圍新骨）
-## Bone Tumors（骨腫瘤）
+
+---
+
+## Bone Tumors and Tumor-Like Lesions（骨腫瘤與類腫瘤病灶）
 
 ### 骨腫瘤分類
 
@@ -427,7 +434,10 @@ Paget disease 是骨頭增加但不協調、不結構穩定的疾病。
 - **Chondrosarcoma** 是成人的常見惡性骨腫瘤，典型位於骨盆與近端長骨
 - **Ewing sarcoma** 是兒童與年輕成人的高度侵襲性小圓細胞腫瘤，與 **EWS-FLI1 融合基因**相關
 - **Giant cell tumor** 是局部侵襲性骨腫瘤，典型發生在骨骼成熟後
-## Joints（關節疾病）
+
+---
+
+## Arthritis（關節炎）
 
 ### Osteoarthritis（骨關節炎）
 
@@ -545,7 +555,9 @@ Paget disease 是骨頭增加但不協調、不結構穩定的疾病。
 
 {{< fig "26.48" >}}
 
-### Joint Tumors and Tumor-Like Conditions（關節腫瘤與類腫瘤病變）
+---
+
+## Joint Tumors and Tumor-Like Conditions（關節腫瘤與類腫瘤病變）
 
 - **Ganglion cyst（腱鞘囊腫）**：**最常見**的關節旁病變，多在**腕背**；結締組織**黏液樣變性**形成的囊腫，**沒有上皮襯覆**，與關節腔不相通；可自行消退或復發
 - **Synovial cyst（滑膜囊腫）**：滑膜經關節囊疝出，如膝後的 **Baker cyst**（常合併 RA 或 OA）
@@ -568,6 +580,7 @@ Paget disease 是骨頭增加但不協調、不結構穩定的疾病。
 - 化膿性關節炎為急症：淋菌（年輕性活躍）、金黃色葡萄球菌（最常見）、Salmonella（鐮刀型貧血）
 - 痛風：尿酸鈉針狀負雙折射結晶、inflammasome／IL-1、tophus；假痛風：CPPD 菱形正雙折射結晶、膝、chondrocalcinosis
 - 腱鞘囊腫最常見；腱鞘巨細胞瘤（CSF1 易位，瀰漫型在膝，含鐵血紅素）
+
 ---
 
 ## Soft Tissue Tumors（軟組織腫瘤）

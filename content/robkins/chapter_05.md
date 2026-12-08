@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## Genetic Abnormalities Contributing to Human Disease（致病的基因異常）
+## Genes and Human Diseases（基因與人類疾病）
 
 ### Mutations in Protein-Coding Genes
 
@@ -50,7 +50,8 @@ TocOpen: false
 4. **其他非典型遺傳疾病**：如三核苷酸重複突變、粒線體 DNA 突變、基因體印記異常。
 
 ---
-## Mendelian Disorders: Single-Gene Defects（孟德爾單基因疾病）
+
+## Mendelian Disorders（孟德爾遺傳疾病）
 
 單一基因缺陷遵循孟德爾遺傳模式，個別罕見，但合計約佔所有成人住院病患的 1%、兒科住院病患的 6%-8%。
 
@@ -76,7 +77,6 @@ TocOpen: false
 - 突變基因通常編碼 **receptor（受體）與 transport protein（轉運蛋白）**
 - **Dominant negative effect（顯性負效）**：突變等位基因干擾正常等位基因功能
 
-
 #### Autosomal Recessive Inheritance（自體隱性遺傳）
 
 - 同合子狀態才表現
@@ -99,10 +99,9 @@ TocOpen: false
 - 異合子女性極少完全表現（隨機 X 染色體去活化）
 - 受影響男性不傳給兒子；所有女兒均為帶因者
 
----
-## Diseases of Structural Proteins（結構蛋白疾病）
+### Disorders Associated With Defects in Structural Proteins（結構蛋白缺陷）
 
-### Marfan Syndrome
+#### Marfan Syndrome
 
 **致病機制：** 突變發生於編碼 **fibrillin-1** 的 FBN1 基因（15q21）。Fibrillin 是細胞外基質中 microfibril 的主要成分，作為彈性纖維的支架，廣泛分布於主動脈、韌帶及水晶體睫狀韌帶。
 
@@ -117,7 +116,7 @@ TocOpen: false
 - **眼睛**：水晶體半脫位（**ectopia lentis**）— Marfan 高度特異性表現
 - **心血管**：主動脈中膜彈性纖維碎裂 → 動脈瘤擴張與剝離（**cystic medionecrosis**）；主動脈瓣環擴張導致逆流；mitral valve 過度伸展導致脫垂（**floppy valve syndrome**）。主動脈破裂是最常見死因。
 
-### Ehlers-Danlos Syndromes (EDSs)
+#### Ehlers-Danlos Syndromes (EDSs)
 
 一群膠原蛋白合成或結構缺陷的疾病，所有型別均為單一基因缺陷，屬自體顯性或隱性遺傳。
 
@@ -131,12 +130,11 @@ TocOpen: false
 - **Kyphoscoliotic EDS**：lysyl hydroxylase 缺乏 → 膠原蛋白交聯障礙（自體隱性）
 - **Classical EDS**：COL5A1/COL5A2 突變 → type V collagen 減少（自體顯性）
 
----
-## Diseases of Receptor Proteins or Channels（受體與通道蛋白疾病）
-
 {{< fig "5.7" >}}
 
-### Familial Hypercholesterolemia
+### Disorders Associated With Defects in Receptor Proteins or Channels（受體與通道蛋白缺陷）
+
+#### Familial Hypercholesterolemia
 
 **致病機制：** **LDL receptor** 基因的 loss-of-function 突變，導致 LDL 無法被肝細胞攝取，LDL 膽固醇在血漿中累積。
 
@@ -154,7 +152,7 @@ TocOpen: false
 {{< fig "5.6" >}}
 {{< fig "5.26" >}}
 
-### Cystic Fibrosis (CF)
+#### Cystic Fibrosis (CF)
 
 **致病機制：** **CFTR（cystic fibrosis transmembrane conductance regulator）** 基因突變導致上皮 chloride channel 功能減少或缺失。
 
@@ -172,7 +170,9 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 
 {{< fig "5.2" >}}
 
-### Phenylketonuria (PKU)
+### Disorders Associated With Enzyme Defects（酵素缺陷）
+
+#### Phenylketonuria (PKU)
 
 **致病機制：** **Phenylalanine hydroxylase (PAH)** 嚴重缺乏，無法將 phenylalanine 轉化為 tyrosine，導致 phenylalanine 及其代謝中間產物在體內堆積。
 
@@ -191,7 +191,7 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 
 **Maternal PKU：** PKU 女性即使飲食控制正常，怀孕期間 phenylalanine 仍可穿過胎盤造成胎兒損傷。75-90% 子代有智能障礙與小頭畸形，15% 有先天性心臟病。必須在受孕前即開始飲食控制。
 
-### Galactosemia
+#### Galactosemia
 
 **致病機制：** **Galactose-1-phosphate uridyltransferase (GALT)** 缺乏，導致 galactose-1-phosphate 及其代謝物在組織堆積。
 
@@ -202,15 +202,14 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 
 **臨床表現：** 出生後第一週黃疸、肝腫大，攝取奶類後數天內嘔吐、腹瀉，生長遲緩，E. coli 敗血症風險增加。
 
----
-## Lysosomal Storage Diseases（溶酶體儲積症）
+#### Lysosomal Storage Diseases（溶酶體儲積症）
 
 **致病機制：** 遺傳性 lysosomal enzyme 缺乏 → 受質無法完全分解 → 不溶性代謝物堆積於 lysosome（**primary storage**）。自噬受損導致 **secondary storage**，累積功能失常的粒線體，產生自由基並誘發 apoptosis。
 
 {{< fig "5.9" >}}
 {{< fig "5.10" >}}
 
-### Tay-Sachs Disease
+##### Tay-Sachs Disease
 
 **致病機制：** **Hexosaminidase A** 的 β 亞單位功能喪失突變 → 無法降解 GM2 ganglioside。GM2 ganglioside 堆積於神經元、軸突及神經膠質細胞。
 
@@ -220,7 +219,7 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 
 {{< fig "5.11" >}}
 
-### Niemann-Pick Disease Types A and B
+##### Niemann-Pick Disease Types A and B
 
 **致病機制：** **Acid sphingomyelinase** 嚴重缺乏（Type A）或部分缺乏（Type B）→ sphingomyelin 無法分解為 ceramide 與 phosphorylcholine，在吞噬細胞與神經元堆積。巨噬細胞充滿脂滴呈泡沫狀，電子顯微鏡可見具特色的「斑馬體」（**zebra bodies**）。
 
@@ -229,13 +228,13 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 
 {{< fig "5.12" >}}
 
-### Niemann-Pick Disease Type C
+##### Niemann-Pick Disease Type C
 
 **與 A/B 型的區別：** 原發性 **lipid transport** 缺陷（而非 sphingomyelinase 缺乏）。**NPC1**（多數）或 **NPC2** 基因突變，兩者均參與 free cholesterol 從 lysosome 運至細胞質的過程。堆積 cholesterol 與 gangliosides（GM1、GM2）。
 
 **臨床表現：** 兒童期發病，ataxia、垂直性核上眼球麻痺（**vertical supranuclear gaze palsy**）、肌張力障礙、構音障礙、心理運動退化。
 
-### Gaucher Disease
+##### Gaucher Disease
 
 **致病機制：** **Glucocerebrosidase** 基因突變 → glucocerebroside 堆積於單核吞噬細胞系統。
 
@@ -250,7 +249,7 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 
 {{< fig "5.13" >}}
 
-### Mucopolysaccharidoses (MPSs)
+##### Mucopolysaccharidoses (MPSs)
 
 **致病機制：** 黏多醣（dermatan sulfate、heparan sulfate、keratan sulfate、chondroitin sulfate）分解所需的特定 lysosomal enzyme 缺乏 → 黏多醣在組織堆積。
 
@@ -259,8 +258,7 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 **MPS I（Hurler syndrome）：** α-L-iduronidase 缺乏；生命期 6-10 年，多死於心臟併發症。
 **MPS II（Hunter syndrome）：** L-iduronate sulfatase 缺乏；X 連鎖隱性遺傳；無角膜混濁，病情通常較輕。
 
----
-## Glycogen Storage Diseases（肝醣儲積症）
+#### Glycogen Storage Diseases（肝醣儲積症）
 
 肝醣代謝相關 enzyme 缺乏導致肝醣或異常肝醣在組織過度堆積。大多數為自體隱性遺傳。
 
@@ -274,6 +272,7 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 {{< fig "5.16" >}}
 
 ---
+
 ## Complex Multigenic Disorders（多基因複雜疾病）
 
 又稱 **multifactorial** 或 **polygenic disorders**，由遺傳變異與環境因素交互作用致病。
@@ -284,7 +283,8 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 - 許多疾病相關多形性位於非編碼區 → 影響表觀遺傳調控
 
 ---
-## Cytogenetic Disorders（染色體疾病）
+
+## Chromosomal Disorders（染色體疾病）
 
 約每 200 名新生兒中有 1 名有染色體異常；無法存活的胚胎中比例更高（第一孕期自然流產中約 50%）。
 
@@ -351,16 +351,15 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 
 {{< fig "5.21" >}}
 
----
-## Cytogenetic Disorders Involving Sex Chromosomes（性染色體疾病）
+### Cytogenetic Disorders Involving Sex Chromosomes（性染色體疾病）
 
-### Lyon Hypothesis
+#### Lyon Hypothesis
 
 女性體細胞中僅一條 X 染色體有基因活性（另一條隨機去活化）。**XIST** 基因編碼長鏈非編碼 RNA，覆蓋並沉默其轉錄來的 X 染色體。
 
 並非所有去活化 X 染色體上的基因都完全沉默：約 21% 的 Xp 基因與 3% 的 Xq 基因可逃脫 X 去活化，這對 Turner 症候群的表現有意義。
 
-### Klinefelter Syndrome
+#### Klinefelter Syndrome
 
 **47,XXY**（最常見），由性染色體減數分裂時 nondisjunction 所致。臨床上有範圍寬廣的表現：睪丸顯著縮小（甚至僅 2 cm）、促性腺激素升高、睪固酮降低；典型體型為下肢相對軀幹不成比例地延長（**eunuchoid habitus**）；男性女乳症；鬍鬚與體毛減少；不育（曲細精管玻璃樣化）。智力通常輕度受損，額外 X 染色體越多影響越大。
 
@@ -381,7 +380,7 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 - **46,XX DSD**：最常見為**先天性腎上腺增生**（21-hydroxylase 缺乏）造成女嬰男性化
 - **46,XY DSD**：最常見為**完全雄性素不敏感症候群**（**AR** 基因突變，X 連鎖）——睪丸存在、睪固酮正常或高，但外觀為女性，無子宮（AMH 作用正常）；腹內睪丸有惡性風險
 
-### Turner Syndrome
+#### Turner Syndrome
 
 **45,X**（約 57%）或 X 染色體結構異常（如 isochromosome Xq、環狀 X、Xp 缺失）與鑲嵌體（45,X/46,XX）；為**性染色體單體**（多因父源性染色體在減數分裂中丟失），**不是**孟德爾遺傳；女性表型。**最常見的女性性染色體異常**，也是**唯一能存活的單體**（但 99% 的 45,X 胚胎會流產）。
 
@@ -392,7 +391,8 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 {{< fig "5.22" >}}
 
 ---
-## Atypical Patterns of Single-Gene Inheritance（非典型單基因遺傳）
+
+## Single-Gene Disorders With Nonclassic Inheritance（非典型遺傳的單基因疾病）
 
 ### Triplet Repeat Mutations
 
@@ -427,7 +427,8 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 {{< fig "5.28" >}}
 
 ---
-## Molecular Diagnosis（分子診斷）
+
+## Molecular Genetic Diagnosis（分子遺傳診斷）
 
 **技術進展：** 人類基因組定序、PCR試劑、高解析度 microarray（gene chip）、next-generation sequencing (NGS)。
 

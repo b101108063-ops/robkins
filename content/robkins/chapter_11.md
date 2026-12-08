@@ -66,7 +66,7 @@ TocOpen: false
 {{< fig "11.2" >}}
 
 ---
-## Congenital Vascular Anomalies（先天性血管異常）
+## Vascular Anomalies（血管異常）
 
 ### Berry Aneurysms（漿果樣動脈瘤）
 
@@ -92,7 +92,7 @@ TocOpen: false
 - 病理特徵：交替出現的增厚與薄弱區域（「string-of-beads」外觀——雷射血管造影）
 
 ---
-## Hypertensive Vascular Disease（高血壓）
+## Hypertensive Vascular Disease（高血壓性血管疾病）
 
 ### 定義與分類
 
@@ -133,7 +133,7 @@ TocOpen: false
 {{< fig "11.4" >}}
 {{< fig "11.5" >}}
 
-### 小血管病變（Arteriolosclerosis）
+### Arteriolosclerosis（小動脈硬化）
 
 長期高血壓導致小阻力血管的結構改變：
 
@@ -252,7 +252,7 @@ Atherosclerosis 被視為血管壁對內皮細胞損傷的**慢性炎症反應**
 | **Aneurysm 形成** | 中膜破壞→血管壁局部薄弱→擴張性變化→動脈瘤（可能破裂） |
 
 ---
-## Aneurysms（動脈瘤）與 Dissections（剝離）
+## Aneurysms and Dissection（動脈瘤與剝離）
 
 {{< fig "11.23" >}}
 

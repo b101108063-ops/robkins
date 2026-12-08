@@ -41,18 +41,17 @@ Chromatin 以兩種形式存在：
 - **單核苷酸多態性（SNP）**：在特定位置上只有兩種鹼基選項（如 A 或 T）。大多數 SNP 位於非編碼區，可影響基因調控進而與疾病相關。
 - **拷貝數變異（CNV）**：大片段 DNA（1000 鹼基對至數百萬鹼基對）重複或缺失，約有一半的 CNV 涉及基因編碼序列，可能導致顯著的表型差異。
 
----
-## Epigenetics and Chromatin Regulation（表觀遺傳與染色質調控）
+### Histone Organization and Epigenetics（組蛋白組織與表觀遺傳）
 
-### Epigenetics 的概念
+#### Epigenetics 的概念
 
 Epigenetics（表觀遺傳學）是指不改變 DNA 序列本身，卻能穩定遺傳的基因表現變化。這些變化解釋了為何具有相同基因組的細胞（如肝細胞與神經元）可以有截然不同的功能，也能解釋同卵雙胞胎隨年齡增長而出現差異的原因。
 
-### DNA 甲基化
+#### DNA 甲基化
 
 DNA 甲基化（methylation）是最重要的表觀遺傳機制之一。在 gene regulatory elements（如 promoter）上的高甲基化通常導致 chromatin 凝縮與轉錄沉默。DNA 甲基化由 methyltransferase 催化，並可被 demethylating enzyme 逆轉。異常的甲基化模式與癌症、神經退化疾病等多種病理狀態密切相關。
 
-### Histone 修飾
+#### Histone 修飾
 
 Nucleosome 並非靜態結構，而是受多種後轉譯修飾（post-translational modification）動態調控：
 
@@ -64,16 +63,15 @@ Nucleosome 並非靜態結構，而是受多種後轉譯修飾（post-translatio
 
 {{< fig "1.2" >}}
 
-### 表觀遺傳與疾病
+#### 表觀遺傳與疾病
 
 由於表觀遺傳修飾是可逆的，這些機制成為重要的治療靶點。HDAC 抑制劑及 DNA 甲基化抑制劑已在多種癌症中使用。相較之下，基因突變一旦發生便難以逆轉，這是表觀遺傳學在治療上的最大優勢。
 
----
-## Noncoding RNA（非編碼 RNA）
+### Micro-RNA and Long Noncoding RNA（非編碼 RNA）
 
 基因體中大部分轉錄產物並不轉譯成蛋白質，而是以非編碼 RNA（noncoding RNA）的形式直接執行調控功能。
 
-### MicroRNA（miRNA）
+#### MicroRNA（miRNA）
 
 miRNA 是約 22 個核苷酸長度的小型 RNA 分子，調控轉錄後的基因表現。人類基因體約有 6000 個 miRNA 基因，每個 miRNA 可同時調控多個目標 mRNA，形成龐大的基因調控網絡。
 
@@ -87,7 +85,7 @@ miRNA 的生成流程：
 
 臨床上，miRNA 的異常表達與多種疾病相關，包括癌症、神經退化疾病與心血管疾病。
 
-### Long Noncoding RNA（lncRNA）
+#### Long Noncoding RNA（lncRNA）
 
 lncRNA 是超過 200 個核苷酸的非編碼 RNA，人類基因體中可能含有超過 30,000 種 lncRNA。lncRNA 以多樣化機制調控基因表現：
 
@@ -100,22 +98,21 @@ lncRNA 是超過 200 個核苷酸的非編碼 RNA，人類基因體中可能含�
 
 {{< fig "1.4" >}}
 
----
-## Gene Editing: CRISPR-Cas9（基因編輯）
+### Gene Editing（基因編輯：CRISPR-Cas9）
 
 基因編輯技術的突破來自於對細菌適應性免疫系統的研究——CRISPR（clustered regularly interspaced short palindromic repeats）與 Cas9 核酸酶。
 
 {{< fig "1.3" >}}
 {{< fig "1.5" >}}
 
-### 作用機制
+#### 作用機制
 
 CRISPR-Cas9 系統利用人工設計的 guide RNA（gRNA）引導 Cas9 核酸酶至目標 DNA 序列，產生精確的雙股 DNA 斷裂（double-strand break）：
 
 - **非同源性末端連接（NHEJ）**：細胞以易出錯的機制修復斷裂，導致隨機的插入或缺失突變（indels），可破壞基因功能
 - **同源性重組修復（HDR）**：在提供含目標序列的 donor DNA 模板時，細胞可進行精確的序列置換
 
-### 臨床與研究應用
+#### 臨床與研究應用
 
 CRISPR-Cas9 技術的應用包括：
 - 建立疾病模型（導入特定突變至細胞或動物）
@@ -126,6 +123,7 @@ CRISPR-Cas9 技術的應用包括：
 同時，該技術也引發了關於基因改造倫理議題的社會討論。
 
 ---
+
 ## Cellular Housekeeping（細胞日常運作）
 
 所有細胞，不論分化程度高低，都需要執行維持生命的基本功能——這些被稱為「housekeeping」功能。
@@ -145,56 +143,11 @@ CRISPR-Cas9 技術的應用包括：
 | Peroxisomes | 1% |
 | Endosomes | 1% |
 
----
-## Mitochondria（粒線體）
-
-Mitochondria 是細胞的能量工廠，透過 oxidative phosphorylation 將營養物質氧化產生 ATP。每個細胞約含有數百至數千個 mitochondria，擁有自己的 DNA（mtDNA，為環狀雙股分子，編碼 37 個基因）。
-
-Mitochondria 的重要功能包括：
-- **ATP 合成**：電子傳遞鏈與化學滲透偶聯產生大部分細胞能量
-- **代謝中間產物供應**：提供胺基酸、脂肪酸、血紅素等生物合成前驅物
-- **Apoptosis 調控**：釋放 cytochrome c，啟動內在性細胞凋亡途徑
-- **鈣離子儲存**：調控細胞內鈣離子濃度
-
-粒線體的生物合成（biogenesis）與自噬性降解（mitophagy）共同維持粒線體數量與品質的恆定。
-
-{{< fig "1.11" >}}
-
----
-## Proteasomes and Lysosomes（細胞的兩種降解系統）
-
-細胞同時運行兩套相互補充的蛋白質降解系統：
-
-{{< fig "1.10" >}}
-
-### Proteasome
-
-Proteasome 是存在於細胞質與細胞核中的大型蛋白質複合體，負責降解：
-- 受損或錯誤折疊的蛋白質
-- 被泛素（ubiquitin）標記的蛋白質
-- 調控蛋白（如轉錄因子、cyclin 等），進而控制訊號傳遞途徑
-
-降解後產生的短肽（peptides）可用於抗原呈現（MHC class I），是適應性免疫的一環。
-
-### Lysosome
-
-Lysosome 是細胞的「消化中心」，內含多種水解酶（hydrolases），在酸性環境（pH 4.5–5.0）下活化，分解：
-- 吞噬進來的微生物
-- 受損的胞器（autophagy）
-- 細胞外物質（透過 endocytosis）
-
-Lysosome 膜上的質子泵（H+-ATPase）維持其內部酸性環境。
-
-### Peroxisome
-
-Peroxisome 含有 catalase 與其他氧化酶，專門處理極長鏈脂肪酸（very long-chain fatty acids）的 β-氧化，過程中產生過氧化氫（H₂O₂）。由於 catalase 可快速分解 H₂O₂，peroxisome 是細胞抵禦氧化壓力的重要胞器。
-
----
-## Plasma Membrane（細胞膜）
+### Plasma Membrane: Protection and Nutrient Acquisition（細胞膜）
 
 {{< fig "1.7" >}}
 
-### 膜的結構
+#### 膜的結構
 
 Plasma membrane 以磷脂雙分子層（phospholipid bilayer）為基礎，鑲嵌膽固醇（cholesterol）與多種蛋白質。磷脂分布具有不對稱性：
 - **外層**：phosphatidylcholine 與 sphingomyelin 含量較高
@@ -202,7 +155,7 @@ Plasma membrane 以磷脂雙分子層（phospholipid bilayer）為基礎，鑲�
 
 這種不對稱性在 apoptosis 時會逆轉——phosphatidylserine 外翻至細胞表面，成為吞噬細胞識別的「eat me」信號。
 
-### 膜蛋白的整合方式
+#### 膜蛋白的整合方式
 
 膜蛋白以四種方式與雙分子層結合：
 1. **跨膜蛋白（Transmembrane proteins）**：以一個或多個 α 螺旋結構域穿越雙層，內側段通常帶正電荷，與內層磷脂的負電荷相互作用
@@ -210,27 +163,26 @@ Plasma membrane 以磷脂雙分子層（phospholipid bilayer）為基礎，鑲�
 3. **GPI-anchored proteins**：以糖基磷脂醯肌醇錨附於膜外側
 4. **外周蛋白**：透過蛋白質-蛋白質交互作用非共價附著於膜表面
 
-### Lipid Rafts
+#### Lipid Rafts
 
 膜上膽固醇豐富的區域形成相對有序的微結構域，稱為 lipid rafts。這些區域富集特定種類的膜蛋白（如 GPI-anchored proteins），是訊號傳遞與膜運輸的重要平台。
 
----
-## Membrane Transport（跨膜運輸）
+### Membrane Transport（跨膜運輸）
 
 {{< fig "1.8" >}}
 
-### 被動運輸
+#### 被動運輸
 
 - **簡單擴散**：小、非極性分子（O₂、CO₂、steroid hormones）可直接穿越脂雙層
 - **水通道（Aquaporins）**：高效促進水分子通過細胞膜
 - **離子通道（Ion channels）**：形成親水性孔道，選擇性透過特定離子（依大小與電荷），傳輸速度快；可分為配體門控（ligand-gated）、電壓門控（voltage-gated）等類型
 
-### 主動運輸
+#### 主動運輸
 
 - **一次主動運輸（Primary active transport）**：直接以 ATP 水解為能源，典型代表為 Na+/K+-ATPase（每消耗一分子 ATP，泵出 3 個 Na+、泵入 2 個 K+），維持細胞內低鈉高鉀的離子梯度
 - **二次主動運輸（Secondary active transport）**：利用離子梯度（如 Na+ 梯度）的電化學勢能來驅動其他分子的共同運輸，包括同向轉運（symport）與反向轉運（antiport）
 
-### 受體介導內吞作用
+#### 受體介導內吞作用
 
 大分子物質（如 LDL、transferrin）與細胞表面特定受體結合後，聚集於 clathrin-coated pits，內化為 coated vesicles。接續歷程：
 1. Clathrin 殼層迅速脫落
@@ -240,16 +192,15 @@ Plasma membrane 以磷脂雙分子層（phospholipid bilayer）為基礎，鑲�
 
 LDL receptor 缺陷導致家族性高膽固醇血症（familial hypercholesterolemia），是受體介導內吞失能的經典範例。
 
----
-## Cytoskeleton（細胞骨架）
+### Cytoskeleton（細胞骨架）
 
 細胞骨架是由三類蛋白質纖維組成的動力學系統，支撐細胞形態、驅動細胞運動，並負責胞器與分子貨物的細胞內運輸。
 
-### Actin Microfilaments
+#### Actin Microfilaments
 
 直徑 5–9 nm，由 G-actin 單體聚合成 F-actin 雙股螺旋。與 myosin 相互作用產生肌肉收縮的機械力；在非肌肉細胞中，actin 形成應力纖維（stress fibers）與絲狀偽足（filopodia），調控細胞形態與遷移。
 
-### Intermediate Filaments
+#### Intermediate Filaments
 
 直徑 10 nm，是最大且最多樣化的細胞骨架家族，各成員具有組織特異性，可作為腫瘤來源鑑定的標記：
 
@@ -264,7 +215,7 @@ LDL receptor 缺陷導致家族性高膽固醇血症（familial hypercholesterol
 
 Nuclear lamins 維持核形態並參與基因轉錄調控。Lamins 突變導致多種疾病，包括某些肌肉失養症與早衰症（progeria）。
 
-### Microtubules
+#### Microtubules
 
 直徑 25 nm，由 α- 與 β-tubulin 異二聚體排列成中空管狀結構，具有極性（正端與負端）。Microtubules 是「分子馬達」蛋白的軌道：
 - **Kinesins**：負責正向（−至+）運輸
@@ -272,28 +223,72 @@ Nuclear lamins 維持核形態並參與基因轉錄調控。Lamins 突變導致�
 
 此外，microtubules 參與有絲分裂時姐妹染色單體的分離，以及纖毛（cilia）與鞭毛（flagella）的運動。Primary cilia 是位於大多數有核細胞表面的單一非運動性突起，調控細胞增殖與分化，其功能缺陷與多種發育異常相關。
 
----
-## Cell-Cell Interactions（細胞間交互作用）
+### Cell-Cell Interactions（細胞間交互作用）
 
 上皮細胞層與組織的整體性依賴三類細胞連接結構的協同作用：
 
 {{< fig "1.13" >}}
 {{< fig "1.17" >}}
 
-### Tight Junctions（Occluding Junctions）
+#### Tight Junctions（Occluding Junctions）
 
  Tight junctions 封堵相鄰上皮細胞之間的細胞間隙，阻止溶質的旁路擴散（paracellular transport），同時作為上皮細胞頂端與基底外側膜 domain 的物理邊界。主要由 claudin 與 occludin 蛋白構成。
 
-### Desmosomes（Anchoring Junctions）
+#### Desmosomes（Anchoring Junctions）
 
 機械性連接相鄰細胞的細胞骨架，提供組織抗機械應力的強度。spot desmosomes 以 cadherin 家族的 desmoglein/desmocollin 為跨膜黏附分子，細胞內端與 intermediate filaments（通常為 desmoplakin）相連。Hemidesmosomes 則以 integrin 連接細胞與細胞外基質（ECM）。
 
-### Gap Junctions（Communicating Junctions）
+#### Gap Junctions（Communicating Junctions）
 
 由 six connexin 蛋白組成的 connexon（半通道）在兩相鄰細胞間配對，形成 1.5–2 nm 的親水性通道，允許離子、 nucleotides、胺基酸、維生素等小分子（<1 kDa）直接通過。在心肌組織中，gap junctions 使細胞間 Ca2+ 訊號同步傳遞，確保心肌以功能合胞體（functional syncytium）形式協調收縮。
 
+### Waste Disposal: Lysosomes and Proteasomes（廢物處理：溶酶體與蛋白酶體）
+
+細胞同時運行兩套相互補充的蛋白質降解系統：
+
+{{< fig "1.10" >}}
+
+#### Proteasome
+
+Proteasome 是存在於細胞質與細胞核中的大型蛋白質複合體，負責降解：
+- 受損或錯誤折疊的蛋白質
+- 被泛素（ubiquitin）標記的蛋白質
+- 調控蛋白（如轉錄因子、cyclin 等），進而控制訊號傳遞途徑
+
+降解後產生的短肽（peptides）可用於抗原呈現（MHC class I），是適應性免疫的一環。
+
+#### Lysosome
+
+Lysosome 是細胞的「消化中心」，內含多種水解酶（hydrolases），在酸性環境（pH 4.5–5.0）下活化，分解：
+- 吞噬進來的微生物
+- 受損的胞器（autophagy）
+- 細胞外物質（透過 endocytosis）
+
+Lysosome 膜上的質子泵（H+-ATPase）維持其內部酸性環境。
+
+#### Peroxisome
+
+Peroxisome 含有 catalase 與其他氧化酶，專門處理極長鏈脂肪酸（very long-chain fatty acids）的 β-氧化，過程中產生過氧化氫（H₂O₂）。由於 catalase 可快速分解 H₂O₂，peroxisome 是細胞抵禦氧化壓力的重要胞器。
+
 ---
-## Cellular Signaling（細胞訊息傳遞）
+
+## Cellular Metabolism and Mitochondrial Function（細胞代謝與粒線體功能）
+
+Mitochondria 是細胞的能量工廠，透過 oxidative phosphorylation 將營養物質氧化產生 ATP。每個細胞約含有數百至數千個 mitochondria，擁有自己的 DNA（mtDNA，為環狀雙股分子，編碼 37 個基因）。
+
+Mitochondria 的重要功能包括：
+- **ATP 合成**：電子傳遞鏈與化學滲透偶聯產生大部分細胞能量
+- **代謝中間產物供應**：提供胺基酸、脂肪酸、血紅素等生物合成前驅物
+- **Apoptosis 調控**：釋放 cytochrome c，啟動內在性細胞凋亡途徑
+- **鈣離子儲存**：調控細胞內鈣離子濃度
+
+粒線體的生物合成（biogenesis）與自噬性降解（mitophagy）共同維持粒線體數量與品質的恆定。
+
+{{< fig "1.11" >}}
+
+---
+
+## Cellular Activation（細胞活化）
 
 細胞透過**受體**接收外界訊號，再經細胞內傳遞路徑改變基因表現與行為。
 
@@ -320,7 +315,9 @@ Nuclear lamins 維持核形態並參與基因轉錄調控。Lamins 突變導致�
 
 {{< fig "1.12" >}}
 
-### Growth Factors and Receptors（生長因子與受體）
+---
+
+## Growth Factors and Receptors（生長因子與受體）
 
 | 生長因子 | 主要來源 | 主要作用 |
 |---|---|---|
@@ -406,17 +403,15 @@ ECM 不只是填充細胞間隙的支架，還負責**隔離生長因子**、提
 {{< fig "1.21" >}}
 {{< fig "1.22" >}}
 
----
+### Cellular Aging（細胞老化）
 
-## Cellular Aging（細胞老化）
-
-### 複製性衰老（Replicative Senescence）
+#### 複製性衰老（Replicative Senescence）
 
 正常人類體細胞在體外培養時，約經歷 50–70 次細胞分裂後進入不可逆的生長停滯狀態，稱為複製性衰老。此極限與染色體末端的 telomere 逐漸縮短密切相關。
 
 每次 DNA 複製時，由於 DNA 聚合酶（DNA polymerase）無法完整複製線性分子的末端，telomere 會損失 50–200 個鹼基。當 telomere 縮短至臨界長度時，細胞啟動 DNA damage response，導致 p53 依賴性的生長停滯。
 
-### Stress-Induced Premature Senescence（SIPS）
+#### Stress-Induced Premature Senescence（SIPS）
 
 除 telomere 縮短外，多種刺激可誘發衰老表型：
 - **氧化壓力（Oxidative stress）**：累積的氧化損傷加速衰老進程
@@ -427,11 +422,12 @@ ECM 不只是填充細胞間隙的支架，還負責**隔離生長因子**、提
 
 {{< fig "1.23" >}}
 
-### Telomere 與腫瘤
+#### Telomere 與腫瘤
 
 值得注意的是，腫瘤細胞可透過活化 telomerase（85–95% 的癌症）或使用替代性 telomere 延長機制（alternative lengthening of telomeres，ALT）來維持 telomere 長度，獲得「immortality」。這種機制使癌細胞突破複製性衰老的限制，得以無限增殖。
 
 ---
+
 ## Summary
 
 - 人類基因體超過 99.5% 的序列在個體間相同，但少於 0.5% 的差異決定了疾病易感性，主要變異形式為 SNP 與 CNV

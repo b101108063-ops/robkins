@@ -14,7 +14,7 @@ Inflammation（發炎）是血管化組織對感染與組織損傷的基本防�
 
 ---
 
-## Overview of Inflammation（發炎總論）
+## Overview of Inflammation: Definitions and General Features（發炎總論）
 
 ### 定義與基本特徵
 
@@ -71,8 +71,7 @@ Inflammation 是血管化組織對感染與組織損傷的防禦性反應，其�
 
 第五個表徵——**功能喪失（Functio laesa）**——由 Virchow（現代病理學之父）在19世紀末補充。
 
----
-## Causes of Inflammation（發炎的原因）
+### Causes of Inflammation（發炎的原因）
 
 炎症可由以下因素觸發：
 
@@ -81,10 +80,9 @@ Inflammation 是血管化組織對感染與組織損傷的防禦性反應，其�
 - **異物**：碎片、灰塵、縫線等可攜帶微生物或直接造成創傷；內源性物質過量沉積也會刺激發炎（如 gout 中的 urate crystals、atherosclerosis 中的 cholesterol crystals）
 - **免疫反應**：自體免疫疾病或過敏反應
 
----
-## Recognition of Microbes and Damaged Cells（辨識微生物與受損細胞）
+### Recognition of Microbes and Damaged Cells（辨識微生物與受損細胞）
 
-### 細胞受體
+#### 細胞受體
 
 **Toll-like receptors（TLRs）** 是最重要的 pattern recognition receptors：
 - 存在於細胞膜與 endosomes
@@ -92,7 +90,7 @@ Inflammation 是血管化組織對感染與組織損傷的防禦性反應，其�
 
 此外，細胞質中也有傳感器可辨識病毒雙股 RNA、細菌成分等。
 
-### 損傷相關分子模式（DAMPs）
+#### 損傷相關分子模式（DAMPs）
 
 所有細胞都有細胞質受體，可辨識因細胞損傷而被釋放或改變的分子：
 - **Uric acid**（DNA 分解產物）
@@ -102,7 +100,7 @@ Inflammation 是血管化組織對感染與組織損傷的防禦性反應，其�
 
 這些受體激活 **inflammasome**（細胞質多蛋白複合體），進而誘導 **IL-1β** 產生。IL-1β 是招募 leukocytes 並誘導發炎的關鍵細胞因子。
 
-### 血漿蛋白
+#### 血漿蛋白
 
 **補體系統（Complement system）** 是最重要的循環識別蛋白：
 - 補體蛋白接連活化，最終形成 **membrane attack complex（MAC）**，直接在病原體膜上打孔
@@ -110,9 +108,10 @@ Inflammation 是血管化組織對感染與組織損傷的防禦性反應，其�
 - **C3a、C5a**（anaphylatoxins）直接作用於肥大細胞，誘導組織胺釋放
 
 ---
+
 ## Acute Inflammation（急性發炎）
 
-### 血管反應
+### Reactions of Blood Vessels in Acute Inflammation（血管反應）
 
 #### 血管擴張與血流增加
 
@@ -143,7 +142,161 @@ Inflammation 是血管化組織對感染與組織損傷的防禦性反應，其�
 {{< fig "3.2" >}}
 {{< fig "3.3" >}}
 
----
+### Leukocyte Recruitment to Sites of Inflammation（白血球招募）
+
+{{< fig "3.4" >}}
+{{< fig "3.5" >}}
+{{< fig "3.6" >}}
+{{< fig "3.7" >}}
+
+#### 多步驟過程
+
+Leukocytes 從血管腔至組織的旅程涉及五個步驟：
+
+1. **Margination**：血流減慢時，leukocytes 靠邊至血管內皮表面
+2. **Rolling**：弱的選擇素交互作用使 leukocytes 沿內皮表面滾動
+3. **Firm adhesion**：由 integrins 介導的穩定黏附
+4. **Transmigration**：穿越血管壁離開循環
+5. **Chemotaxis**：向致害因子方向遷移
+
+#### 黏附分子
+
+**Selectins** 負責初始的弱交互作用（rolling）：
+- **L-selectin**：存在於 neutrophils、monocytes、T cells
+- **E-selectin**：內皮細胞受 TNF、IL-1 刺激後表達
+- **P-selectin**：內皮細胞受刺激後迅速動員至表面
+
+**Integrins** 負責穩定黏附：
+- 當 rolling leukocytes 遇到內皮表面的 chemokines 時，integrins 發生構象改變（由低親和力變為高親和力形式）
+- **ICAM-1**（與 LFA-1、MAC-1 結合）與 **VCAM-1**（與 VLA-4 結合）在 TNF、IL-1 刺激後於內皮細胞表面增加表達
+
+#### Chemotaxis
+
+Leukocytes 穿越血管壁後，在 chemokines 等化學引誘物的梯度下向目標遷移。重要的 chemoattractants 包括：
+- **Bacterial products**（尤其是 N-formylmethionine 末端的肽）
+- **Chemokines**（如 IL-8/CXCL8）
+- **C5a**（補體片段）
+- **LTB₄**（leukotriene B4）
+
+這些物質作用於 leukocyte 表面的 G protein-coupled receptors，激活 Actin 聚合，引發細胞移動。
+
+#### 炎症浸潤的細胞類型
+
+- 大多數急性炎症中，**neutrophils** 在前 6–24 小時占主導
+- **Monocytes/macrophages** 在 24–48 小時後逐漸取代 neutrophils
+
+### Phagocytosis and Clearance of the Offending Agent（吞噬與清除致病因子）
+
+{{< fig "3.8" >}}
+
+#### 吞噬作用的三步驟
+
+1. **識別與附著**
+   - 吞噬細胞透過 mannose receptors、scavenger receptors 或 opsonin 受體辨識目標
+   - **Opsonization**：將微生物塗上 IgG 抗體或 C3b，可大幅提升吞噬效率
+
+2. **吞噬（Engulfment）**
+   - Pseudopods 環繞目標，細胞膜內陷形成 phagosome
+   - Phagosome 與 lysosome 融合，釋放溶酶體內容物
+
+3. **殺滅與降解**
+   - 活性氧物質（ROS）
+   - 一氧化氮（NO）
+   - 溶酶體酶
+
+#### 活性氧物質（ROS）
+
+**呼吸爆發（Respiratory burst）**：
+- **Phagocyte oxidase（NADPH oxidase）** 快速組裝並活化
+- 將 NADPH 氧化，將 O₂ 還原為 **超氧陰離子（O₂⁻）**
+- 超氧陰離子自發歧化為 **過氧化氫（H₂O₂）**
+- **Myeloperoxidase（MPO）** 將 H₂O₂ 轉化為 **次氯酸（OCl⁻）**（最強的嗜中性粒細胞殺菌系統）
+
+**抗氧化物**：
+- Superoxide dismutase、catalase、glutathione peroxidase 中和 ROS
+- 若這些系統失常，ROS 會損傷宿主細胞
+
+#### 一氧化氮（NO）
+
+- 由 **iNOS**（inducible nitric oxide synthase）催化 L-arginine 產生
+- 當 macrophages 被細胞因子（如 IFN-γ）或微生物產物激活時表達
+- NO 與超氧陰離子反應產生 **peroxynitrite（ONOO⁻）**，具有強大抗菌活性
+
+#### 溶酶體酶
+
+- **Specific granules**：含 lysozyme、collagenase、lactoferrin 等
+- **Azurophil granules**：含 MPO、defensins、acid hydrolases、neutral proteases（elastase、cathepsin G）
+
+#### Neutrophil Extracellular Traps（NETs）
+
+NETosis 是一種新型的 neutrophil antimicrobial 機制：
+- 嗜中性粒細胞將細胞核染色質與顆粒蛋白擠壓形成細胞外的纖維網絡
+- 捕捉並濃縮抗菌物質，防止微生物擴散
+- 抗菌物質無需吞噬即可發揮作用
+- 然而，NETs 中的核抗原可能暴露於免疫系統，引發自體免疫疾病（如 lupus）
+
+{{< fig "3.9" >}}
+
+### Mediators of Inflammation（發炎介質）
+
+#### 組胺（Histamine）與血清素（Serotonin）
+
+**Histamine** 是最早被釋放的介質之一：
+- 主要儲存於 **mast cells**（存在於血管周圍的結締組織）、basophils 與 platelets
+- 釋放觸發因素：創傷、過敏反應（IgE-mediated）、C3a/C5a、神經肽
+- **作用**：使 arterioles 擴張，增加 postcapillary venules 的通透性
+- 是**immediate transient response** 的主要介質
+- H1 receptor antagonists（抗組織胺藥物）可阻斷這些作用
+
+#### 花生四烯酸代謝物
+
+前列腺素（prostaglandins）與白三烯（leukotrienes）由膜磷脂中的 **arachidonic acid**（20碳多不飽和脂肪酸）經以下途徑產生：
+- **Cyclooxygenase（COX）途徑** → prostaglandins
+- **Lipoxygenase途徑** → leukotrienes 與 lipoxins
+
+**重要介質：**
+
+| 介質 | 主要作用 |
+|------|---------|
+| **PGE₂** | 血管擴張、疼痛與發熱 |
+| **PGD₂** | 血管擴張、吸引 neutrophils |
+| **TXA₂** | 血小板聚集、血管收縮 |
+| **PGI₂（Prostacyclin）** | 血管擴張、抑制血小板聚集 |
+| **LTB₄** | Neutrophil chemotaxis 與 activation |
+| **LTC₄/LTD₄/LTE₄** | 血管收縮、支氣管痙攣（asthma 重要介質） |
+
+{{< fig "3.10" >}}
+
+<strong>NSAIDs（如阿斯匹靈、布洛芬）</strong>抑制 COX-1 與 COX-2，阻斷 prostaglandin 合成，是臨床上最重要的抗炎藥物。
+
+#### 細胞因子（Cytokines）
+
+**TNF 與 IL-1** 是急性炎症的關鍵細胞因子：
+- 由 macrophages、mast cells、內皮細胞等產生
+- 作用：發熱（作用於下視丘）、肝臟產生急性期蛋白、內皮細胞活化（增加 adhesion molecules）、促進 leukocyte recruitment
+
+**IL-6**：誘導肝臟合成急性期蛋白（如 C-reactive protein、fibrinogen）
+
+**Chemokines**：如 IL-8/CXCL8，是嗜中性粒細胞的強效趨化因子
+
+{{< fig "3.11" >}}
+
+#### 補體系統（Complement System）
+
+補體系統由約30種血漿蛋白組成，通過級聯反應活化：
+
+- **C3b**：強效 opsonin，促進吞噬
+- **C3a、C5a**：Anaphylatoxins，刺激肥大細胞釋放組織胺、增加血管通透性、吸引 leukocytes
+- **C5b–C9（MAC）**：在病原體膜上形成孔洞，導致滲透性溶解
+
+{{< fig "3.12" >}}
+
+#### 血漿蛋白級聯系統
+
+除了補體外，還有：
+- **凝血系統（Coagulation system）**： fibrin 形成可隔離病原體
+- **Fibronolysis system**：plasmin 降解 fibrin，同時也產生血管活性肽
+
 ### Morphologic Patterns of Acute Inflammation（急性發炎的形態型態）
 
 依滲出液的性質與部位，急性發炎呈現不同型態：
@@ -169,164 +322,6 @@ Inflammation 是血管化組織對感染與組織損傷的防禦性反應，其�
 
 ---
 
-## Leukocyte Recruitment（白血球招募）
-
-{{< fig "3.4" >}}
-{{< fig "3.5" >}}
-{{< fig "3.6" >}}
-{{< fig "3.7" >}}
-
-### 多步驟過程
-
-Leukocytes 從血管腔至組織的旅程涉及五個步驟：
-
-1. **Margination**：血流減慢時，leukocytes 靠邊至血管內皮表面
-2. **Rolling**：弱的選擇素交互作用使 leukocytes 沿內皮表面滾動
-3. **Firm adhesion**：由 integrins 介導的穩定黏附
-4. **Transmigration**：穿越血管壁離開循環
-5. **Chemotaxis**：向致害因子方向遷移
-
-### 黏附分子
-
-**Selectins** 負責初始的弱交互作用（rolling）：
-- **L-selectin**：存在於 neutrophils、monocytes、T cells
-- **E-selectin**：內皮細胞受 TNF、IL-1 刺激後表達
-- **P-selectin**：內皮細胞受刺激後迅速動員至表面
-
-**Integrins** 負責穩定黏附：
-- 當 rolling leukocytes 遇到內皮表面的 chemokines 時，integrins 發生構象改變（由低親和力變為高親和力形式）
-- **ICAM-1**（與 LFA-1、MAC-1 結合）與 **VCAM-1**（與 VLA-4 結合）在 TNF、IL-1 刺激後於內皮細胞表面增加表達
-
-### Chemotaxis
-
-Leukocytes 穿越血管壁後，在 chemokines 等化學引誘物的梯度下向目標遷移。重要的 chemoattractants 包括：
-- **Bacterial products**（尤其是 N-formylmethionine 末端的肽）
-- **Chemokines**（如 IL-8/CXCL8）
-- **C5a**（補體片段）
-- **LTB₄**（leukotriene B4）
-
-這些物質作用於 leukocyte 表面的 G protein-coupled receptors，激活 Actin 聚合，引發細胞移動。
-
-### 炎症浸潤的細胞類型
-
-- 大多數急性炎症中，**neutrophils** 在前 6–24 小時占主導
-- **Monocytes/macrophages** 在 24–48 小時後逐漸取代 neutrophils
-
----
-## Phagocytosis and Intracellular Killing（吞噬與胞內殺菌）
-
-{{< fig "3.8" >}}
-
-### 吞噬作用的三步驟
-
-1. **識別與附著**
-   - 吞噬細胞透過 mannose receptors、scavenger receptors 或 opsonin 受體辨識目標
-   - **Opsonization**：將微生物塗上 IgG 抗體或 C3b，可大幅提升吞噬效率
-
-2. **吞噬（Engulfment）**
-   - Pseudopods 環繞目標，細胞膜內陷形成 phagosome
-   - Phagosome 與 lysosome 融合，釋放溶酶體內容物
-
-3. **殺滅與降解**
-   - 活性氧物質（ROS）
-   - 一氧化氮（NO）
-   - 溶酶體酶
-
-### 活性氧物質（ROS）
-
-**呼吸爆發（Respiratory burst）**：
-- **Phagocyte oxidase（NADPH oxidase）** 快速組裝並活化
-- 將 NADPH 氧化，將 O₂ 還原為 **超氧陰離子（O₂⁻）**
-- 超氧陰離子自發歧化為 **過氧化氫（H₂O₂）**
-- **Myeloperoxidase（MPO）** 將 H₂O₂ 轉化為 **次氯酸（OCl⁻）**（最強的嗜中性粒細胞殺菌系統）
-
-**抗氧化物**：
-- Superoxide dismutase、catalase、glutathione peroxidase 中和 ROS
-- 若這些系統失常，ROS 會損傷宿主細胞
-
-### 一氧化氮（NO）
-
-- 由 **iNOS**（inducible nitric oxide synthase）催化 L-arginine 產生
-- 當 macrophages 被細胞因子（如 IFN-γ）或微生物產物激活時表達
-- NO 與超氧陰離子反應產生 **peroxynitrite（ONOO⁻）**，具有強大抗菌活性
-
-### 溶酶體酶
-
-- **Specific granules**：含 lysozyme、collagenase、lactoferrin 等
-- **Azurophil granules**：含 MPO、defensins、acid hydrolases、neutral proteases（elastase、cathepsin G）
-
-### Neutrophil Extracellular Traps（NETs）
-
-NETosis 是一種新型的 neutrophil antimicrobial 機制：
-- 嗜中性粒細胞將細胞核染色質與顆粒蛋白擠壓形成細胞外的纖維網絡
-- 捕捉並濃縮抗菌物質，防止微生物擴散
-- 抗菌物質無需吞噬即可發揮作用
-- 然而，NETs 中的核抗原可能暴露於免疫系統，引發自體免疫疾病（如 lupus）
-
-{{< fig "3.9" >}}
-
----
-## Chemical Mediators of Inflammation（發炎化學介質）
-
-### 組胺（Histamine）與血清素（Serotonin）
-
-**Histamine** 是最早被釋放的介質之一：
-- 主要儲存於 **mast cells**（存在於血管周圍的結締組織）、basophils 與 platelets
-- 釋放觸發因素：創傷、過敏反應（IgE-mediated）、C3a/C5a、神經肽
-- **作用**：使 arterioles 擴張，增加 postcapillary venules 的通透性
-- 是**immediate transient response** 的主要介質
-- H1 receptor antagonists（抗組織胺藥物）可阻斷這些作用
-
-### 花生四烯酸代謝物
-
-前列腺素（prostaglandins）與白三烯（leukotrienes）由膜磷脂中的 **arachidonic acid**（20碳多不飽和脂肪酸）經以下途徑產生：
-- **Cyclooxygenase（COX）途徑** → prostaglandins
-- **Lipoxygenase途徑** → leukotrienes 與 lipoxins
-
-**重要介質：**
-
-| 介質 | 主要作用 |
-|------|---------|
-| **PGE₂** | 血管擴張、疼痛與發熱 |
-| **PGD₂** | 血管擴張、吸引 neutrophils |
-| **TXA₂** | 血小板聚集、血管收縮 |
-| **PGI₂（Prostacyclin）** | 血管擴張、抑制血小板聚集 |
-| **LTB₄** | Neutrophil chemotaxis 與 activation |
-| **LTC₄/LTD₄/LTE₄** | 血管收縮、支氣管痙攣（asthma 重要介質） |
-
-{{< fig "3.10" >}}
-
-<strong>NSAIDs（如阿斯匹靈、布洛芬）</strong>抑制 COX-1 與 COX-2，阻斷 prostaglandin 合成，是臨床上最重要的抗炎藥物。
-
-### 細胞因子（Cytokines）
-
-**TNF 與 IL-1** 是急性炎症的關鍵細胞因子：
-- 由 macrophages、mast cells、內皮細胞等產生
-- 作用：發熱（作用於下視丘）、肝臟產生急性期蛋白、內皮細胞活化（增加 adhesion molecules）、促進 leukocyte recruitment
-
-**IL-6**：誘導肝臟合成急性期蛋白（如 C-reactive protein、fibrinogen）
-
-**Chemokines**：如 IL-8/CXCL8，是嗜中性粒細胞的強效趨化因子
-
-{{< fig "3.11" >}}
-
-### 補體系統（Complement System）
-
-補體系統由約30種血漿蛋白組成，通過級聯反應活化：
-
-- **C3b**：強效 opsonin，促進吞噬
-- **C3a、C5a**：Anaphylatoxins，刺激肥大細胞釋放組織胺、增加血管通透性、吸引 leukocytes
-- **C5b–C9（MAC）**：在病原體膜上形成孔洞，導致滲透性溶解
-
-{{< fig "3.12" >}}
-
-### 血漿蛋白級聯系統
-
-除了補體外，還有：
-- **凝血系統（Coagulation system）**： fibrin 形成可隔離病原體
-- **Fibronolysis system**：plasmin 降解 fibrin，同時也產生血管活性肽
-
----
 ## Chronic Inflammation（慢性發炎）
 
 ### 特徵
@@ -382,6 +377,7 @@ NETosis 是一種新型的 neutrophil antimicrobial 機制：
 {{< fig "3.21" >}}
 
 ---
+
 ## Systemic Effects of Inflammation（發炎的全身性效應）
 
 由細胞激素（主要是 **TNF、IL-1、IL-6**）媒介，統稱**急性期反應**：
@@ -469,6 +465,7 @@ NETosis 是一種新型的 neutrophil antimicrobial 機制：
 {{< fig "3.31" >}}
 
 ---
+
 ## Summary
 
 - Inflammation 是對感染與組織損傷的保護性防禦反應，但過度或失調的炎症也會造成疾病

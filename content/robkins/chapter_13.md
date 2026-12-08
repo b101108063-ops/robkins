@@ -12,14 +12,23 @@ TocOpen: false
 
 本章介紹白血球與淋巴造血組織的疾病：非腫瘤性白血球疾病（leukopenia、neutropenia、反應性增生），以及骨髓與淋巴系統腫瘤——急性與慢性白血病（AML、ALL、CML、CLL）、骨髓分化不良症候群（MDS）、各類淋巴瘤（DLBCL、follicular、Burkitt、mantle cell、Hodgkin lymphoma）、漿細胞腫瘤（multiple myeloma、Waldenström macroglobulinemia）、骨髓增生性腫瘤（PV、ET、PMF）、Langerhans cell histiocytosis 與脾臟疾病。
 
----
-
-## White Cell Disorders（白血球疾病）
-
 {{< fig "13.1" >}}
 {{< fig "13.4" >}}
 
-### Reactive Proliferations（反應性白血球增多與淋巴結炎）
+---
+
+## Leukopenia（白血球減少）
+
+**Neutropenia（嗜中性球減少症）**：絕對嗜中性球計數（ANC）<1500/μL；<500/μL 為嚴重 neutropenia，感染風險大幅增加。
+
+**原因分類**：
+- **生成減少**：化療、骨髓發育不良、骨髓轉移癌、維生素 B12/folate 缺乏、先天性（Kostmann syndrome）
+- **破壞增加**：自體免疫性（autoimmune neutropenia）、藥物誘導（propylthiouracil）
+- **分隔增加**：脾腫大
+
+---
+
+## Reactive Proliferations of White Cells and Lymph Nodes（反應性白血球增生與淋巴結炎）
 
 **Leukocytosis（白血球增多）的常見原因**：
 
@@ -48,95 +57,11 @@ TocOpen: false
 - 表現：發燒、**肝脾腫大**、**全血球減少**、**ferritin 極高**、高三酸甘油酯、低纖維蛋白原、DIC；骨髓中可見**巨噬細胞吞噬血球**
 - 致死率高，需免疫抑制或化療，原發型需骨髓移植
 
-### Leukopenia 與 Neutropenia
+---
 
-**Neutropenia（嗜中性球減少症）**：絕對嗜中性球計數（ANC）<1500/μL；<500/μL 為嚴重 neutropenia，感染風險大幅增加。
-
-**原因分類**：
-- **生成減少**：化療、骨髓發育不良、骨髓轉移癌、維生素 B12/folate 缺乏、先天性（Kostmann syndrome）
-- **破壞增加**：自體免疫性（autoimmune neutropenia）、藥物誘導（propylthiouracil）
-- **分隔增加**：脾腫大
-
-### 白血病（Leukemias）
+## Neoplastic Proliferations of White Cells: Overview（白血球腫瘤總論）
 
 白血病是骨髓與造血組織中白細胞前驅細胞的惡性克隆性增生病，依病程分為急性與慢性，依細胞來源分為 myeloid 與 lymphoid。
-
-**Acute Myeloid Leukemia（AML，急性骨髓性白血病）：**
-- 骨髓中 **myeloblasts** 異常增殖（>20% bone marrow blasts）
-- **流行病學**：成人最常見的急性白血病；中位發病年齡 65-70 歲
-- **染色體易位（具有預後與治療意義）**：
-  - **t(15;17)**：急性前骨髓白血病（APL，AML-M3）——PML-RARA fusion；對 **ATRA（all-trans retinoic acid）** + arsenic trioxide 反應極佳，是第一個被「標靶治療」的白血病
-  - **t(8;21)**：AML-M2（AML with RUNX1::ETO）——預後較好
-  - **inv(16)** 或 **t(16;16)**：AML-M4eo（AML with CBFB::MYH11）——預後較好
-  - **-5/del(5q)、-7/del(7q)**：預後不良，常見於治療相關性 AML（t-AML）
-- **臨床表現**：骨髓衰竭（anemia→疲乏、thrombocytopenia→出血、neutropenia→感染）、齒齦浸潤（gingival hypertrophy）、皮膚浸潤（leukemia cutis）、CNS 侵犯
-- **DIC（瀰漫性血管內凝血）**：特別見於 APL——壞死性 myeloblasts 釋放 tissue factor
-
-**Acute Lymphoblastic Leukemia（ALL，急性淋巴球性白血病）：**
-- 兒童（2-5 歲高峰）**最常見的癌症**；成人亦可發生但預後較差
-- **分類**：B-ALL（85%，來自 B-cell precursors）與 T-ALL（15%，來自 T-cell precursors）
-- **臨床表現**：骨髓衰竭（與 AML 相同）；淋巴結/脾臟/肝臟腫大；骨痛（骨髓腔擴張）；CNS 侵犯（headache、嘔吐、cranial nerve palsies）
-- **染色體異常**：
-  - **t(9;22)（Philadelphia chromosome）**：BCR-ABL1——預後不良（成人 ALL）
-  - **t(12;21)**：ETV6::RUNX1——預後良好（兒童 ALL）
-  - Hyperdiploidy（染色體過多）——預後較好
-- **治療與預後**：兒童化療後完全緩解率 >95%；兒童 ALL 的 5 年生存率達 85-90%
-
-**Chronic Myeloid Leukemia（CML，慢性骨髓性白血病）：**
-- 骨髓粒細胞系統的克隆性增生病（各成熟階段的粒細胞均增加）
-- **分子基礎**：**費城染色體——t(9;22)(q34;q11)**——BCR-ABL1 fusion gene；編碼組成性活化的 tyrosine kinase
-- **臨床表現**：顯著嗜中性球增加（>100,000/μL）、嗜鹼性球與嗜酸性球增多、脾腫大（可能很大）
-- **病程分期**：
-  - **慢性期（Chronic phase）**：確診時通常為此期；對 **imatinib（Gleevec）** 等 tyrosine kinase inhibitors（TKIs）反應良好
-  - **加速期（Accelerated phase）**：對 imatinib 失去反應、嗜鹼性球↑、原始細胞 10-19%
-  - **原始細胞危機（Blast crisis）**：原始細胞（myeloid 或 lymphoid）>20%——預後惡劣
-- **TKI 治療的革命性影響**：Imatinib 使 CML 慢性期患者的 10 年生存率從 <20% 提升至 >80%
-
-**Chronic Lymphocytic Leukemia（CLL，慢性淋巴球性白血病）：**
-- 成人最常見的白血病；通常為老年發病
-- 成熟 B-cell 來源的惰性（indolent）白血病
-- **免疫表型**：CD5+、CD19+、CD20 dim、CD23+；表面免疫球蛋白 light chain（κ或λ）——單克隆
-- **臨床特點**：無痛性淋巴結腫大、脾腫大；許多患者多年無症狀；化療合併 anti-CD20（rituximab）治療
-
-{{< fig "13.6" >}}
-{{< fig "13.7" >}}
-{{< fig "13.8" >}}
-{{< fig "13.9" >}}
-{{< fig "13.30" >}}
-{{< fig "13.31" >}}
-{{< fig "13.33" >}}
-{{< fig "13.34" >}}
-{{< fig "13.35" >}}
-
-### 其他骨髓增生性腫瘤（Myeloproliferative Neoplasms）
-
-共同特徵：**酪胺酸激酶持續活化**，造血前驅細胞不需生長因子就能增殖；骨髓**高細胞性**、周邊血球增多；常見脾腫大（髓外造血）；可進展為<strong>骨髓纖維化（spent phase）</strong>或轉為急性白血病。CML（BCR-ABL）見上方。
-
-| | Polycythemia Vera（PV） | Essential Thrombocythemia（ET） | Primary Myelofibrosis（PMF） |
-|---|---|---|---|
-| 突變 | **JAK2 V617F**（約 97%） | JAK2（約 50%）、**CALR**、MPL | JAK2（約 50%）、CALR、MPL |
-| 主要表現 | **三系增多，以紅血球為主**；**EPO 低**（與續發性紅血球增多區分） | **血小板持續 >450,000/μL** | 早期即**骨髓纖維化**，造血轉移到脾臟 |
-| 臨床 | 多血面容、搔癢（洗熱水後，嗜鹼性白血球釋放組織胺）、**血栓**（含 Budd-Chiari）、出血、痛風 | 血栓與出血；**紅斑性肢痛症**（erythromelalgia） | 貧血、**巨大脾腫大**；周邊血 **leukoerythroblastosis** 與**淚滴狀紅血球**（dacrocytes） |
-| 病程 | 可進展為 spent phase（纖維化）；少數轉 AML | 最溫和，存活接近正常 | 預後最差，可轉 AML |
-
-- **Spent phase**：後期骨髓被纖維組織取代，血球反而減少，脾臟因髓外造血更大
-- 纖維化來自腫瘤性巨核細胞釋放 **PDGF、TGF-β** 刺激纖維母細胞
-
-{{< fig "13.36" >}}
-{{< fig "13.37" >}}
-{{< fig "13.38" >}}
-
-### 骨髓分化不良症候群（Myelodysplastic Syndromes，MDS）
-
-- 克隆性造血幹細胞疾病——無效造血（ineffective hematopoiesis）導致血球減少與發育異常
-- **特徵**：骨髓中有一或多系細胞的**發育異常（dysplasia）**——巨核球異常（小巨核球）、紅血球系異常（巨幼紅血球、核碎裂）、粒細胞系異常（偽 Pelger-Huët 核）
-- **臨床**：全血球減少（cytopenias）；骨髓細胞過多（hypercellular）但外周血 cytopenias（無效造血）；10-40% 進展為 AML
-- **預後因子**：IPSS-R（基於染色體核型、血球減少程度、骨芽細胞%）
-
-{{< fig "13.32" >}}
-
----
-## Lymphoid Neoplasms（淋巴腫瘤）
 
 {{< fig "13.5" >}}
 {{< fig "13.29" >}}
@@ -166,7 +91,39 @@ TocOpen: false
 {{< fig "13.2" >}}
 {{< fig "13.12" >}}
 
-### 彌漫性大型 B 細胞淋巴瘤（Diffuse Large B-Cell Lymphoma，DLBCL）
+---
+
+## Lymphoid Neoplasms（淋巴腫瘤）
+
+### Precursor B- and T-Cell Neoplasms: Acute Lymphoblastic Leukemia（前驅 B 與 T 細胞腫瘤：ALL）
+- 兒童（2-5 歲高峰）**最常見的癌症**；成人亦可發生但預後較差
+- **分類**：B-ALL（85%，來自 B-cell precursors）與 T-ALL（15%，來自 T-cell precursors）
+- **臨床表現**：骨髓衰竭（與 AML 相同）；淋巴結/脾臟/肝臟腫大；骨痛（骨髓腔擴張）；CNS 侵犯（headache、嘔吐、cranial nerve palsies）
+- **染色體異常**：
+  - **t(9;22)（Philadelphia chromosome）**：BCR-ABL1——預後不良（成人 ALL）
+  - **t(12;21)**：ETV6::RUNX1——預後良好（兒童 ALL）
+  - Hyperdiploidy（染色體過多）——預後較好
+- **治療與預後**：兒童化療後完全緩解率 >95%；兒童 ALL 的 5 年生存率達 85-90%
+
+### Peripheral B-Cell Neoplasms（周邊 B 細胞腫瘤）
+
+#### Chronic Lymphocytic Leukemia（慢性淋巴球性白血病，CLL）
+- 成人最常見的白血病；通常為老年發病
+- 成熟 B-cell 來源的惰性（indolent）白血病
+- **免疫表型**：CD5+、CD19+、CD20 dim、CD23+；表面免疫球蛋白 light chain（κ或λ）——單克隆
+- **臨床特點**：無痛性淋巴結腫大、脾腫大；許多患者多年無症狀；化療合併 anti-CD20（rituximab）治療
+
+{{< fig "13.6" >}}
+{{< fig "13.7" >}}
+{{< fig "13.8" >}}
+{{< fig "13.9" >}}
+{{< fig "13.30" >}}
+{{< fig "13.31" >}}
+{{< fig "13.33" >}}
+{{< fig "13.34" >}}
+{{< fig "13.35" >}}
+
+#### 彌漫性大型 B 細胞淋巴瘤（Diffuse Large B-Cell Lymphoma，DLBCL）
 
 - **最常見的成人非何杰金淋巴瘤（NHL）**（30-35%）
 - **分類**：Mature B-cell lymphoma——屬侵襲性（aggressive）但可治療
@@ -178,7 +135,7 @@ TocOpen: false
 {{< fig "13.13" >}}
 {{< fig "13.14" >}}
 
-### 濾泡性淋巴瘤（Follicular Lymphoma，FL）
+#### 濾泡性淋巴瘤（Follicular Lymphoma，FL）
 
 - **第二常見的 NHL**（20-30%）；屬<strong>惰性（indolent）</strong>但**不可根治**
 - **分子基礎**：>85% 有 **t(14;18)(q32;q21)**——IgH gene 與 **BCL2 gene** 融合→**BCL2 過度表達**→抑制凋亡（Bcl-2 為抗凋亡蛋白，正常時只在生發中心 B cells 有短暫表現）
@@ -190,7 +147,7 @@ TocOpen: false
 {{< fig "13.10" >}}
 {{< fig "13.11" >}}
 
-### Burkitt Lymphoma（伯基特淋巴瘤）
+#### Burkitt Lymphoma（伯基特淋巴瘤）
 
 - **生長最快的哺乳類人類腫瘤**（Ki-67 >95%——幾乎所有細胞都在分裂中）
 - **分子基礎**：**t(8;14)(q24;q32)**——**MYC**（c-myc oncogene）與 **IgH** 融合；也可有 t(2;8) 或 t(8;22)（MYC 與 κ或 λ light chain）
@@ -203,7 +160,7 @@ TocOpen: false
 
 {{< fig "13.15" >}}
 
-### 套細胞淋巴瘤（Mantle Cell Lymphoma，MCL）
+#### 套細胞淋巴瘤（Mantle Cell Lymphoma，MCL）
 
 - 由**套區（mantle zone）B cells** 來源的 NHL——套區 B cells 是圍繞生發中心的正常 B-cell 亞群
 - **分子基礎**：幾乎都有 **t(11;14)(q13;q32)**——**CCND1（cyclin D1）** 與 **IgH** 融合→**Cyclin D1 過度表達**→細胞越過 G1/S checkpoint→不受控制的增殖
@@ -212,7 +169,7 @@ TocOpen: false
 
 {{< fig "13.16" >}}
 
-### Other Mature B-Cell Neoplasms（其他成熟 B 細胞腫瘤）
+#### Other Mature B-Cell Neoplasms（其他成熟 B 細胞腫瘤）
 
 **Chronic lymphocytic leukemia／small lymphocytic lymphoma（CLL／SLL）補充**：
 - 同一疾病，周邊血淋巴球 >5,000/μL 稱 CLL，以淋巴結為主稱 SLL
@@ -238,7 +195,7 @@ TocOpen: false
 - 演變：反應性增生 → 多株 → 單株（t(11;18) 等易位使腫瘤不再依賴 H. pylori）
 - 可轉變為 DLBCL
 
-### T-Cell and NK-Cell Neoplasms（T 細胞與 NK 細胞腫瘤）
+### Peripheral T- and NK-Cell Neoplasms（周邊 T 與 NK 細胞腫瘤）
 
 - 在西方國家約占 NHL 的 10%，在**亞洲較常見**；整體預後比 B 細胞淋巴瘤差
 - **Peripheral T-cell lymphoma, not otherwise specified（PTCL-NOS）**：無法歸入特定類型的成熟 T 細胞淋巴瘤；淋巴結架構破壞，大小不一的 T 細胞，混雜嗜酸性白血球與巨噬細胞；常有全身症狀；預後差
@@ -254,33 +211,9 @@ TocOpen: false
 {{< fig "13.18" >}}
 {{< fig "13.19" >}}
 
-### Hodgkin Lymphoma（何杰金淋巴瘤）
+### Plasma Cell Neoplasms and Related Disorders（漿細胞腫瘤）
 
-**Reed-Sternberg（RS）cells** 是診斷的病理學依據：
-- 大型（40-60 μm）細胞；**雙葉核（bilobed nuclei）——「梟眼（owl-eye）外觀」**；每葉有一個嗜酸性核仁；豐富的嗜酸性或嗜鹼性細胞質
-- 免疫表型：**CD15+**、**CD30+**、**CD45−**（不表達 common leukocyte antigen）；約 30-40% 病例的 RS cells 為 **CD20+**
-- RS cells 周圍有豐富的炎症細胞浸潤（反應性 background）
-
-**分型（REAL/WHO 分類）：**
-
-| 類型 | 特點 | 預後 |
-|------|------|------|
-| **Nodular sclerosis（結節性硬化型）**（最常見，60-80%）| 膠原蛋白 bands 分隔結節；存在 **lacunar cells**（變異的 RS cells，核分葉但胞質收縮）| 良好 |
-| **Mixed cellularity（混合細胞型）** | 經典型 RS cells，混合炎症細胞浸潤（lymphocytes、eosinophils、plasma cells）| 良好 |
-| **Lymphocyte-rich（淋巴球豐富型）** | 大量小淋巴球浸潤，少量 RS cells | 良好 |
-| **Lymphocyte-depleted（淋巴球缺失型）** | RS cells 豐富，淋巴球稀少；與 HIV 相關 | 不良 |
-| **Nodular lymphocyte-predominant（結節性淋巴球優勢型，NLPHL）** | **LP cells（popcorn cells）**——多葉核、嗜鹼性核仁（表達 CD20+，不表達 CD15/CD30）| 預後極佳（即使不治療） |
-
-{{< fig "13.24" >}}
-{{< fig "13.25" >}}
-{{< fig "13.26" >}}
-{{< fig "13.27" >}}
-{{< fig "13.28" >}}
-
----
-## Plasma Cell Neoplasms（漿細胞腫瘤）
-
-### Multiple Myeloma（多發性骨髓瘤）
+#### Multiple Myeloma（多發性骨髓瘤）
 
 - 漿細胞的惡性增生病；<strong>漿細胞骨髓瘤（plasma cell myeloma）</strong>是漿細胞疾病中最常見的惡性實體
 - **流行病學**：第二位常見的血液系統惡性腫瘤（僅次於 NHL）；老年人（中位年齡 65-70 歲）
@@ -318,7 +251,7 @@ TocOpen: false
 {{< fig "13.21" >}}
 {{< fig "13.22" >}}
 
-### Waldenström Macroglobulinemia（巨球蛋白血症）
+#### Waldenström Macroglobulinemia（巨球蛋白血症）
 
 - 由 **lymphoplasmacytic lymphoma** 細胞分泌 **IgM** 的疾病
 - **分子特徵**：>90% 有 **MYD88 L265P 突變**
@@ -327,9 +260,82 @@ TocOpen: false
 
 {{< fig "13.23" >}}
 
+### Hodgkin Lymphoma（何杰金淋巴瘤）
+
+**Reed-Sternberg（RS）cells** 是診斷的病理學依據：
+- 大型（40-60 μm）細胞；**雙葉核（bilobed nuclei）——「梟眼（owl-eye）外觀」**；每葉有一個嗜酸性核仁；豐富的嗜酸性或嗜鹼性細胞質
+- 免疫表型：**CD15+**、**CD30+**、**CD45−**（不表達 common leukocyte antigen）；約 30-40% 病例的 RS cells 為 **CD20+**
+- RS cells 周圍有豐富的炎症細胞浸潤（反應性 background）
+
+**分型（REAL/WHO 分類）：**
+
+| 類型 | 特點 | 預後 |
+|------|------|------|
+| **Nodular sclerosis（結節性硬化型）**（最常見，60-80%）| 膠原蛋白 bands 分隔結節；存在 **lacunar cells**（變異的 RS cells，核分葉但胞質收縮）| 良好 |
+| **Mixed cellularity（混合細胞型）** | 經典型 RS cells，混合炎症細胞浸潤（lymphocytes、eosinophils、plasma cells）| 良好 |
+| **Lymphocyte-rich（淋巴球豐富型）** | 大量小淋巴球浸潤，少量 RS cells | 良好 |
+| **Lymphocyte-depleted（淋巴球缺失型）** | RS cells 豐富，淋巴球稀少；與 HIV 相關 | 不良 |
+| **Nodular lymphocyte-predominant（結節性淋巴球優勢型，NLPHL）** | **LP cells（popcorn cells）**——多葉核、嗜鹼性核仁（表達 CD20+，不表達 CD15/CD30）| 預後極佳（即使不治療） |
+
+{{< fig "13.24" >}}
+{{< fig "13.25" >}}
+{{< fig "13.26" >}}
+{{< fig "13.27" >}}
+{{< fig "13.28" >}}
+
 ---
 
-## Histiocytic Neoplasms（組織球腫瘤）
+## Myeloid Neoplasms（骨髓性腫瘤）
+
+### Acute Myeloid Leukemia（急性骨髓性白血病，AML）
+- 骨髓中 **myeloblasts** 異常增殖（>20% bone marrow blasts）
+- **流行病學**：成人最常見的急性白血病；中位發病年齡 65-70 歲
+- **染色體易位（具有預後與治療意義）**：
+  - **t(15;17)**：急性前骨髓白血病（APL，AML-M3）——PML-RARA fusion；對 **ATRA（all-trans retinoic acid）** + arsenic trioxide 反應極佳，是第一個被「標靶治療」的白血病
+  - **t(8;21)**：AML-M2（AML with RUNX1::ETO）——預後較好
+  - **inv(16)** 或 **t(16;16)**：AML-M4eo（AML with CBFB::MYH11）——預後較好
+  - **-5/del(5q)、-7/del(7q)**：預後不良，常見於治療相關性 AML（t-AML）
+- **臨床表現**：骨髓衰竭（anemia→疲乏、thrombocytopenia→出血、neutropenia→感染）、齒齦浸潤（gingival hypertrophy）、皮膚浸潤（leukemia cutis）、CNS 侵犯
+- **DIC（瀰漫性血管內凝血）**：特別見於 APL——壞死性 myeloblasts 釋放 tissue factor
+
+### Myelodysplastic Syndrome（骨髓分化不良症候群）
+
+- 克隆性造血幹細胞疾病——無效造血（ineffective hematopoiesis）導致血球減少與發育異常
+- **特徵**：骨髓中有一或多系細胞的**發育異常（dysplasia）**——巨核球異常（小巨核球）、紅血球系異常（巨幼紅血球、核碎裂）、粒細胞系異常（偽 Pelger-Huët 核）
+- **臨床**：全血球減少（cytopenias）；骨髓細胞過多（hypercellular）但外周血 cytopenias（無效造血）；10-40% 進展為 AML
+- **預後因子**：IPSS-R（基於染色體核型、血球減少程度、骨芽細胞%）
+
+{{< fig "13.32" >}}
+
+### Myeloproliferative Neoplasms（骨髓增生性腫瘤）
+
+#### Chronic Myeloid Leukemia（慢性骨髓性白血病，CML）
+- 骨髓粒細胞系統的克隆性增生病（各成熟階段的粒細胞均增加）
+- **分子基礎**：**費城染色體——t(9;22)(q34;q11)**——BCR-ABL1 fusion gene；編碼組成性活化的 tyrosine kinase
+- **臨床表現**：顯著嗜中性球增加（>100,000/μL）、嗜鹼性球與嗜酸性球增多、脾腫大（可能很大）
+- **病程分期**：
+  - **慢性期（Chronic phase）**：確診時通常為此期；對 **imatinib（Gleevec）** 等 tyrosine kinase inhibitors（TKIs）反應良好
+  - **加速期（Accelerated phase）**：對 imatinib 失去反應、嗜鹼性球↑、原始細胞 10-19%
+  - **原始細胞危機（Blast crisis）**：原始細胞（myeloid 或 lymphoid）>20%——預後惡劣
+- **TKI 治療的革命性影響**：Imatinib 使 CML 慢性期患者的 10 年生存率從 <20% 提升至 >80%
+
+#### Polycythemia Vera, Essential Thrombocythemia, and Primary Myelofibrosis（其他骨髓增生性腫瘤）
+
+共同特徵：**酪胺酸激酶持續活化**，造血前驅細胞不需生長因子就能增殖；骨髓**高細胞性**、周邊血球增多；常見脾腫大（髓外造血）；可進展為<strong>骨髓纖維化（spent phase）</strong>或轉為急性白血病。CML（BCR-ABL）見上方。
+
+| | Polycythemia Vera（PV） | Essential Thrombocythemia（ET） | Primary Myelofibrosis（PMF） |
+|---|---|---|---|
+| 突變 | **JAK2 V617F**（約 97%） | JAK2（約 50%）、**CALR**、MPL | JAK2（約 50%）、CALR、MPL |
+| 主要表現 | **三系增多，以紅血球為主**；**EPO 低**（與續發性紅血球增多區分） | **血小板持續 >450,000/μL** | 早期即**骨髓纖維化**，造血轉移到脾臟 |
+| 臨床 | 多血面容、搔癢（洗熱水後，嗜鹼性白血球釋放組織胺）、**血栓**（含 Budd-Chiari）、出血、痛風 | 血栓與出血；**紅斑性肢痛症**（erythromelalgia） | 貧血、**巨大脾腫大**；周邊血 **leukoerythroblastosis** 與**淚滴狀紅血球**（dacrocytes） |
+| 病程 | 可進展為 spent phase（纖維化）；少數轉 AML | 最溫和，存活接近正常 | 預後最差，可轉 AML |
+
+- **Spent phase**：後期骨髓被纖維組織取代，血球反而減少，脾臟因髓外造血更大
+- 纖維化來自腫瘤性巨核細胞釋放 **PDGF、TGF-β** 刺激纖維母細胞
+
+{{< fig "13.36" >}}
+{{< fig "13.37" >}}
+{{< fig "13.38" >}}
 
 ### Langerhans Cell Histiocytosis（蘭格罕細胞組織球增生症）
 

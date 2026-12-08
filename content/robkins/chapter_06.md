@@ -14,11 +14,13 @@ TocOpen: false
 
 ---
 
-## Innate Immunity（先天免疫）
+## The Normal Immune Response（正常免疫反應）
+
+### Innate Immunity（先天免疫）
 
 {{< fig "6.1" >}}
 
-### 固有免疫的組成
+#### 固有免疫的組成
 
 固有免疫是身體對病原體的第一道防線，不依賴先前接觸而能立即反應。
 
@@ -29,7 +31,7 @@ TocOpen: false
 - **自然殺手細胞（NK cells）**：在未先行活化的狀況下殺死病毒感染細胞與腫瘤細胞
 - **血漿蛋白**：包括補體系統
 
-### Pattern Recognition Receptors（PRRs）
+#### Pattern Recognition Receptors（PRRs）
 
 PRRs 辨識兩類危險信號：
 - **PAMPs（Pathogen-associated molecular patterns）**：微生物共有的保守分子結構（LPS、flagellin、CpG DNA 等）
@@ -47,8 +49,7 @@ PRRs 辨識兩類危險信號：
 {{< fig "6.2" >}}
 {{< fig "6.3" >}}
 
----
-## Adaptive Immunity（後天免疫）
+### Adaptive Immunity（後天免疫）
 
 適應性免疫由淋巴球及其產物（抗體）執行，能識別幾乎無限多樣的抗原。
 
@@ -60,12 +61,11 @@ PRRs 辨識兩類危險信號：
 {{< fig "6.10" >}}
 {{< fig "6.12" >}}
 
----
-## Cells and Tissues of the Immune System（免疫系統的細胞與組織）
+### Cells and Tissues of the Immune System（免疫系統的細胞與組織）
 
 {{< fig "6.8" >}}
 
-### T Lymphocytes
+#### T Lymphocytes
 
 **發育與成熟**：前驅細胞在胸腺（thymus）成熟，經歷陰性選擇（消除自體反應克隆）與陽性選擇（保留具有 MHC 識別能力的細胞）。
 
@@ -88,7 +88,7 @@ PRRs 辨識兩類危險信號：
 {{< fig "6.5" >}}
 {{< fig "6.11" >}}
 
-### B Lymphocytes
+#### B Lymphocytes
 
 在骨髓（bone marrow）中成熟，分化為漿細胞（plasma cells）分泌大量抗體。
 
@@ -99,7 +99,7 @@ PRRs 辨識兩類危險信號：
 - **IgA**：黏膜分泌物中的主要抗體
 - **IgE**：結合肥大細胞，參與過敏反應與寄生蟲防禦
 
-### MHC Molecules
+#### MHC Molecules
 
 <strong>MHC（Major Histocompatibility Complex）</strong>是位於 chromosome 6 上的基因群，編碼人類的 HLA（human leukocyte antigen）。
 
@@ -113,7 +113,7 @@ PRRs 辨識兩類危險信號：
 {{< fig "6.6" >}}
 {{< fig "6.9" >}}
 
-### Natural Killer（NK）Cells
+#### Natural Killer（NK）Cells
 
 NK cells 源自 common lymphoid progenitor，是固有免疫的重要細胞：
 - **抑制性受體**：辨識正常細胞的 class I MHC → 不激活
@@ -122,8 +122,7 @@ NK cells 源自 common lymphoid progenitor，是固有免疫的重要細胞：
 
 {{< fig "6.4" >}}
 
----
-## Antigen-Presenting Cells（抗原呈現細胞，APCs）
+### Antigen-Presenting Cells（抗原呈現細胞，APCs）
 
 <strong>樹突細胞（DCs）</strong>是初始化 T cell 反應最重要的 APCs：
 - 存在於微生物入侵部位與所有組織的間隙
@@ -136,8 +135,7 @@ NK cells 源自 common lymphoid progenitor，是固有免疫的重要細胞：
 
 {{< fig "6.7" >}}
 
----
-## Cytokines（細胞激素）
+### Cytokines: Messenger Molecules of the Immune System（細胞激素）
 
 **細胞激素**是免疫系統的 messenger molecules，關鍵角色包括：
 
@@ -149,7 +147,8 @@ NK cells 源自 common lymphoid progenitor，是固有免疫的重要細胞：
 - **TGF-β、IL-10**：抑制並終止免疫反應
 
 ---
-## Hypersensitivity Reactions（過敏反應）
+
+## Hypersensitivity: Immunologically Mediated Tissue Injury（過敏反應）
 
 過度或不當的免疫反應導致組織損傷，稱為**過敏反應（hypersensitivity）**。
 
@@ -213,6 +212,7 @@ NK cells 源自 common lymphoid progenitor，是固有免疫的重要細胞：
 {{< fig "6.20" >}}
 
 ---
+
 ## Autoimmune Diseases（自體免疫疾病）
 
 ### 發病機制
@@ -341,7 +341,44 @@ SLE 是一種全身性自體免疫疾病，特徵為<strong>抗核抗體（ANAs�
 | **Goodpasture syndrome** | Type IV collagen（腎絲球與肺泡基底膜） | 抗基底膜抗體→腎炎、肺出血 |
 
 ---
-## Immunodeficiency Disorders（免疫缺陷）
+
+## Rejection of Tissue Transplants（移植排斥）
+
+{{< fig "6.33" >}}
+{{< fig "6.34" >}}
+{{< fig "6.36" >}}
+
+### 免疫排斥的類型
+
+| 類型 | 時間 | 機制 | 病理學 |
+|------|------|------|-------|
+| **Hyperacute rejection** | 分鐘至數小時 | 預存抗體（ABO 或抗-HLA）結合移植血管內皮→補體活化→血栓形成 | 廣泛血栓、缺血性壞死 |
+| **Acute rejection** | 數天至數週 | T cells（細胞性）或抗體（體液性）攻擊移植器官 | 間隙淋巴球浸潤（細胞性）或血管炎（體液性） |
+| **Chronic rejection** | 數月至數年 | 抗體對血管內皮慢性損傷→fibrosis、atherosclerosis | 血管周圍纖維化、實質萎縮 |
+
+### Hematopoietic Stem Cell Transplantation（造血幹細胞移植）
+
+- 用於血液腫瘤、骨髓衰竭、遺傳性血液與免疫疾病；需先以化療或放療清除受者骨髓
+- **Graft-versus-host disease（GVHD，移植物對抗宿主病）**：
+  - **捐贈者的 T 細胞**辨識受者組織的 HLA 或次要組織相容抗原而攻擊
+  - 主要侵犯**皮膚**（皮疹，基底細胞空泡變性與角質細胞凋亡）、**膽管**（黃疸）、**腸道黏膜**（腹瀉、隱窩凋亡）
+  - **急性**：移植後數天至數週；**慢性**：類似自體免疫疾病（皮膚硬化似硬皮症、乾燥症狀、閉塞性細支氣管炎）
+  - 減少捐贈者 T 細胞可降低 GVHD，但會增加移植失敗與白血病復發（**graft-versus-leukemia** 效應減弱）
+- 其他併發症：嚴重**免疫缺陷**（伺機性感染，CMV 等）、移植失敗
+
+{{< fig "6.37" >}}
+
+### 免疫抑制治療
+
+- **Calcineurin inhibitors**：Cyclosporine、tacrolimus（抑制 IL-2 產生）
+- **Antimetabolites**：Azathioprine、mycophenolate mofetil（抑制淋巴球增殖）
+- **Corticosteroids**：抑制發炎細胞激素
+- **mTOR inhibitors**：Sirolimus（抑制 T cell 增殖）
+- **Biologics**：Anti-IL-2 receptor antibodies、anti-thymocyte globulin
+
+---
+
+## Immunodeficiency Diseases（免疫缺陷）
 
 ### 先天性免疫缺乏
 
@@ -421,41 +458,7 @@ SLE 是一種全身性自體免疫疾病，特徵為<strong>抗核抗體（ANAs�
 - 新問題：**免疫重建發炎症候群（IRIS）**——治療初期免疫恢復對潛藏感染產生強烈發炎；長期藥物副作用；**非 AIDS 疾病**（心血管疾病、非 AIDS 相關癌症、神經認知障礙）比例上升
 
 ---
-## Transplant Rejection（移植排斥）
 
-{{< fig "6.33" >}}
-{{< fig "6.34" >}}
-{{< fig "6.36" >}}
-
-### 免疫排斥的類型
-
-| 類型 | 時間 | 機制 | 病理學 |
-|------|------|------|-------|
-| **Hyperacute rejection** | 分鐘至數小時 | 預存抗體（ABO 或抗-HLA）結合移植血管內皮→補體活化→血栓形成 | 廣泛血栓、缺血性壞死 |
-| **Acute rejection** | 數天至數週 | T cells（細胞性）或抗體（體液性）攻擊移植器官 | 間隙淋巴球浸潤（細胞性）或血管炎（體液性） |
-| **Chronic rejection** | 數月至數年 | 抗體對血管內皮慢性損傷→fibrosis、atherosclerosis | 血管周圍纖維化、實質萎縮 |
-
-### Hematopoietic Stem Cell Transplantation（造血幹細胞移植）
-
-- 用於血液腫瘤、骨髓衰竭、遺傳性血液與免疫疾病；需先以化療或放療清除受者骨髓
-- **Graft-versus-host disease（GVHD，移植物對抗宿主病）**：
-  - **捐贈者的 T 細胞**辨識受者組織的 HLA 或次要組織相容抗原而攻擊
-  - 主要侵犯**皮膚**（皮疹，基底細胞空泡變性與角質細胞凋亡）、**膽管**（黃疸）、**腸道黏膜**（腹瀉、隱窩凋亡）
-  - **急性**：移植後數天至數週；**慢性**：類似自體免疫疾病（皮膚硬化似硬皮症、乾燥症狀、閉塞性細支氣管炎）
-  - 減少捐贈者 T 細胞可降低 GVHD，但會增加移植失敗與白血病復發（**graft-versus-leukemia** 效應減弱）
-- 其他併發症：嚴重**免疫缺陷**（伺機性感染，CMV 等）、移植失敗
-
-{{< fig "6.37" >}}
-
-### 免疫抑制治療
-
-- **Calcineurin inhibitors**：Cyclosporine、tacrolimus（抑制 IL-2 產生）
-- **Antimetabolites**：Azathioprine、mycophenolate mofetil（抑制淋巴球增殖）
-- **Corticosteroids**：抑制發炎細胞激素
-- **mTOR inhibitors**：Sirolimus（抑制 T cell 增殖）
-- **Biologics**：Anti-IL-2 receptor antibodies、anti-thymocyte globulin
-
----
 ## Amyloidosis（類澱粉沉積症）
 
 **錯誤摺疊的蛋白質**聚集成不可溶的纖維，沉積在細胞外，造成組織損傷與功能障礙。

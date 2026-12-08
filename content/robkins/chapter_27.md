@@ -14,7 +14,9 @@ TocOpen: false
 
 ---
 
-## Patterns of Peripheral Nerve Injury（周邊神經損傷模式）
+## Diseases of Peripheral Nerves（周邊神經疾病）
+
+### Patterns of Peripheral Nerve Injury（周邊神經損傷模式）
 
 **正常結構**：周邊神經由有髓與無髓軸突組成；周邊**髓鞘由 Schwann 細胞**形成（中樞為寡樹突膠細胞），每個 Schwann 細胞只包覆一段軸突（一個節間段）；主要髓鞘蛋白有 **P0、PMP22** 等。
 
@@ -42,10 +44,6 @@ TocOpen: false
 - **多發單神經炎（mononeuritis multiplex）**：多條不相干的神經隨機受損，典型原因為**血管炎**
 - **單神經病變（mononeuropathy）**：單一神經，多為壓迫或外傷
 - **多發性神經根病變（polyradiculoneuropathy）**：神經根與周邊神經同時受累（如 Guillain-Barré）
-
----
-
-## Peripheral Neuropathies（周邊神經疾病）
 
 ### Inflammatory Neuropathies（發炎性神經病變）
 
@@ -108,31 +106,6 @@ TocOpen: false
   - 尺神經（肘部）、腓神經（膝外側，蹺腳）、橈神經（「星期六夜麻痺」）
 - **Morton neuroma**：足底趾間神經受反覆壓迫，造成前足疼痛
 
-### 周邊神經鞘腫瘤（Peripheral Nerve Sheath Tumors）
-
-多數由 **Schwann 細胞**分化而來；**S-100** 陽性。
-
-- **Schwannoma（神經鞘瘤）**：
-  - 良性、**有被膜**、偏心生長在神經旁，可將神經推到一側
-  - 組織學兩區：**Antoni A**（細胞密集，梭形細胞核排成柵欄狀，形成 **Verocay bodies**）與 **Antoni B**（細胞稀疏、疏鬆黏液樣）
-  - 好發：**第 VIII 對腦神經（前庭神經）**——小腦橋腦角的 **vestibular schwannoma（聽神經瘤）**，造成聽力喪失與耳鳴
-  - 多為散發，**NF2** 失去；**雙側前庭神經鞘瘤是 neurofibromatosis type 2 的特徵**
-  - 惡性轉變極罕見
-- **Neurofibroma（神經纖維瘤）**：
-  - **無被膜**，腫瘤與神經纖維混在一起，無法單獨剝除
-  - 組成：Schwann 細胞、類神經束膜細胞、纖維母細胞與肥大細胞，基質疏鬆、膠原呈「**碎胡蘿蔔狀**」
-  - **局部皮膚型**：最常見，散發，良性
-  - **叢狀神經纖維瘤（plexiform neurofibroma）**：侵犯大神經的多條神經束，觸感像「**一袋蟲**」；**幾乎是 NF1 的特徵**；可轉為**惡性周邊神經鞘瘤（MPNST）**
-- **Neurofibromatosis type 1（NF1）**：
-  - 體染色體顯性，**NF1** 基因（neurofibromin，RAS 的負調控因子）
-  - 多發神經纖維瘤、**café-au-lait 斑**、腋下雀斑、虹膜 **Lisch nodules**、視神經神經膠瘤、骨骼病變
-- **Neurofibromatosis type 2（NF2）**：
-  - 體染色體顯性，**NF2** 基因（merlin）
-  - **雙側前庭神經鞘瘤**、多發**腦膜瘤**、脊髓室管膜瘤
-- **Malignant peripheral nerve sheath tumor（MPNST）**：高度惡性肉瘤；約一半發生在 NF1 患者（多由叢狀神經纖維瘤轉變）；預後差
-
-{{< fig "27.14" >}}
-
 ### Summary: 周邊神經疾病
 
 - 軸突病變（Wallerian degeneration、神經性萎縮、振幅下降）與脫髓鞘病變（節段性脫髓鞘、洋蔥球、傳導速度變慢）。
@@ -145,7 +118,7 @@ TocOpen: false
 
 ---
 
-## Neuromuscular Junction Disorders（神經肌肉接合處疾病）
+## Diseases of the Neuromuscular Junction（神經肌肉接合處疾病）
 
 **正常功能**：運動神經衝動 → 突觸前**電壓門控鈣通道**開啟、鈣內流 → <strong>acetylcholine（ACh）</strong>釋放 → 與突觸後**ACh 受體**結合 → 肌纖維去極化收縮；ACh 被**acetylcholinesterase** 分解。
 
@@ -186,7 +159,7 @@ TocOpen: false
 
 ---
 
-## Skeletal Muscle Diseases（骨骼肌疾病）
+## Diseases of Skeletal Muscle（骨骼肌疾病）
 
 ### Patterns of Skeletal Muscle Injury（骨骼肌損傷模式）
 
@@ -302,3 +275,30 @@ TocOpen: false
 - DMD／BMD：X 連鎖 dystrophin；Gowers sign、腓腸肌假性肥大、CK 極高、心肌病變；BMD 較輕。
 - 強直性肌肉營養不良：DMPK CTG 擴增、母系 anticipation、肌強直、遠端無力、白內障、禿髮、心臟傳導異常、睪丸萎縮。
 - 離子通道病：週期性麻痺、惡性高熱（RYR1、dantrolene）；McArdle 與 CPT II 缺乏造成運動後橫紋肌溶解；粒線體肌病有 ragged red fibers 與母系遺傳。
+
+---
+
+## Peripheral Nerve Sheath Tumors（周邊神經鞘腫瘤）
+
+多數由 **Schwann 細胞**分化而來；**S-100** 陽性。
+
+- **Schwannoma（神經鞘瘤）**：
+  - 良性、**有被膜**、偏心生長在神經旁，可將神經推到一側
+  - 組織學兩區：**Antoni A**（細胞密集，梭形細胞核排成柵欄狀，形成 **Verocay bodies**）與 **Antoni B**（細胞稀疏、疏鬆黏液樣）
+  - 好發：**第 VIII 對腦神經（前庭神經）**——小腦橋腦角的 **vestibular schwannoma（聽神經瘤）**，造成聽力喪失與耳鳴
+  - 多為散發，**NF2** 失去；**雙側前庭神經鞘瘤是 neurofibromatosis type 2 的特徵**
+  - 惡性轉變極罕見
+- **Neurofibroma（神經纖維瘤）**：
+  - **無被膜**，腫瘤與神經纖維混在一起，無法單獨剝除
+  - 組成：Schwann 細胞、類神經束膜細胞、纖維母細胞與肥大細胞，基質疏鬆、膠原呈「**碎胡蘿蔔狀**」
+  - **局部皮膚型**：最常見，散發，良性
+  - **叢狀神經纖維瘤（plexiform neurofibroma）**：侵犯大神經的多條神經束，觸感像「**一袋蟲**」；**幾乎是 NF1 的特徵**；可轉為**惡性周邊神經鞘瘤（MPNST）**
+- **Neurofibromatosis type 1（NF1）**：
+  - 體染色體顯性，**NF1** 基因（neurofibromin，RAS 的負調控因子）
+  - 多發神經纖維瘤、**café-au-lait 斑**、腋下雀斑、虹膜 **Lisch nodules**、視神經神經膠瘤、骨骼病變
+- **Neurofibromatosis type 2（NF2）**：
+  - 體染色體顯性，**NF2** 基因（merlin）
+  - **雙側前庭神經鞘瘤**、多發**腦膜瘤**、脊髓室管膜瘤
+- **Malignant peripheral nerve sheath tumor（MPNST）**：高度惡性肉瘤；約一半發生在 NF1 患者（多由叢狀神經纖維瘤轉變）；預後差
+
+{{< fig "27.14" >}}

@@ -49,18 +49,7 @@ TocOpen: false
 {{< fig "10.5" >}}
 
 ---
-## Perinatal Infections（周產期感染）
 
-**Transcervical（ascending）infection（經宮頸上升性感染）：** 微生物從宮頸陰道向上擴散；胎兒吸入感染羊水或經過產道時感染；典型導致肺炎、敗血症、腦膜炎。
-
-**Transplacental infection（經胎盤感染）：** 寄生蟲（toxoplasma）和病毒為主，少數細菌（Listeria、Treponema pallidum）。
-
-**TORCH complex：** Toxoplasma、Rubella、Cytomegalovirus、Herpesvirus、Other（如 Treponema pallidum）。
-
-早期妊娠 TORCH 感染：慢性後遺症（生長遲緩、智能障礙、白內障、先天性心臟病）。
-晚期妊娠感染：主要為組織損傷與發炎（腦炎、脈絡膜視網膜炎、肝脾腫大、肺炎）。
-
----
 ## Prematurity and Fetal Growth Restriction（早產與胎兒生長遲滯）
 
 ### Prematurity
@@ -80,8 +69,7 @@ TocOpen: false
 - **胎盤異常**（非對稱性 FGR）：影響胎盤血流供應；大腦相對被保留（肝臟等內臟受影響較重）
 - **母體因素**：血管疾病（子癲前症、慢性高血壓）、血栓傾向、藥物與酒精、營養不良
 
----
-## Respiratory Distress Syndrome of the Newborn（新生兒呼吸窘迫症候群）
+### Neonatal Respiratory Distress Syndrome（新生兒呼吸窘迫症候群）
 
 又稱 **hyaline membrane disease（透明膜疾病）**，主要見於早產兒。
 
@@ -100,8 +88,7 @@ TocOpen: false
 {{< fig "10.6" >}}
 {{< fig "10.7" >}}
 
----
-## Necrotizing Enterocolitis（壞死性腸炎，NEC）
+### Necrotizing Enterocolitis（壞死性腸炎，NEC）
 
 早產兒最常見，主要與腸道餵食相關。**Platelet-activating factor（PAF）** 參與致病：增加黏膜通透性、促進腸細胞凋亡、破壞緊密連接。
 
@@ -110,20 +97,20 @@ TocOpen: false
 {{< fig "10.8" >}}
 
 ---
-## Sudden Infant Death Syndrome（嬰兒猝死症，SIDS）
 
-**定義：** 1 歲以下嬰兒在經過完整調查（包括驗屍、死亡現場檢查、臨床病史回顧）後仍無法解釋的突發死亡。
+## Perinatal Infections（周產期感染）
 
-**三個交互變數：**
-1. vulnerable infant（脆弱嬰兒）— 腦幹發育異常，喚醒與心肺控制發育延遲
-2. 維持恆定能力的關鍵發育期
-3. 外源性 stress factors（環境因素）
+**Transcervical（ascending）infection（經宮頸上升性感染）：** 微生物從宮頸陰道向上擴散；胎兒吸入感染羊水或經過產道時感染；典型導致肺炎、敗血症、腦膜炎。
 
-**關鍵病理學：** **腦幹 5-HT（serotonergic）系統** 異常可能在 SIDS 中扮演核心角色，該系統負責對有害刺激（缺氧、高二氧化碳、溫度 stress）的喚醒反應。
+**Transplacental infection（經胎盤感染）：** 寄生蟲（toxoplasma）和病毒為主，少數細菌（Listeria、Treponema pallidum）。
 
-**最重要的可改變風險因素：** **俯臥睡姿**（prone sleeping position）。1994 年「Back to Sleep」運動後 SIDS 死亡率大幅下降。
+**TORCH complex：** Toxoplasma、Rubella、Cytomegalovirus、Herpesvirus、Other（如 Treponema pallidum）。
+
+早期妊娠 TORCH 感染：慢性後遺症（生長遲緩、智能障礙、白內障、先天性心臟病）。
+晚期妊娠感染：主要為組織損傷與發炎（腦炎、脈絡膜視網膜炎、肝脾腫大、肺炎）。
 
 ---
+
 ## Fetal Hydrops（胎兒水腫）
 
 胎兒期體內液體不正常堆積，分為免疫性與非免疫性。
@@ -157,6 +144,7 @@ TocOpen: false
 {{< fig "10.12" >}}
 
 ---
+
 ## Inborn Errors of Metabolism and Other Genetic Disorders（先天代謝異常與其他遺傳疾病）
 
 新生兒篩檢的目的，是在不可逆損傷發生前找出可治療的遺傳代謝疾病。以下補充本章（PBoD 第 10 章）的重點；遺傳機制的細節另見第 5 章。
@@ -213,7 +201,22 @@ TocOpen: false
 
 ---
 
-## Pediatric Tumors（兒童腫瘤）
+## Sudden Infant Death Syndrome（嬰兒猝死症，SIDS）
+
+**定義：** 1 歲以下嬰兒在經過完整調查（包括驗屍、死亡現場檢查、臨床病史回顧）後仍無法解釋的突發死亡。
+
+**三個交互變數：**
+1. vulnerable infant（脆弱嬰兒）— 腦幹發育異常，喚醒與心肺控制發育延遲
+2. 維持恆定能力的關鍵發育期
+3. 外源性 stress factors（環境因素）
+
+**關鍵病理學：** **腦幹 5-HT（serotonergic）系統** 異常可能在 SIDS 中扮演核心角色，該系統負責對有害刺激（缺氧、高二氧化碳、溫度 stress）的喚醒反應。
+
+**最重要的可改變風險因素：** **俯臥睡姿**（prone sleeping position）。1994 年「Back to Sleep」運動後 SIDS 死亡率大幅下降。
+
+---
+
+## Tumors and Tumorlike Lesions of Infancy and Childhood（兒童腫瘤與類腫瘤病變）
 
 兒童惡性腫瘤分布與成人截然不同：造血系統、神經組織、軟組織最常見，而非上皮性腫瘤（肺癌、結腸癌、攝護腺癌）。
 

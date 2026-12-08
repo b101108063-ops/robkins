@@ -14,9 +14,7 @@ Neoplasia（腫瘤）是病理學的核心章節，涵蓋從分子機制到臨�
 
 ---
 
-## Nomenclature and Epidemiology（命名與流行病學）
-
-### Nomenclature（命名）
+## Nomenclature（命名）
 
 - **Neoplasia（腫瘤）**：細胞因基因改變而**不受控制、自主**地增生，即使刺激移除仍持續；腫瘤由<strong>腫瘤細胞（實質）</strong>與**間質**（結締組織、血管、免疫細胞）組成——間質的多寡決定腫瘤的硬度（大量結締組織增生的 **desmoplasia** 造成「**scirrhous**」硬癌）
 - **良性腫瘤**：細胞類型後加字尾 **-oma**
@@ -37,7 +35,9 @@ Neoplasia（腫瘤）是病理學的核心章節，涵蓋從分子機制到臨�
 {{< fig "7.2" >}}
 {{< fig "7.3" >}}
 
-### Characteristics of Benign and Malignant Neoplasms（良性與惡性腫瘤的特徵）
+---
+
+## Characteristics of Benign and Malignant Neoplasms（良性與惡性腫瘤的特徵）
 
 **Differentiation and anaplasia（分化與退分化）**：
 - **分化**指腫瘤細胞在形態與功能上**像正常細胞**的程度；良性腫瘤多為**分化良好**
@@ -87,7 +87,9 @@ Neoplasia（腫瘤）是病理學的核心章節，涵蓋從分子機制到臨�
 | 局部侵犯 | **膨脹性**、常有被膜、界線清楚 | **浸潤性**、破壞周圍組織 |
 | 轉移 | **無** | **常有** |
 
-### Epidemiology（流行病學）
+---
+
+## Epidemiology of Cancer（癌症流行病學）
 
 - **癌症發生率**：全球每年約 1,800 萬新病例、近 1,000 萬死亡；最常見死因依序為**肺癌**、大腸直腸癌、肝癌、胃癌、乳癌（依地區不同）
 - **地理與環境因素**：發生率的地理差異多來自**環境**（移民研究：移民後代的癌症型態接近移入國）
@@ -108,11 +110,11 @@ Neoplasia（腫瘤）是病理學的核心章節，涵蓋從分子機制到臨�
 
 ---
 
-## Molecular Basis of Neoplasia（腫瘤的分子基礎）
+## Molecular Basis of Cancer（癌症的分子基礎）
 
 {{< fig "7.40" >}}
 
-### 癌症中的基因損傷
+### Genetic Lesions in Cancer（癌症中的基因損傷）
 
 癌症細胞的基因變異可分為：
 - **Driver mutations（驅動突變）**：對惡性表型有貢獻的致病突變
@@ -151,28 +153,7 @@ Neoplasia（腫瘤）是病理學的核心章節，涵蓋從分子機制到臨�
 
 **非整倍體**是指染色體數目不是23（單倍體）的整倍數。機制：的有絲分裂檢查點錯誤。
 
----
-## Carcinogenesis: A Multistep Process（多步驟致癌）
-
-癌症的發生是**多步驟過程**，需要累積多個基因改變。
-
-{{< fig "7.41" >}}
-
-### 腫瘤進展
-
-在腫瘤發展過程中：
-1. 單一創始細胞累積驅動突變
-2. 腫瘤細胞透過 **Darwinian selection** 持續演化
-3. 不同細胞獨立累積突變
-4. 某些突變使細胞更善於生長、存活、侵襲、轉移或逃避免疫
-5. 具有這些優勢突變的**亞克隆**主導腫瘤
-
-儘管起源於單克隆，惡性腫瘤在臨床表現時通常是**基因異質的**。
-
-{{< fig "7.20" >}}
-
----
-## Hallmarks of Cancer（癌症特徵）
+### Cellular and Molecular Hallmarks of Cancer（癌症特徵）
 
 所有癌症都展現細胞生理的八種基本改變（癌症的標誌）：
 
@@ -196,7 +177,7 @@ Neoplasia（腫瘤）是病理學的核心章節，涵蓋從分子機制到臨�
 {{< fig "7.33" >}}
 {{< fig "7.46" >}}
 
-### 生長信號的自給自足
+### Self-Sufficiency in Growth Signals: Oncogenes（生長訊號自給自足：致癌基因）
 
 <strong>原癌基因（Proto-oncogenes）</strong>是促進細胞增殖的正常細胞基因。
 
@@ -262,8 +243,7 @@ MYC 失調來源：
 
 所有癌症似乎都有使 G1/S 檢查點失活的基因損傷。
 
----
-## Tumor Suppressor Genes（抑癌基因）
+### Insensitivity to Growth Inhibition: Tumor Suppressor Genes（對生長抑制不敏感：抑癌基因）
 
 **腫瘤抑制基因**編碼對細胞增殖「踩剎車」的蛋白質。其失活使細胞對生長抑制信號不再敏感。
 
@@ -273,7 +253,7 @@ MYC 失調來源：
 3. 非複製性**衰老**
 4. **細胞凋亡**
 
-### RB：細胞週期的調控者
+#### RB：細胞週期的調控者
 
 **RB**（視網膜母細胞瘤基因）——第一個被發現的腫瘤抑制基因，是此家族的原型。
 
@@ -296,7 +276,7 @@ G1/S 檢查點機制：
 {{< fig "7.25" >}}
 {{< fig "7.26" >}}
 
-### TP53：基因組的守護者
+#### TP53：基因組的守護者
 
 **TP53** 編碼 **p53**——細胞應激的中心監測器。
 
@@ -320,7 +300,7 @@ p53 被稱為<strong>「基因組的守護者」</strong>。p53 丟失後，DNA 
 
 {{< fig "7.27" >}}
 
-### TGF-β 路徑
+#### TGF-β 路徑
 
 **TGF-β** 是正常上皮、內皮和造血細胞增殖的強效抑制劑。
 
@@ -333,7 +313,7 @@ p53 被稱為<strong>「基因組的守護者」</strong>。p53 丟失後，DNA 
 - **II型 TGF-β 受體**——見於結腸癌、胃癌、子宮內膜癌
 - **SMAD 分子**（信號轉導器）——**SMAD4** 失活常見於胰臟癌
 
-### 接觸抑制、NF2 與 APC
+#### 接觸抑制、NF2 與 APC
 
 **接觸抑制**——正常細胞在形成融合單層時停止增殖。
 
@@ -354,8 +334,7 @@ APC 功能：
 
 {{< fig "7.28" >}}
 
----
-## Altered Cellular Metabolism（細胞代謝改變）
+### Growth-Promoting Metabolic Alterations: The Warburg Effect（促生長的代謝改變）
 
 癌細胞表現**Warburg 效應**（有氧糖酵解）——即使在氧氣充足的情況下也高度攝取葡萄糖並轉化為乳酸。
 
@@ -365,13 +344,13 @@ APC 功能：
 
 {{< fig "7.29" >}}
 
-### 自噬（Autophagy）
+#### 自噬（Autophagy）
 
 **自噬**——細胞在營養不足時消耗自己的胞器、蛋白質和膜作為能量來源。
 
 許多促進自噬的基因是腫瘤抑制基因。
 
-### 腫瘤代謝（Oncometabolism）
+#### 腫瘤代謝（Oncometabolism）
 
 <strong>異檸檬酸脫氫酶（IDH）</strong>突變揭示了一種新的致癌機制。
 
@@ -382,8 +361,7 @@ APC 功能：
 
 見於膽管癌、神經膠質瘤、急性骨髓性白血病和肉瘤。
 
----
-## Evasion of Cell Death（逃避細胞死亡）
+### Evasion of Cell Death（逃避細胞死亡）
 
 癌細胞面臨內在應激（DNA 損傷、代謝紊亂、缺氧），可誘導細胞凋亡——尤其是在化療和放療時。
 
@@ -409,8 +387,7 @@ APC 功能：
 
 {{< fig "7.31" >}}
 
----
-## Limitless Replicative Potential（無限複製潛能）
+### Limitless Replicative Potential（無限複製潛能）
 
 正常人類細胞：最多約70次複製 → 複製性衰老。
 
@@ -432,8 +409,7 @@ Telomere 危機途徑：
 
 {{< fig "7.32" >}}
 
----
-## Sustained Angiogenesis（持續血管新生）
+### Angiogenesis（血管新生）
 
 實體腫瘤在誘導血管新生前不能增大超過 **1-2 mm** 直徑。
 
@@ -448,8 +424,7 @@ Telomere 危機途徑：
 - **p53 丟失** → 減少 thrombospondin-1（抗血管新生）和去抑制 VEGF
 - **RAS、MYC、MAPK** 功能獲得 → 上調 VEGF
 
----
-## Invasion and Metastasis（侵襲與轉移）
+### Invasion and Metastasis（侵襲與轉移）
 
 **轉移**——腫瘤細胞從原發部位擴散到遠處部位——是癌症相關發病和死亡的主要原因。
 
@@ -464,7 +439,7 @@ Telomere 危機途徑：
 {{< fig "7.34" >}}
 {{< fig "7.35" >}}
 
-### 侵襲細胞外基質
+#### 侵襲細胞外基質
 
 侵襲需要四個連續步驟：
 
@@ -484,7 +459,7 @@ Telomere 危機途徑：
 **步驟4：運動（遷移）**
 - 由受體和信號蛋白 → actin 細胞骨架複雜過程
 
-### 血管散播與腫瘤細胞的歸巢
+#### 血管散播與腫瘤細胞的歸巢
 
 **液態活檢（Liquid biopsies）**——實體瘤患者的血液樣本——顯示即使是小型癌症，每天也會脫落數百萬個腫瘤細胞。
 
@@ -494,14 +469,13 @@ Telomere 危機途徑：
    - 前列腺癌 → 骨
    - 肺癌 → 腎上腺和腦
 
----
-## Evasion of Immune Surveillance（逃避免疫監控）
+### Evasion of Immune Surveillance（逃避免疫監控）
 
 **免疫監控**——免疫系統持續掃描身體以發現並摧毀新興的惡性細胞。
 
 {{< fig "7.38" >}}
 
-### 腫瘤抗原
+#### 腫瘤抗原
 
 癌細胞表達刺激免疫系統的抗原。腫瘤抗原的來源：
 
@@ -512,7 +486,7 @@ Telomere 危機途徑：
 
 {{< fig "7.36" >}}
 
-### 腫瘤的免疫逃避機制
+#### 腫瘤的免疫逃避機制
 
 腫瘤透過以下機制逃避免疫力：
 1. **抗原表達丟失**——腫瘤細胞下調新抗原或 MHC class I
@@ -529,29 +503,27 @@ Telomere 危機途徑：
 
 {{< fig "7.39" >}}
 
----
-## Genomic Instability as an Enabler of Malignancy（基因體不穩定）
+### Genomic Instability（基因體不穩定）
 
-### 遺傳性非息肉病結腸癌（HNPCC）症候群
+#### 遺傳性非息肉病結腸癌（HNPCC）症候群
 
 - **DNA 錯配修復**基因缺陷
 - 錯配修復基因作為 DNA 的「拼寫檢查器」
 - **微衛星不穩定性（MSI）**——特徵性發現
 
-### 色素性乾皮病
+#### 色素性乾皮病
 
 - **核苷酸切除修復**途徑缺陷
 - 無法修復 UV 誘導的**嘧啶二聚體**
 - 大幅增加陽光暴露區域**皮膚癌**的風險
 
-### BRCA1 與 BRCA2
+#### BRCA1 與 BRCA2
 
 - 種系突變佔家族性乳癌的50%
 - 功能於**同源重組 DNA 修復**途徑
 - 兩個拷貝都必須失活才能發生癌症
 
----
-## Tumor-Promoting Inflammation as an Enabler of Malignancy（促腫瘤發炎）
+### Cancer-Enabling Inflammation（促腫瘤發炎）
 
 發炎細胞修改腫瘤微環境以 enable 癌症標誌：
 
@@ -564,8 +536,28 @@ Telomere 危機途徑：
 
 「癌症就像不癒合的傷口。」
 
+### Molecular Basis of Multistep Carcinogenesis（多步驟致癌）
+
+癌症的發生是**多步驟過程**，需要累積多個基因改變。
+
+{{< fig "7.41" >}}
+
+#### 腫瘤進展
+
+在腫瘤發展過程中：
+1. 單一創始細胞累積驅動突變
+2. 腫瘤細胞透過 **Darwinian selection** 持續演化
+3. 不同細胞獨立累積突變
+4. 某些突變使細胞更善於生長、存活、侵襲、轉移或逃避免疫
+5. 具有這些優勢突變的**亞克隆**主導腫瘤
+
+儘管起源於單克隆，惡性腫瘤在臨床表現時通常是**基因異質的**。
+
+{{< fig "7.20" >}}
+
 ---
-## Etiology of Cancer: Carcinogenic Agents（致癌因子）
+
+## Carcinogenic Agents and Their Cellular Interactions（致癌因子）
 
 ### 化學致癌物
 
@@ -597,10 +589,9 @@ Telomere 危機途徑：
 - **基底細胞癌、鱗狀細胞癌**——與累積 UV 暴露相關
 - **黑色素瘤**——與強烈間歇性暴露相關（日光浴）
 
----
-## Viral and Microbial Oncogenesis（病毒與微生物致癌）
+### Microbial Carcinogenesis（病毒與微生物致癌）
 
-### 人類乳突病毒（HPV）
+#### 人類乳突病毒（HPV）
 
 **HPV 類型：**
 - **低風險（HPV-6、HPV-11）**：生殖器疣，低惡性潛力
@@ -618,7 +609,7 @@ Telomere 危機途徑：
 
 {{< fig "7.42" >}}
 
-### Epstein-Barr 病毒（EBV）
+#### Epstein-Barr 病毒（EBV）
 
 第一個被發現與人類腫瘤相關的病毒（Burkitt 淋巴瘤）。
 
@@ -629,7 +620,7 @@ Telomere 危機途徑：
 
 {{< fig "7.43" >}}
 
-### 肝炎病毒
+#### 肝炎病毒
 
 **HBV 和 HCV**——70-85%的肝細胞癌由這些病毒引起。
 
@@ -637,7 +628,7 @@ Telomere 危機途徑：
 - 都不是病毒編碼致癌蛋白
 - 主導機制：**免疫介導的慢性炎症** → 肝細胞死亡 → 再生 → 基因組損傷
 
-### 幽門螺旋桿菌
+#### 幽門螺旋桿菌
 
 與**胃腺癌**和**胃 MALT 淋巴瘤**相關。第一個被列為致癌物的細菌。
 
@@ -647,6 +638,7 @@ Telomere 危機途徑：
 - **CagA**（細胞毒素相關 A 基因）——通過致病島注入胃上皮細胞 → 模擬不受調節的生長因子刺激
 
 ---
+
 ## Clinical Aspects of Neoplasia（腫瘤的臨床面向）
 
 ### Local and Hormonal Effects（局部與激素效應）
@@ -690,11 +682,9 @@ Telomere 危機途徑：
 - **Staging（分期）**：依原發腫瘤**大小**與侵犯程度、**局部淋巴結**轉移、**遠處轉移**——最常用 **AJCC TNM 系統**（T：大小或侵犯深度；N：淋巴結；M：遠處轉移）
 - **分期的預後價值通常比分級高**；兩者共同決定治療
 
----
+### Laboratory Diagnosis of Cancer（癌症的實驗室診斷）
 
-## Laboratory Diagnosis of Cancer（癌症的實驗室診斷）
-
-### Morphologic Methods（形態學方法）
+#### Morphologic Methods（形態學方法）
 
 - **切片與切除**：最基本；需取足夠且具代表性的組織，並適當固定
 - **冷凍切片（frozen section）**：手術中快速判斷良惡性、評估切緣或前哨淋巴結
@@ -704,7 +694,7 @@ Telomere 危機途徑：
 
 {{< fig "7.44" >}}
 
-### Immunohistochemistry and Flow Cytometry（免疫組織化學與流式細胞術）
+#### Immunohistochemistry and Flow Cytometry（免疫組織化學與流式細胞術）
 
 - **IHC** 用途：
   - **判斷未分化腫瘤的類別**：**cytokeratin**（癌）、**desmin**（肌肉）、**S-100／SOX10**（黑色素瘤、神經鞘）、**CD45**（淋巴造血）、**chromogranin／synaptophysin**（神經內分泌）
@@ -714,7 +704,7 @@ Telomere 危機途徑：
 
 {{< fig "7.45" >}}
 
-### Tumor Markers（腫瘤標記）
+#### Tumor Markers（腫瘤標記）
 
 - 腫瘤產生、可在血液或體液中測得的物質；多用於**輔助診斷、追蹤治療效果與復發**，大多**不適合篩檢**（敏感性與特異性不足）
 
@@ -731,7 +721,7 @@ Telomere 危機途徑：
 | **單株免疫球蛋白** | 多發性骨髓瘤 | 血清與尿液蛋白電泳 |
 | **循環腫瘤 DNA（ctDNA）** | 多種 | 「液態切片」，追蹤突變與抗藥性 |
 
-### Molecular Diagnosis（分子診斷）
+#### Molecular Diagnosis（分子診斷）
 
 - **診斷**：偵測特徵性易位或融合（如淋巴瘤、肉瘤）；以抗原受體基因重組判斷淋巴增生的**克隆性**
 - **預後與治療**：**標靶治療的伴隨診斷**——EGFR、ALK、ROS1、KRAS、BRAF、HER2、BCR-ABL、IDH、NTRK、MSI／TMB（免疫治療）
