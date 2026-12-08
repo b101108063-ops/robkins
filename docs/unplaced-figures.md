@@ -2,7 +2,7 @@
 
 這些圖片目前放在各章最後的「原書圖片」區，因為筆記還沒有對應段落。補寫該主題後，把 `{{< fig "N.M" >}}` 移到新段落即可。
 
-共 146 張（2026-12-08，ch17 結腸息肉與腫瘤補寫後）。
+共 136 張。
 
 | 章 | 圖號 | 原書圖說 |
 |---|---|---|
@@ -79,16 +79,6 @@
 | 15 | 15.50 | Solitary fibrous tumor |
 | 15 | 15.51 | Malignant mesothelioma |
 | 15 | 15.52 | Histologic variants of malignant mesothelioma |
-| 17 | 17.2 | Meckel diverticulum |
-| 17 | 17.3 | Hirschsprung disease |
-| 17 | 17.16 | Ménétrier disease |
-| 17 | 17.21 | Neuroendocrine tumor (carcinoid tumor) |
-| 17 | 17.22 | Gastrointestinal stromal tumor |
-| 17 | 17.28 | Cholera toxin transport and signaling |
-| 17 | 17.29 | Bacterial enterocolitis |
-| 17 | 17.31 | Whipple disease and mycobacterial infection |
-| 17 | 17.32 | Infectious enteritis |
-| 17 | 17.40 | Sigmoid diverticular disease |
 | 18 | 18.32 | Hepatolithiasis |
 | 18 | 18.37 | Von Meyenburg complex (bile duct hamartoma) |
 | 18 | 18.39 | Congenital hepatic fibrosis |

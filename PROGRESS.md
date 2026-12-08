@@ -24,8 +24,8 @@
 - 修正亂碼兩處（第 12、15 章）、簡體字「种」、「睾」→「睪」，清理多餘空行。
 - 把 302 張原本堆在各章末「原書圖片」區的圖，人工對照圖說放進對應段落；剩 159 張因筆記尚無該主題而留在原處，清單見 `docs/unplaced-figures.md`（可當作補寫優先順序的參考）。
 - 第 17 章新增「Colonic Polyps and Neoplastic Disease（結腸息肉與腫瘤）」：hyperplastic／inflammatory／hamartomatous polyps（juvenile、Peutz-Jeghers、Cowden、Cronkhite-Canada）、adenoma、sessile serrated lesion、FAP／Lynch、大腸直腸癌兩大路徑、肛門管腫瘤，並放入 13 張原書圖（17.41–17.54）；17.42 SRUS 從消化性潰瘍段移到發炎性息肉。全書「潰瘤」錯字改為「潰瘍」。
-  - ch17 仍缺：先天異常（Meckel、Hirschsprung）、Ménétrier、胃 NET／GIST、感染性腸炎、憩室病。
 - 已無待歸位圖片的章節（03、05、07、08、14、16、19、29）移除了「原書圖片」區。
+- 第 17 章補完：Ménétrier／Zollinger-Ellison、胃 NET／GIST、Meckel／Hirschsprung、感染性腸炎、乙狀結腸憩室病；本章圖片已全部歸位。
 
 ## 章節對照（Basic 24 章 → PBoD 29 章）
 
