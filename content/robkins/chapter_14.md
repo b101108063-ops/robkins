@@ -37,6 +37,22 @@ TocOpen: false
   - **巨球的（Macrocytic，MCV >100 fL）**：Megaloblastic anemia（維生素 B12、folate 缺乏）、骨髓發育不良症候群（MDS）、酒精性肝病、甲狀腺機能減退
 - **MCH（Mean Corpuscular Hemoglobin）** 與 **MCHC（Mean Corpuscular Hemoglobin Concentration）**：協助區分小球性低色素性與其他小球性貧血
 
+### Anemia of Blood Loss（失血性貧血）
+
+- **急性失血**：主要危險是**血容量不足**（休克）而非貧血；剛出血時血比容正常，經 2–3 天液體從組織間隙移入血管後才下降；**EPO** 上升使網狀紅血球在 5–7 天達高峰；可有血小板與白血球反應性增加
+- **慢性失血**：鐵逐漸耗盡 → **缺鐵性貧血**（如消化道或月經失血）
+
+### Other Hemolytic Anemias（其他溶血性貧血）
+
+- **Hemolytic anemia from mechanical trauma（機械性溶血）**：
+  - **人工心瓣膜**或嚴重狹窄瓣膜造成的亂流
+  - **Microangiopathic hemolytic anemia（MAHA，微血管病性溶血）**：紅血球在**微血管內被纖維素或血栓切割**；見於 **DIC、TTP、HUS**、惡性高血壓、SLE、瀰漫性癌症
+  - 周邊抹片特徵：**裂片紅血球（schistocytes）**——**頭盔細胞**、三角形細胞、毛刺細胞
+- **Malaria（瘧疾）**：紅血球內寄生直接破壞紅血球；<strong>惡性瘧（P. falciparum）</strong>感染的紅血球黏附在微血管（腦性瘧疾）；鐮刀型特質與 G6PD 缺乏可提供部分保護（見第 8 章）
+- **其他**：遺傳性橢圓形紅血球增多症、丙酮酸激酶缺乏、感染（Clostridium 毒素）、蛇毒
+
+**Hemolytic anemia 的共同檢驗特徵**：**網狀紅血球增加**、間接膽紅素上升、LDH 上升、**haptoglobin 下降**；血管內溶血另有**血紅素血症、血紅素尿**與**含鐵血黃素尿**
+
 ### 溶血性貧血（Hemolytic Anemia）
 
 溶血是紅血球在網狀內皮系統（主要是脾臟）或血管內被提前破壞的過程。
@@ -182,7 +198,24 @@ TocOpen: false
 {{< fig "14.24" >}}
 {{< fig "14.25" >}}
 
+#### Other Forms of Marrow Failure（其他骨髓衰竭）
+
+- **Pure red cell aplasia（純紅血球再生不良）**：只影響紅血球系；可伴隨**胸腺瘤**、大顆粒淋巴球白血病、自體免疫疾病；**parvovirus B19** 感染紅血球前驅細胞 → 在**慢性溶血患者**（如鐮刀型、遺傳性球形紅血球增多症）造成**暫時性再生不良危象**
+- **Myelophthisic anemia（骨髓痨性貧血）**：骨髓被**轉移癌**（乳癌、肺癌、前列腺癌）、肉芽腫或纖維化**取代**；周邊抹片出現**淚滴狀紅血球**與**leukoerythroblastosis**（未成熟的骨髓細胞與有核紅血球）
+- **慢性腎病**：EPO 製造減少 → 正球性貧血；以 EPO 治療
+- **慢性肝病、內分泌疾病**（甲狀腺功能低下）
+
+### Polycythemia（紅血球增多症）
+
+| 分類 | 機轉 | 原因 |
+|---|---|---|
+| **相對性** | 血漿量減少（血液濃縮） | 脫水（嘔吐、腹瀉、利尿劑）；壓力型紅血球增多症（Gaisböck） |
+| **絕對性 —— 原發性** | 紅血球前驅細胞自主增生，**EPO 低** | **Polycythemia vera**（JAK2，見第 13 章）；EPO 受體突變 |
+| **絕對性 —— 續發性（EPO 適度上升）** | 缺氧刺激 | **高海拔**、慢性肺病、**發紺性先天心臟病**、**吸菸**（一氧化碳） |
+| **絕對性 —— 續發性（EPO 不當上升）** | 腫瘤分泌 EPO | **腎細胞癌**、肝細胞癌、小腦血管母細胞瘤 |
+
 ---
+
 ## Bleeding Disorders（止血與出血性疾病）
 
 ### 止血系統概述
@@ -256,6 +289,45 @@ TocOpen: false
 
 {{< fig "14.26" >}}
 
+### Bleeding Disorders Caused by Vessel Wall Abnormalities（血管壁異常造成的出血）
+
+- 常見但通常輕微：**皮膚與黏膜點狀出血與紫斑**；血小板數與凝血檢查**多正常**
+- **感染**：腦膜炎雙球菌血症、立克次體、感染性心內膜炎 → 血管炎或 DIC
+- **藥物反應**：免疫複合體沉積造成的**過敏性血管炎**
+- <strong>壞血病（vitamin C 缺乏）</strong>與 **Ehlers-Danlos syndrome**：膠原缺陷使血管脆弱
+- **Cushing syndrome** 與老年：膠原支撐減少
+- **IgA vasculitis（Henoch-Schönlein purpura）**：兒童；可觸及紫斑（臀部、下肢）、關節痛、腹痛、腎絲球腎炎
+- **Hereditary hemorrhagic telangiectasia（遺傳性出血性微血管擴張症，Osler-Weber-Rendu）**：體染色體顯性（**ENG、ACVRL1**，TGF-β 路徑）；皮膚黏膜**擴張薄壁血管** → 反覆**鼻出血**、腸胃道出血；可合併肺、腦、肝的動靜脈畸形
+- **血管周圍類澱粉沉積**（AL 型）：眼周紫斑
+
+### Platelet Function Disorders（血小板功能異常）
+
+- **先天性**：
+  - **Bernard-Soulier syndrome**：**GpIb-IX** 缺乏 → 無法黏附到 vWF；**巨大血小板**、血小板數偏低
+  - **Glanzmann thrombasthenia**：**GpIIb-IIIa** 缺乏 → 無法聚集
+  - 儲存池缺陷：顆粒釋放異常
+- **後天性**：
+  - **Aspirin**：不可逆地抑制 **COX** → TXA2 減少（作用持續血小板壽命約 7–10 天）；其他 NSAIDs 可逆
+  - **尿毒症**：多種血小板功能缺陷
+  - 抗血小板藥物（clopidogrel 等）
+- 典型表現：**黏膜出血**（鼻出血、牙齦出血、月經過多）、皮膚瘀斑；**出血時間延長**而血小板數正常
+
+**HUS（溶血性尿毒症候群）**：
+- 與 TTP 同屬**血栓性微血管病變**：微血管病性溶血、血小板減少、器官（尤其**腎臟**）損傷
+- **典型 HUS**：兒童，**EHEC（O157:H7）Shiga-like toxin** 傷害內皮 → 血性腹瀉後急性腎衰竭；多可恢復
+- **非典型 HUS**：**補體調控蛋白**（factor H、I、CD46）缺陷 → 反覆發作，預後較差；以補體抑制劑（eculizumab）治療
+- TTP 與 HUS 的差別：TTP 以 **ADAMTS13 缺乏**、神經症狀為主；HUS 以腎衰竭為主、ADAMTS13 正常
+
+### Complications of Transfusion（輸血併發症）
+
+- **過敏反應**：多為輕微蕁麻疹；**IgA 缺乏者**若有抗 IgA 抗體可發生嚴重過敏性休克
+- **發燒性非溶血反應**：最常見；捐血者白血球釋放的細胞激素
+- **急性溶血反應**：**ABO 不相容**（多為人為錯誤）→ IgM 抗體與補體造成**血管內溶血**——發燒、寒顫、腰痛、血紅素尿、DIC、休克、腎衰竭
+- **延遲性溶血反應**：對先前接觸過的次要血型抗原產生 IgG 抗體，數天後血管外溶血
+- **TRALI（輸血相關急性肺損傷）**：輸血後 6 小時內的急性肺水腫；捐血者的抗 HLA 或抗嗜中性白血球抗體活化受者肺部嗜中性白血球；死亡率約 5%
+- **TACO**：輸液過多造成的循環超載
+- **感染**：細菌污染（血小板製品室溫保存風險最高）、病毒（現已極少）
+
 ### 瀰漫性血管內凝血（Disseminated Intravascular Coagulation，DIC）
 
 - **全身性凝血系統激活**→微血栓沉積於小血管（組織缺血、器官功能障礙）→**凝血因子與血小板耗竭**→**出血**
@@ -280,3 +352,7 @@ TocOpen: false
 - HIT 是 thrombosis > bleeding 的自體免疫疾病；TTP 由 ADAMTS13 缺乏引起（五聯症）
 - Hemophilia A/B 是 X 連鎖隱性因子 VIII/IX 缺乏；Hemarthrosis 是特徵性表現
 - DIC 是全身性凝血激活→微血栓+出血；根本病因治療是最關鍵的干預
+- 急性失血的危險是血容量不足；慢性失血造成缺鐵。MAHA（DIC、TTP、HUS、人工瓣膜）有裂片紅血球；溶血共同特徵為網狀紅血球上升、haptoglobin 下降
+- 純紅血球再生不良（胸腺瘤、parvovirus B19 再生不良危象）、骨髓痨性貧血（淚滴狀紅血球、leukoerythroblastosis）
+- 紅血球增多症：相對性（脫水）與絕對性（原發 PV 的 EPO 低；續發性缺氧或腫瘤分泌 EPO）
+- 血管壁出血（HHT、IgA vasculitis、壞血病）、血小板功能異常（Bernard-Soulier GpIb、Glanzmann GpIIb-IIIa、aspirin）、HUS（Shiga toxin 或補體異常）、輸血反應（ABO 急性溶血、TRALI）
