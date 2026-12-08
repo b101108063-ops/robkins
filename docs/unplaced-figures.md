@@ -2,19 +2,10 @@
 
 這些圖片目前放在各章最後的「原書圖片」區，因為筆記還沒有對應段落。補寫該主題後，把 `{{< fig "N.M" >}}` 移到新段落即可。
 
-共 52 張。
+共 43 張。
 
 | 章 | 圖號 | 原書圖說 |
 |---|---|---|
-| 01 | 1.12 | Receptor-mediated signaling |
-| 01 | 1.14 | Main components of the extracellular matrix (ECM) including collagens, mesenchym |
-| 01 | 1.15 | Extracellular matrix (ECM) components |
-| 01 | 1.16 | Collagen biosynthetic pathway |
-| 01 | 1.18 | Cell cycle landmarks |
-| 01 | 1.19 | Role of cyclins, cyclin-dependent kinases (CDKs) and CDK inhibitors phases of th |
-| 01 | 1.20 | Mechanisms regulating cell populations |
-| 01 | 1.21 | Embryonal stem (ES) cells |
-| 01 | 1.22 | Stem cell niches in various tissues |
 | 02 | 2.34 | Dystrophic calcification of the aortic valve |
 | 04 | 4.3 | Liver with chronic passive congestion and hemorrhagic necrosis |
 | 06 | 6.45 | Structure of amyloid |

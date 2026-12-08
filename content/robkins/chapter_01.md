@@ -293,6 +293,121 @@ Nuclear lamins 維持核形態並參與基因轉錄調控。Lamins 突變導致�
 由 six connexin 蛋白組成的 connexon（半通道）在兩相鄰細胞間配對，形成 1.5–2 nm 的親水性通道，允許離子、 nucleotides、胺基酸、維生素等小分子（<1 kDa）直接通過。在心肌組織中，gap junctions 使細胞間 Ca2+ 訊號同步傳遞，確保心肌以功能合胞體（functional syncytium）形式協調收縮。
 
 ---
+## Cellular Signaling（細胞訊息傳遞）
+
+細胞透過**受體**接收外界訊號，再經細胞內傳遞路徑改變基因表現與行為。
+
+**訊號的來源**：病原體與受損細胞（DAMPs、PAMPs）、細胞間接觸（黏附分子、Notch）、細胞外基質（integrin）、分泌型分子（生長因子、細胞激素、激素）
+
+**依作用距離分類**：
+- **Paracrine**：作用於鄰近細胞（如修復時的生長因子）
+- **Autocrine**：作用於分泌細胞本身（如淋巴球分泌 IL-2 促進自身增殖；腫瘤常利用）
+- **Synaptic**：神經元在突觸釋放神經傳導物質
+- **Endocrine**：激素經血液作用於遠處標的器官
+
+**受體種類**：
+
+| 受體 | 機轉 | 例子 |
+|---|---|---|
+| **細胞內受體** | 脂溶性配體穿過細胞膜，與受體結合後直接當**轉錄因子** | 類固醇、甲狀腺素、vitamin D、retinoids |
+| **受體酪胺酸激酶（RTK）** | 配體使受體二聚化、自我磷酸化 → 活化 **RAS–MAPK** 與 **PI3K–AKT** 路徑 | EGF、PDGF、insulin、VEGF 受體 |
+| **非受體型酪胺酸激酶相關受體** | 受體本身無激酶活性，招募細胞質激酶（如 **JAK–STAT**） | 多數細胞激素受體 |
+| **G 蛋白偶聯受體（GPCR）** | 七次跨膜；配體使 G 蛋白換上 GTP → **cAMP** 或 **IP₃／Ca²⁺** | 腎上腺素、組織胺、許多激素 |
+| **Notch、Wnt、Hedgehog** | 發育與幹細胞維持；Wnt 經 **β-catenin** 進核（受 APC 調控） | 腫瘤常見異常 |
+
+- 訊號最後多半匯集到**轉錄因子**（如 MYC、JUN、TP53），改變細胞增殖、分化或存活
+- 這些路徑的突變（例如 RAS 持續活化、APC 失去）是腫瘤的核心機制（見第 7 章）
+
+{{< fig "1.12" >}}
+
+### Growth Factors and Receptors（生長因子與受體）
+
+| 生長因子 | 主要來源 | 主要作用 |
+|---|---|---|
+| **EGF、TGF-α** | 巨噬細胞、角質細胞等 | 上皮細胞、肝細胞、纖維母細胞增殖 |
+| **HGF** | 纖維母細胞、內皮細胞 | 肝細胞與上皮細胞增殖、細胞移動 |
+| **VEGF** | 間質細胞（缺氧時大增） | **血管新生**、血管通透性 |
+| **PDGF** | 血小板、巨噬細胞、內皮細胞 | 纖維母細胞、平滑肌細胞趨化與增殖 |
+| **FGF** | 巨噬細胞、肥大細胞 | 血管新生、傷口修復 |
+| **TGF-β** | 血小板、巨噬細胞等 | **纖維化**（膠原合成）、抑制上皮增殖、抗發炎 |
+
+---
+
+## Extracellular Matrix（細胞外基質）
+
+ECM 不只是填充細胞間隙的支架，還負責**隔離生長因子**、提供細胞**附著與移動**的介面、**傳遞訊號**，並維持組織結構——組織修復能否完全再生，很大程度取決於 ECM 骨架是否完整。
+
+**兩種基本形式**：
+- **間質基質（interstitial matrix）**：細胞之間的空間，由**纖維性膠原**（I、III 型）、彈性蛋白、纖維連接蛋白、蛋白多醣組成；由纖維母細胞等間質細胞製造
+- **基底膜（basement membrane）**：上皮與內皮下方的特化片狀結構，主要為**非纖維性第 IV 型膠原**與 **laminin**
+
+{{< fig "1.14" >}}
+
+**主要成分**：
+- **纖維性結構蛋白**：
+  - **膠原（collagen）**：提供抗張力；I 型（皮膚、骨、肌腱）、II 型（軟骨）、III 型（血管、肉芽組織）、IV 型（基底膜）
+  - **彈性蛋白（elastin）**：提供彈性與回縮力，豐富於大血管、子宮、皮膚、韌帶；外圍由 **fibrillin** 微纖維支撐（**Marfan syndrome** 為 fibrillin-1 缺陷）
+- **含水凝膠**：<strong>蛋白多醣（proteoglycans）</strong>與 **hyaluronan**，吸水後提供抗壓性與潤滑，並結合儲存生長因子
+- **黏附醣蛋白**：**fibronectin**（連接 ECM 與細胞 integrin）、**laminin**（基底膜最多的醣蛋白）
+- 細胞以 **integrin** 與 ECM 相連，並經 integrin 把外界張力與訊號傳入細胞骨架
+
+{{< fig "1.15" >}}
+
+### Collagen Synthesis（膠原合成）
+
+- 細胞內：pro-α 鏈合成 → 離胺酸與脯胺酸**羥化**（需 **vitamin C**）→ 三股螺旋 procollagen → 分泌
+- 細胞外：切除兩端前胜肽 → 原纖維 → **lysyl oxidase** 形成交聯（需銅），提供抗張力
+- 相關疾病：**壞血病**（vitamin C 缺乏，羥化不足、傷口不癒、出血）、**osteogenesis imperfecta**（I 型膠原）、**Ehlers-Danlos syndromes**（膠原合成或修飾缺陷）
+
+{{< fig "1.16" >}}
+
+---
+
+## Maintaining Cell Populations（維持細胞族群）
+
+### Proliferation and the Cell Cycle（細胞增殖與細胞週期）
+
+- 細胞週期：**G₁**（準備）→ **S**（DNA 複製）→ **G₂** → **M**（分裂）；不分裂的靜止細胞處於 **G₀**
+- **Checkpoints（檢查點）**：
+  - **G₁/S**：DNA 複製前檢查 DNA 損傷；受損時由 **p53** 誘導 **p21** 使週期暫停修復，無法修復則凋亡
+  - **G₂/M**：分裂前確認 DNA 複製完整且無損傷
+- 驅動者：**cyclins** 與 **cyclin-dependent kinases（CDKs）** 結合後依序活化
+  - 關鍵步驟：**cyclin D–CDK4/6** 磷酸化 **RB** → RB 放開 **E2F** → 進入 S 期的基因轉錄
+- 抑制者：**CDK inhibitors（CDKIs）**
+  - **CIP/KIP 家族**：p21、p27、p57（廣泛抑制）
+  - **INK4 家族**：p16 等（專門抑制 cyclin D–CDK4/6）
+- 腫瘤幾乎都有 G₁/S 檢查點異常：cyclin D 或 CDK4 過度表現、**RB 或 p16 失去**、p53 失去（見第 7 章）
+
+{{< fig "1.18" >}}
+{{< fig "1.19" >}}
+
+### Regulation of Cell Number（細胞數目的調控）
+
+- 組織中的細胞數目由<strong>增殖、分化與死亡（凋亡）</strong>的平衡決定
+- 依增殖能力分三類組織：
+  - **持續分裂組織（labile）**：不斷流失與更新，如表皮、胃腸道上皮、造血細胞 → 損傷後易再生
+  - **穩定組織（stable）**：平時靜止（G₀），受刺激可再進入週期，如肝、腎、胰臟實質、纖維母細胞、平滑肌
+  - **永久組織（permanent）**：已終端分化、幾乎不再分裂，如**神經元**、**心肌細胞** → 損傷後只能以疤痕修復
+
+{{< fig "1.20" >}}
+
+### Stem Cells（幹細胞）
+
+- 兩大特性：**自我更新**（self-renewal）與**不對稱分裂**（一個子細胞保持幹細胞、一個走向分化）
+- **胚胎幹細胞（ES cells）**：來自囊胚內細胞團，**全能性（pluripotent）**，可分化為三個胚層的所有細胞
+- **成體（組織）幹細胞**：分化潛能較受限，存在於特定的<strong>幹細胞微環境（niche）</strong>中：
+  - 皮膚：毛囊隆突區（bulge）
+  - 腸道：隱窩底部
+  - 肝臟：Hering 管
+  - 角膜：角膜緣（limbus）
+  - 骨髓：造血幹細胞與間質幹細胞
+- **誘導性多能幹細胞（iPS cells）**：把少數轉錄因子（如 OCT3/4、SOX2、KLF4、MYC）導入分化細胞，使其回到多能狀態 → 疾病模型與再生醫學
+
+{{< fig "1.21" >}}
+{{< fig "1.22" >}}
+
+---
+
 ## Cellular Aging（細胞老化）
 
 ### 複製性衰老（Replicative Senescence）
@@ -327,20 +442,8 @@ Nuclear lamins 維持核形態並參與基因轉錄調控。Lamins 突變導致�
 - Plasma membrane 的磷脂雙分子層與整合膜蛋白共同執行識別、運輸與信號傳遞功能
 - Cytoskeleton（actin、intermediate filaments、microtubules）提供細胞結構支撐與運動能力
 - 細胞間連接（tight junctions、desmosomes、gap junctions）維護組織結構完整性與細胞通訊
+- 受體分為細胞內受體、受體酪胺酸激酶（RAS–MAPK、PI3K–AKT）、JAK–STAT、GPCR，以及 Notch／Wnt／Hedgehog 等發育路徑
+- ECM 分為間質基質（I、III 型膠原）與基底膜（IV 型膠原、laminin）；膠原羥化需 vitamin C，交聯需 lysyl oxidase
+- 細胞週期由 cyclin–CDK 驅動、CDKI（p21、p27、p16）抑制；cyclin D–CDK4/6 磷酸化 RB 是 G₁/S 關鍵
+- 組織依增殖能力分為 labile、stable、permanent；幹細胞具自我更新與不對稱分裂，存在於特定 niche
 - 細胞老化由 telomere 縮短與多種 stress 共同驅動，腫瘤細胞透過 telomerase 活化逃脫此限制
-
----
-
-## 原書圖片
-
-以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
-
-{{< fig "1.12" >}}
-{{< fig "1.14" >}}
-{{< fig "1.15" >}}
-{{< fig "1.16" >}}
-{{< fig "1.18" >}}
-{{< fig "1.19" >}}
-{{< fig "1.20" >}}
-{{< fig "1.21" >}}
-{{< fig "1.22" >}}
