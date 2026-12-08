@@ -2,7 +2,7 @@
 
 這些圖片目前放在各章最後的「原書圖片」區，因為筆記還沒有對應段落。補寫該主題後，把 `{{< fig "N.M" >}}` 移到新段落即可。
 
-共 43 張。
+共 24 張。
 
 | 章 | 圖號 | 原書圖說 |
 |---|---|---|
@@ -11,28 +11,9 @@
 | 06 | 6.45 | Structure of amyloid |
 | 06 | 6.46 | Pathogenesis of amyloidosis, showing the proposed mechanisms underlying |
 | 06 | 6.47 | Amyloidosis |
-| 09 | 9.1 | Climate change, past and future |
-| 09 | 9.2 | Human exposure to pollutants |
-| 09 | 9.3 | Xenobiotic metabolism |
-| 09 | 9.7 | Effects of smoking on survival |
-| 09 | 9.8 | The risk of lung cancer is determined by the number of cigarettes smoked |
-| 09 | 9.10 | Health consequences causally linked to smoking |
-| 09 | 9.14 | Effect of cocaine on neurotransmission |
-| 10 | 10.14 | The phenylalanine hydroxylase (PAH) system |
-| 10 | 10.15 | Top , CFTR from gene to protein |
-| 10 | 10.16 | CFTR chloride channel defect in the sweat ducts (top) causes increased patients  |
-| 10 | 10.18 | The many clinical manifestations of mutations in the cystic fibrosis Zabner J: P |
-| 10 | 10.19 | End-stage pancreatic disease in cystic fibrosis |
-| 10 | 10.20 | Lungs of a patient who died of cystic fibrosis |
 | 12 | 12.22 | Acute and chronic rheumatic heart disease |
 | 12 | 12.26 | Carcinoid heart disease |
 | 12 | 12.27 | Complications of artificial heart valves |
-| 13 | 13.36 | Polycythemia vera, spent phase |
-| 13 | 13.37 | Essential thrombocytosis |
-| 13 | 13.38 | Primary myelofibrosis (peripheral blood smear) |
-| 13 | 13.39 | Langerhans cell histiocytosis |
-| 13 | 13.40 | Normal splenic architecture |
-| 13 | 13.41 | Splenic infarcts |
 | 18 | 18.32 | Hepatolithiasis |
 | 18 | 18.37 | Von Meyenburg complex (bile duct hamartoma) |
 | 18 | 18.39 | Congenital hepatic fibrosis |
