@@ -14,7 +14,9 @@ TocOpen: false
 
 ---
 
-## Classes of Human Pathogens（人類病原體分類）
+## General Principles of Microbial Pathogenesis（微生物致病通則）
+
+### Classes of Human Pathogens（人類病原體分類）
 
 人體病原體可分為六大類（從最小到最大）：
 
@@ -29,9 +31,6 @@ TocOpen: false
 
 {{< fig "8.2" >}}
 
----
-## General Principles of Microbial Pathogenesis（微生物致病通則）
-
 ### 病原體致病的共同原則
 
 感染性疾病的發生需要三個要素：**傳染源（source）**、**傳播途徑（mode of transmission）**、與**易感宿主（susceptible host）**。
@@ -41,6 +40,48 @@ TocOpen: false
 1. **直接細胞損傷（Direct cell injury）**：病原體附著並進入宿主細胞，直接造成細胞死亡或功能障礙
 2. **毒素或酶的分泌（Toxin/enzyme secretion）**：病原體在遠處產生毒性分子，殺死細胞或降解組織成分
 3. **宿主免疫反應（Host immune response）**：針對病原體的免疫防禦在清除感染的同時，也造成附加的組織損傷（免疫病理學）
+
+### Routes of Entry and Spread（感染途徑與散布方式）
+
+#### 進入途徑
+
+| 途徑 | 正常防禦機制 | 突破防禦的致病菌 |
+|------|------------|---------------|
+| **皮膚** | 完整表皮、低 pH、脂肪酸、normal flora | *S. aureus*（經毛囊、汗腺侵入）；黴菌（經角蛋白侵入）；寄生蟲幼蟲（血吸蟲 cercariae、鉤蟲幼蟲）|
+| **呼吸道** | 黏液纖毛清除（mucociliary escalator）、alveolar macrophages、sIgA | *M. tuberculosis*（抵抗 alveolar macrophage 殺傷）；病毒（破坏纖毛上皮）；*Bordetella pertussis*（colonizes respiratory epithelium）|
+| **胃腸道** | 胃酸（pH <2）、膽鹽、黏液層、normal gut flora、sIgA | *V. cholerae*（耐胃酸，大量繁殖）；*Shigella*（侵犯腸道上皮）；寄生蟲卵/囊體 |
+| **泌尿生殖道** | 尿液沖洗（micturition）、低 pH（陰道）、正常的 lactobacilli | *E. coli*（泌尿道感染最常見）；*N. gonorrhoeae*；*Chlamydia trachomatis*|
+
+{{< fig "8.1" >}}
+
+#### 病原體的散布方式
+
+| 方式 | 機制 | 代表病原 |
+|------|------|---------|
+| **直接擴散（Direct extension）** | 病原體產生溶解酶（hyaluronidase、collagenase、proteases）→組織間蔓延 | *S. aureus*（hyaluronidase→蜂窩組織炎）；*Clostridium perfringens*（lecithinase/α-toxin→ gas gangrene）|
+| **淋巴/血行散布（Lymphatic/hematogenous spread）** | 進入淋巴系統或血液→遠處器官播散 | Poliovirus（viremia→CNS）；HBV（viremia→肝臟）；*M. tuberculosis*（經淋巴血行散布至全身）|
+| **神經元軸突運輸（Neural spread）** | 病毒或毒素逆行或順行運輸沿軸突 | Rabies virus（逆行至CNS）；VZV（逆行至 dorsal root ganglion →潛伏，再活化為帶狀皰疹）；HSV（也可在神經節潛伏）|
+
+{{< fig "8.11" >}}
+
+### How Microorganisms Cause Disease（微生物如何致病）
+
+#### 三種主要損傷機制
+
+1. **直接細胞死亡**：病原體附著並進入宿主細胞，直接干擾細胞功能或破壞細胞結構，導致細胞死亡
+2. **毒素或酶分泌**：外毒素在遠處殺死細胞或降解組織；內毒素（LPS）激活巨噬細胞與補體，產生全身性細胞激素風暴
+3. **宿主免疫反應**：病原體引發的免疫反應在清除感染的同時，造成附加組織損傷——這是許多感染性疾病病理變化的核心
+
+#### 免疫逃避機制
+
+| 策略 | 機制 | 例子 |
+|------|------|------|
+| **抗原變異（Antigenic variation）** | 基因層面產生表面抗原結構變異 | HIV（高突變率→envelope glycoprotein 持續變異）；*N. gonorrhoeae*（pili 蛋白改變）；*Trypanosoma*（表面 VSG 蛋白切換）|
+| **抗吞噬作用（Antiphagocytic mechanisms）** | 莢膜抑制吞噬；表面蛋白阻斷 opsonization | *S. pneumoniae*（莢膜）；*B. anthracis*（莢膜）|
+| **阻斷 phagosome-lysosome fusion** | 在吞噬細胞記憶體活，不與 lysosome 融合 | *M. tuberculosis*（阻止 E丹D1 與 phagosome 融合）；*Legionella* |
+| **干擾補體活化（Complement evasion）** | 表面蛋白抑制補體 cascade | *M. tuberculosis*（lipoarabinomannan）；*N. gonorrhoeae*（sialic acid 模擬）|
+| **干擾 IFN 途徑（Interferon pathway disruption）** | 病毒產生 IFN 受體同源物或抑制 JAK/STAT 途徿 | Vaccinia virus（分泌 IFN-α/β 受體同源物）；HCV（抑制 STAT-1 phosphorylation）|
+| **隱藏於免疫豁免區（Immune-privileged sites）** | 病毒在 CNS、眼部或睪丸等免疫抑制微環境中存活 | HSV 在 dorsal root ganglion 潛伏；CMV 在 monocyte/macrophage 中潛伏 |
 
 ### Viral Inclusions
 
@@ -56,7 +97,7 @@ TocOpen: false
 {{< fig "8.9" >}}
 {{< fig "8.12" >}}
 
-### 感染類型的臨床意義
+### Spectrum of Inflammatory Responses to Infection（感染的發炎反應型態）
 
 | 感染類型 | 機制 | 代表疾病與預後 |
 |---------|------|--------------|
@@ -66,7 +107,8 @@ TocOpen: false
 | **年齡/免疫依賴性表現（Immunodependent expression）** | 免疫狀態決定疾病表現與嚴重度 | CMV 在先天性感染（智能障礙）與免疫抑制宿主（視網膜炎、肺炎）的表現截然不同 |
 
 ---
-## Viruses（病毒）
+
+## Viral Infections（病毒感染）
 
 {{< fig "8.3" >}}
 
@@ -120,7 +162,8 @@ TocOpen: false
 {{< fig "8.13" >}}
 
 ---
-## Bacteria（細菌）
+
+## Bacterial Infections（細菌感染）
 
 ### 細胞壁結構與 Gram stain 分類
 
@@ -361,7 +404,8 @@ TocOpen: false
 {{< fig "8.40" >}}
 
 ---
-## Fungi（真菌）
+
+## Fungal Infections（真菌感染）
 
 ### 結構與分類
 
@@ -399,11 +443,14 @@ TocOpen: false
 {{< fig "8.45" >}}
 
 ---
-## Protozoa（原蟲）
+
+## Parasitic Infections（寄生蟲感染）
+
+### Protozoal Infections（原蟲感染）
 
 單細胞真核生物，是開發中國家疾病與死亡的主要原因，感染可分為腸道、血液/組織與細胞內三大類。
 
-### 重要原蟲性疾病
+#### 重要原蟲性疾病
 
 | 寄生蟲 | 疾病 | 致病機制與臨床特點 |
 |--------|------|-----------------|
@@ -428,12 +475,11 @@ TocOpen: false
 {{< fig "8.50" >}}
 {{< fig "8.51" >}}
 
----
-## Helminths（蠕蟲）
+### Metazoal Infections（蠕蟲感染）
 
 寄生蠕蟲是多細胞生物，具有複雜的生活史，在終宿主與一個或多個中間宿主之間交替。臨床表現與蟲體負荷（worm burden）直接相關。
 
-### 三大類蠕蟲
+#### 三大類蠕蟲
 
 | 類別 | 橫截面形狀 | 代表寄生蟲 |
 |------|-----------|---------|
@@ -441,7 +487,7 @@ TocOpen: false
 | **Cestodes（絛蟲）** | 扁形、分節 | 豬肉絛蟲（*Taenia solium*）、牛肉絛蟲（*Taenia saginata*）、棘球絛蟲（*Echinococcus granulosus*——包蟲囊腫）|
 | **Trematodes（吸蟲）** | 扁形、葉狀 | 肝吸蟲（*Clonorchis sinensis*）、血吸蟲（*Schistosoma mansoni/japonicum*）|
 
-### 重要蠕蟲感染
+#### 重要蠕蟲感染
 
 **鉤蟲感染（Hookworm）：**
 - 幼蟲經皮膚侵入（*Ancylostoma* 幼蟲也可經口感染）→ 幼蟲經血行至肺部，穿過肺泡至氣管，被吞嚥至腸道
@@ -471,51 +517,8 @@ TocOpen: false
 {{< fig "8.58" >}}
 
 ---
-## Routes of Entry and Spread（感染途徑與散布方式）
 
-### 進入途徑
-
-| 途徑 | 正常防禦機制 | 突破防禦的致病菌 |
-|------|------------|---------------|
-| **皮膚** | 完整表皮、低 pH、脂肪酸、normal flora | *S. aureus*（經毛囊、汗腺侵入）；黴菌（經角蛋白侵入）；寄生蟲幼蟲（血吸蟲 cercariae、鉤蟲幼蟲）|
-| **呼吸道** | 黏液纖毛清除（mucociliary escalator）、alveolar macrophages、sIgA | *M. tuberculosis*（抵抗 alveolar macrophage 殺傷）；病毒（破坏纖毛上皮）；*Bordetella pertussis*（colonizes respiratory epithelium）|
-| **胃腸道** | 胃酸（pH <2）、膽鹽、黏液層、normal gut flora、sIgA | *V. cholerae*（耐胃酸，大量繁殖）；*Shigella*（侵犯腸道上皮）；寄生蟲卵/囊體 |
-| **泌尿生殖道** | 尿液沖洗（micturition）、低 pH（陰道）、正常的 lactobacilli | *E. coli*（泌尿道感染最常見）；*N. gonorrhoeae*；*Chlamydia trachomatis*|
-
-{{< fig "8.1" >}}
-
-### 病原體的散布方式
-
-| 方式 | 機制 | 代表病原 |
-|------|------|---------|
-| **直接擴散（Direct extension）** | 病原體產生溶解酶（hyaluronidase、collagenase、proteases）→組織間蔓延 | *S. aureus*（hyaluronidase→蜂窩組織炎）；*Clostridium perfringens*（lecithinase/α-toxin→ gas gangrene）|
-| **淋巴/血行散布（Lymphatic/hematogenous spread）** | 進入淋巴系統或血液→遠處器官播散 | Poliovirus（viremia→CNS）；HBV（viremia→肝臟）；*M. tuberculosis*（經淋巴血行散布至全身）|
-| **神經元軸突運輸（Neural spread）** | 病毒或毒素逆行或順行運輸沿軸突 | Rabies virus（逆行至CNS）；VZV（逆行至 dorsal root ganglion →潛伏，再活化為帶狀皰疹）；HSV（也可在神經節潛伏）|
-
-{{< fig "8.11" >}}
-
----
-## How Microorganisms Cause Disease（微生物如何致病）
-
-### 三種主要損傷機制
-
-1. **直接細胞死亡**：病原體附著並進入宿主細胞，直接干擾細胞功能或破壞細胞結構，導致細胞死亡
-2. **毒素或酶分泌**：外毒素在遠處殺死細胞或降解組織；內毒素（LPS）激活巨噬細胞與補體，產生全身性細胞激素風暴
-3. **宿主免疫反應**：病原體引發的免疫反應在清除感染的同時，造成附加組織損傷——這是許多感染性疾病病理變化的核心
-
-### 免疫逃避機制
-
-| 策略 | 機制 | 例子 |
-|------|------|------|
-| **抗原變異（Antigenic variation）** | 基因層面產生表面抗原結構變異 | HIV（高突變率→envelope glycoprotein 持續變異）；*N. gonorrhoeae*（pili 蛋白改變）；*Trypanosoma*（表面 VSG 蛋白切換）|
-| **抗吞噬作用（Antiphagocytic mechanisms）** | 莢膜抑制吞噬；表面蛋白阻斷 opsonization | *S. pneumoniae*（莢膜）；*B. anthracis*（莢膜）|
-| **阻斷 phagosome-lysosome fusion** | 在吞噬細胞記憶體活，不與 lysosome 融合 | *M. tuberculosis*（阻止 E丹D1 與 phagosome 融合）；*Legionella* |
-| **干擾補體活化（Complement evasion）** | 表面蛋白抑制補體 cascade | *M. tuberculosis*（lipoarabinomannan）；*N. gonorrhoeae*（sialic acid 模擬）|
-| **干擾 IFN 途徑（Interferon pathway disruption）** | 病毒產生 IFN 受體同源物或抑制 JAK/STAT 途徿 | Vaccinia virus（分泌 IFN-α/β 受體同源物）；HCV（抑制 STAT-1 phosphorylation）|
-| **隱藏於免疫豁免區（Immune-privileged sites）** | 病毒在 CNS、眼部或睪丸等免疫抑制微環境中存活 | HSV 在 dorsal root ganglion 潛伏；CMV 在 monocyte/macrophage 中潛伏 |
-
----
-## Emerging and Reemerging Infections（新興與再浮現傳染病）
+## Emerging Infectious Diseases（新興傳染病）
 
 ### 新病原體的發現因素
 
@@ -533,6 +536,7 @@ TocOpen: false
 {{< fig "8.8" >}}
 
 ---
+
 ## Summary
 
 - 人類病原體分為六大類：prions、viruses、bacteria、fungi、protozoa、helminths；由小到大，由簡至繁
