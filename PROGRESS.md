@@ -37,6 +37,7 @@
 - 第 13 章新增 PV／ET／PMF 比較、Langerhans cell histiocytosis、脾臟（結構、脾腫大、梗塞、無脾）；本章圖片已全部歸位。
 - 第 10 章新增先天代謝異常與其他遺傳疾病（PKU、galactosemia、cystic fibrosis），遺傳機制與第 5 章互相參照；本章圖片已全部歸位。
 - 第 22 章新增女性生殖道感染與 PID、陰道（含 sarcoma botryoides）、子宮頸發炎與息肉；原本誤放在「外陰腫瘤」下的子宮頸癌移到新的 Cervix 節；本章圖片已全部歸位。
+- 第 21 章新增陰莖（尿道下裂／上裂、Bowen disease、鱗狀細胞癌）、膀胱先天異常（外翻、臍尿管）、尿道疾病，並刪除重複的「Summary: 膀胱」標題；本章圖片已全部歸位。
 
 ## 章節對照（Basic 24 章 → PBoD 29 章）
 
