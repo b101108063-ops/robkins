@@ -216,8 +216,6 @@ TocOpen: false
 
 ---
 
----
-
 ## Bleeding Disorders（止血與出血性疾病）
 
 ### 止血系統概述
