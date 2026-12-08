@@ -14,7 +14,40 @@ TocOpen: false
 
 前列腺部分說明 prostatitis 的分類、BPH（良性前列腺增生）的致病機制與臨床表現、以及 prostate adenocarcinoma——這是男性最常見的癌症之一，其發生與 androgen、TMPRSS2-ETS fusion genes、PI3K/AKT pathway activation 等分子改變密切相關。
 
-下泌尿道（膀胱、輸尿管、尿道）部分涵蓋 cystitis 的各種病因與形態學表現，以及 urothelial carcinoma（泌尿道上皮癌）——這是膀胱癌最主要的組織類型，強調膀胱癌的發生與 smoking、occupation exposures、TP53 mutation 等的關聯。最後介紹各種性傳染病（syphilis、gonorrhea、chlamydia、HSV、HPV 等）的臨床與病理表現。
+下泌尿道（膀胱、輸尿管、尿道）部分涵蓋 cystitis 的各種病因與形態學表現，以及 urothelial carcinoma（泌尿道上皮癌）——這是膀胱癌最主要的組織類型，強調膀胱癌的發生與 smoking、occupation exposures、TP53 mutation 等的關聯。陰莖部分涵蓋先天異常、Bowen disease 與鱗狀細胞癌。最後介紹各種性傳染病（syphilis、gonorrhea、chlamydia、HSV、HPV 等）的臨床與病理表現。
+
+---
+
+## Penis（陰莖）
+
+### Congenital Anomalies and Inflammation（先天異常與發炎）
+
+- **Hypospadias（尿道下裂）**：尿道開口在陰莖**腹側**，較常見（約 1/300 男嬰）；常合併隱睪
+- **Epispadias（尿道上裂）**：開口在**背側**，較少見，常合併**膀胱外翻**
+- 兩者都可能造成尿路阻塞、感染與不孕
+- **Phimosis（包莖）**：包皮口太小無法後翻；易積垢、感染，與陰莖癌風險上升相關
+- **Balanoposthitis（龜頭包皮炎）**：衛生不佳或未割包皮者，常見 Candida、厭氧菌、Gardnerella、化膿菌
+
+### Neoplasms（腫瘤）
+
+- **Condyloma acuminatum**：HPV 6、11 造成的良性疣狀病灶（見性傳染病一節）
+- **Carcinoma in situ**：
+  - **Bowen disease**：中年以上男性，陰莖體或陰囊上**單一、界線清楚的灰白色斑塊**；約 10% 進展為浸潤性鱗狀細胞癌
+  - **Bowenoid papulosis**：較年輕、性活躍男性，**多發**紅褐色丘疹；與 HPV-16 相關，組織學與 Bowen disease 相同，但多自行消退、幾乎不轉為浸潤癌
+- **Invasive squamous cell carcinoma（浸潤性鱗狀細胞癌）**：
+  - 多在 40–70 歲，**未割包皮**者風險顯著較高（包皮垢與慢性刺激）
+  - 約一半與 **HPV（主要 HPV-16）** 相關；吸菸也增加風險
+  - 常起於**龜頭或包皮內側**，呈灰白、結痂的丘疹，進而潰瘍或形成菜花狀腫塊
+  - 轉移先到**腹股溝淋巴結**；預後取決於分期
+
+{{< fig "21.13" >}}
+{{< fig "21.14" >}}
+
+### Summary: 陰莖
+
+- 尿道下裂（腹側）較常見；尿道上裂（背側）常合併膀胱外翻。
+- Bowen disease 為單一斑塊、約 10% 轉為浸潤癌；bowenoid papulosis 多發、年輕、HPV-16、多自行消退。
+- 陰莖鱗狀細胞癌與未割包皮、HPV-16、吸菸相關，先轉移到腹股溝淋巴結。
 
 ---
 
@@ -252,6 +285,15 @@ BPH 是前列腺增生的常見原因，由基質與腺體元素增殖引起。
 
 ### 膀胱
 
+#### 先天異常（Congenital Anomalies）
+
+- **Vesicoureteral reflux（膀胱輸尿管逆流）**：最常見且最重要的先天異常，是兒童腎盂腎炎與腎臟疤痕的主因（見第 20 章）
+- **Exstrophy of the bladder（膀胱外翻）**：下腹壁與膀胱前壁發育缺陷，膀胱黏膜直接暴露於體表；易感染，暴露的黏膜可發生腺性化生，日後**腺癌**風險上升；常合併尿道上裂
+- **Urachal anomalies（臍尿管異常）**：臍尿管未閉合可形成瘻管或囊腫，殘留處可發生腺癌
+- **Diverticula（憩室）**：先天或後天（前列腺肥大等長期阻塞）
+
+{{< fig "21.2" >}}
+
 #### Cystitis
 
 - **細菌性膀胱炎**：常見，尤其女性；最常見致病菌是大腸桿菌
@@ -310,6 +352,14 @@ BPH 是前列腺增生的常見原因，由基質與腺體元素增殖引起。
 {{< fig "21.7" >}}
 {{< fig "21.8" >}}
 {{< fig "21.9" >}}
+
+### 尿道（Urethra）
+
+- **Urethritis（尿道炎）**：常見淋菌與非淋菌性（披衣菌等）感染；**reactive arthritis**（關節炎、結膜炎、尿道炎）可伴隨出現
+- **Urethral caruncle（尿道肉阜）**：老年女性尿道口的發炎性息肉狀病灶，易出血疼痛，切除即可
+- **Carcinoma of the urethra（尿道癌）**：少見；**近端**多為泌尿上皮癌，**遠端**多為鱗狀細胞癌；可呈外生性菜花狀生長
+
+{{< fig "21.11" >}}
 
 ### Summary: 膀胱
 
@@ -461,14 +511,3 @@ HPV 導致：
 - 原發感染可能無症狀或引起疼痛性皰疹病變
 - **HPV** 引起尖圭濕疣、癌前病變與侵襲性癌症
 - HPV 疫苗有望減少 HPV 相關癌症
-
----
-
-## 原書圖片
-
-以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
-
-{{< fig "21.2" >}}
-{{< fig "21.11" >}}
-{{< fig "21.13" >}}
-{{< fig "21.14" >}}

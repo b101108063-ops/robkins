@@ -78,6 +78,31 @@ TocOpen: false
 
 {{< fig "27.6" >}}
 
+### 周邊神經鞘腫瘤（Peripheral Nerve Sheath Tumors）
+
+多數由 **Schwann 細胞**分化而來；**S-100** 陽性。
+
+- **Schwannoma（神經鞘瘤）**：
+  - 良性、**有被膜**、偏心生長在神經旁，可將神經推到一側
+  - 組織學兩區：**Antoni A**（細胞密集，梭形細胞核排成柵欄狀，形成 **Verocay bodies**）與 **Antoni B**（細胞稀疏、疏鬆黏液樣）
+  - 好發：**第 VIII 對腦神經（前庭神經）**——小腦橋腦角的 **vestibular schwannoma（聽神經瘤）**，造成聽力喪失與耳鳴
+  - 多為散發，**NF2** 失去；**雙側前庭神經鞘瘤是 neurofibromatosis type 2 的特徵**
+  - 惡性轉變極罕見
+- **Neurofibroma（神經纖維瘤）**：
+  - **無被膜**，腫瘤與神經纖維混在一起，無法單獨剝除
+  - 組成：Schwann 細胞、類神經束膜細胞、纖維母細胞與肥大細胞，基質疏鬆、膠原呈「**碎胡蘿蔔狀**」
+  - **局部皮膚型**：最常見，散發，良性
+  - **叢狀神經纖維瘤（plexiform neurofibroma）**：侵犯大神經的多條神經束，觸感像「**一袋蟲**」；**幾乎是 NF1 的特徵**；可轉為**惡性周邊神經鞘瘤（MPNST）**
+- **Neurofibromatosis type 1（NF1）**：
+  - 體染色體顯性，**NF1** 基因（neurofibromin，RAS 的負調控因子）
+  - 多發神經纖維瘤、**café-au-lait 斑**、腋下雀斑、虹膜 **Lisch nodules**、視神經神經膠瘤、骨骼病變
+- **Neurofibromatosis type 2（NF2）**：
+  - 體染色體顯性，**NF2** 基因（merlin）
+  - **雙側前庭神經鞘瘤**、多發**腦膜瘤**、脊髓室管膜瘤
+- **Malignant peripheral nerve sheath tumor（MPNST）**：高度惡性肉瘤；約一半發生在 NF1 患者（多由叢狀神經纖維瘤轉變）；預後差
+
+{{< fig "27.14" >}}
+
 ### Summary: 周邊神經疾病
 
 - **軸突性**與**脫髓鞘性**周邊神經病變可根據臨床與病理特徵區分；部分疾病顯示混合模式
@@ -266,11 +291,3 @@ TocOpen: false
 - **離子通道肌病**是由離子通道突變引起的疾病
 - **粒線體肌病**由粒線體或核基因組突變引起，表現為近端無力與多系統疾病
 - **發炎性肌病**（Polymyositis、Dermatomyositis、Inclusion body myositis）是自體免疫或特發性肌肉炎症
-
----
-
-## 原書圖片
-
-以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
-
-{{< fig "27.14" >}}

@@ -12,6 +12,43 @@ TocOpen: false
 
 本章依解剖位置介紹女性生殖道疾病：外陰（lichen sclerosus、lichen simplex chronicus、condyloma）、子宮頸（HPV 與 cervical neoplasia——高危險型 HPV 16/18 的 E6/E7 蛋白分別抑制 p53 與 RB）、子宮體（endometritis、endometriosis、endometrial hyperplasia 與 carcinoma、leiomyoma）、卵巢（囊腫、PCOS、上皮性／生殖細胞／性索-間質腫瘤）以及妊娠相關疾病（gestational trophoblastic disease）。
 
+{{< fig "22.1" >}}
+
+---
+
+## Infections（女性生殖道感染）
+
+### Lower Genital Tract Infections（下生殖道感染）
+
+- **常見且多為輕微**的感染：
+  - **Candida**：最常見的外陰陰道炎之一；白色乳酪狀分泌物、搔癢；危險因子為糖尿病、抗生素、懷孕、口服避孕藥
+  - **Trichomonas vaginalis**：性傳染；黃綠色泡沫狀分泌物，子宮頸可見「**草莓狀**」點狀出血
+  - **Gardnerella vaginalis**（細菌性陰道病）：灰白、魚腥味分泌物；抹片見 **clue cells**
+- **Herpes simplex virus（HSV-2 為主）**：外陰、陰道、子宮頸的疼痛性水泡與潰瘍；初次感染症狀最重，之後潛伏於神經節而反覆發作；**懷孕末期的活動性感染**可經產道傳給新生兒，是剖腹產的適應症
+- **Molluscum contagiosum**：痘病毒；性接觸或密切接觸傳染；**中央凹陷的珍珠狀丘疹**，表皮細胞內有大型嗜酸性包涵體（**molluscum bodies**）
+- **HPV**：見「外陰腫瘤」與「子宮頸」
+- 其他性傳染病（梅毒、淋病、披衣菌）見第 21 章
+
+{{< fig "22.3" >}}
+
+### Pelvic Inflammatory Disease（骨盆腔發炎，PID）
+
+- 感染從**下生殖道上行**，侵犯子宮內膜、**輸卵管**、卵巢與骨盆腔腹膜
+- 病原：**Neisseria gonorrhoeae**、**Chlamydia trachomatis** 最常見；其他為多菌混合（產後、流產後、子宮內避孕器相關多為葡萄球菌、鏈球菌、厭氧菌）
+- **形態學**：
+  - 急性**化膿性輸卵管炎（salpingitis）**：輸卵管黏膜與管壁嗜中性白血球浸潤，管腔充滿膿
+  - **輸卵管卵巢膿瘍（tubo-ovarian abscess）**
+  - 慢性期：輸卵管纖維化、**黏連**、閉塞 → 輸卵管積水
+- **臨床**：下腹痛、發燒、子宮頸舉痛、陰道分泌物
+- **併發症**：**不孕**、**子宮外孕**、慢性骨盆腔疼痛、腹膜炎、菌血症（如淋菌性關節炎）、Fitz-Hugh-Curtis（肝周炎）
+
+{{< fig "22.4" >}}
+
+### Summary: 女性生殖道感染
+
+- 下生殖道常見 Candida、Trichomonas（草莓狀子宮頸）、Gardnerella（clue cells）；HSV 造成疼痛性潰瘍，懷孕末期活動性感染需剖腹產；molluscum 呈中央凹陷丘疹與 molluscum bodies。
+- PID 多由淋菌與披衣菌上行感染，造成化膿性輸卵管炎與輸卵管卵巢膿瘍，後遺症為不孕與子宮外孕。
+
 ---
 
 ## Vulva（外陰）
@@ -89,7 +126,33 @@ TocOpen: false
 
 {{< fig "22.6" >}}
 
-### 子宮頸癌
+## Vagina（陰道）
+
+陰道原發疾病少見，多數是鄰近器官（子宮頸、外陰、膀胱、直腸）病變的延伸。
+
+- **發育異常**：先天陰道缺如或中隔（雙陰道），與 Müllerian 管發育異常相關
+- **Vaginal intraepithelial neoplasia 與鱗狀細胞癌**：極少見，與 HPV 相關；多數陰道癌是子宮頸癌或外陰癌延伸而來
+- **Clear cell adenocarcinoma**：與母親懷孕時使用 **diethylstilbestrol（DES）** 相關的年輕女性腫瘤，前驅病灶為 **vaginal adenosis**（陰道內出現腺上皮）
+- **Embryonal rhabdomyosarcoma（sarcoma botryoides，葡萄狀肉瘤）**：
+  - **5 歲以下女童**
+  - 腫瘤在黏膜下生長，形成**葡萄串狀**、柔軟的息肉狀腫塊，可從陰道口突出
+  - 上皮下有一層密集的腫瘤細胞帶（**cambium layer**）；細胞朝骨骼肌分化（desmin、myogenin 陽性）
+  - 治療：手術加化療，預後尚可
+
+{{< fig "22.11" >}}
+
+---
+
+## Cervix（子宮頸）
+
+### Inflammations and Endocervical Polyps（發炎與子宮頸內膜息肉）
+
+- **Acute and chronic cervicitis**：極常見；轉化區（transformation zone）的柱狀上皮暴露在陰道酸性環境下，產生**鱗狀上皮化生**與輕度發炎；淋菌、披衣菌、HSV 等可造成明顯子宮頸炎
+- **Endocervical polyps**：良性、外生性病灶，起於子宮頸管；由**緻密纖維基質**被覆**子宮頸內膜柱狀上皮**組成，常有黏液腺擴張與發炎；可造成不規則陰道出血；**單純切除**即可治癒，無惡性潛能
+
+{{< fig "22.13" >}}
+
+### Cervical Neoplasia（子宮頸癌與前驅病灶）
 
 **流行病學**：
 - 全球女性**第四常見癌症**；美國女性第四大癌症死因
@@ -361,15 +424,3 @@ TocOpen: false
 - **葡萄胎疾病**起因於**父親染色體**對孕體的異常貢獻
 - **部分葡萄胎**是**三倍體**；**完全葡萄胎**是**雙倍體**，所有染色體都是父親的
 - **絨毛膜癌**是**高度侵襲性且常轉移**，但**對化療高度敏感**且多數可治愈
-
----
-
-## 原書圖片
-
-以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
-
-{{< fig "22.1" >}}
-{{< fig "22.3" >}}
-{{< fig "22.4" >}}
-{{< fig "22.11" >}}
-{{< fig "22.13" >}}

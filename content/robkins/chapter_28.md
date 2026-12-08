@@ -10,7 +10,7 @@ TocOpen: false
 
 ## 章節導讀
 
-本章節介紹中樞神經系統的病理學。內容涵蓋 CNS 細胞病理學（神經元損傷、星狀細胞與寡樹突膠細胞反應、微膠質細胞）、腦水腫與腦疝脫、腦血管疾病（缺血性中風、顱內出血、蛛網膜下腔出血）、創傷（brain contusions、diffuse axonal injury、epidural/subdural hematoma）與先天畸形（neural tube defects、CNS 感染）。
+本章節介紹中樞神經系統的病理學。內容涵蓋 CNS 細胞病理學（神經元損傷、星狀細胞與寡樹突膠細胞反應、微膠質細胞）、腦水腫與腦疝脫、腦血管疾病（缺血性中風、顱內出血、蛛網膜下腔出血）、創傷（brain contusions、diffuse axonal injury、epidural/subdural hematoma）、先天畸形（neural tube defects）、CNS 感染、prion diseases、脫髓鞘疾病（multiple sclerosis）、神經退化性疾病（Alzheimer、FTLD、Parkinson、Huntington、ALS）、遺傳與後天代謝疾病，以及 CNS 腫瘤。
 
 **腦血管疾病**是考試重點：缺血性中風的兩個主要機制——血栓性與栓塞性——以及 lacunar infarcts、intracerebral hemorrhage、subarachnoid hemorrhage 與 saccular aneurysm 的臨床與病理特徵。CNS 創傷涵蓋 coup/contrecoup injuries、diffuse axonal injury、epidural hematoma（middle meningeal artery 撕裂）與 subdural hematoma（bridging veins 撕裂）。
 
@@ -263,6 +263,167 @@ TocOpen: false
 - **急性化膿性腦膜炎**由細菌引起，CSF 顯示嗜中性粒細胞、蛋白質升高與葡萄糖減少
 - **腦膿腫**可由血行傳播、局部延伸或直接植入引起
 - **病毒性腦膜炎**通常是自限性
+## Prion Diseases（普利昂疾病）
+
+- 由**錯誤摺疊的 prion protein（PrP）** 造成的傳染性海綿狀腦病
+- **致病機轉**：正常 PrPc（α-螺旋為主）轉變為致病的 **PrPsc（β-摺板為主）**；PrPsc 能把正常 PrPc 「模板化」轉成 PrPsc，形成連鎖反應，並且**抵抗蛋白酶**與一般消毒方式
+- 來源：
+  - **散發型 CJD**（約 85%，最常見）
+  - **家族型**：PRNP 基因突變（包括 fatal familial insomnia、Gerstmann-Sträussler-Scheinker）
+  - **醫源性**：角膜移植、硬腦膜移植、污染的手術器械、人類生長激素
+  - **Variant CJD（vCJD）**：與牛海綿狀腦病（狂牛症）相關，年輕患者
+- **形態學**：神經元與神經膠細胞內**海綿狀變化（spongiform change）**——灰質中大小不一的空泡；**無發炎反應**；vCJD 可見類澱粉 **kuru plaques**
+- **臨床**：**快速進展的失智**（數個月內）、**驚嚇性肌陣攣（startle myoclonus）**、運動失調；EEG 週期性尖波；致死
+
+{{< fig "28.33" >}}
+{{< fig "28.34" >}}
+
+---
+
+## Demyelinating Diseases（脫髓鞘疾病）
+
+### Multiple Sclerosis（多發性硬化症）
+
+- **最常見的脫髓鞘疾病**；自體免疫攻擊 CNS 髓鞘；好發 20–40 歲、**女性**多於男性；高緯度地區盛行率較高
+- 機轉：**Th1 與 Th17** 細胞反應攻擊髓鞘抗原；與 **HLA-DRB1*15:01** 相關，EBV 感染與低 vitamin D 也可能參與
+- **形態學**：
+  - 白質中界線清楚、灰褐色的**斑塊（plaques）**，常在**側腦室周圍**、視神經、腦幹、脊髓
+  - 活動性斑塊：髓鞘崩解、巨噬細胞吞噬髓鞘碎屑、血管周圍淋巴球浸潤；**軸突相對保留**
+  - 非活動性斑塊：膠質增生，少有發炎
+- **臨床**：**時間與空間上多發**的神經學症狀，常呈**復發緩解**病程
+  - 單側視力喪失（**視神經炎**）、腦幹症狀（核間性眼肌麻痺）、感覺異常、肢體無力、膀胱功能障礙
+  - 腦脊髓液 **IgG 增加、寡株帶（oligoclonal bands）**
+- **Neuromyelitis optica（NMO）**：雙側視神經炎與脊髓炎，抗 **aquaporin-4** 抗體，與 MS 是不同疾病
+
+---
+
+## Neurodegenerative Diseases（神經退化性疾病）
+
+共同特徵：**特定神經元群漸進性流失**，並常有**錯誤摺疊蛋白堆積**（因此多稱 proteinopathy）。
+
+| 疾病 | 堆積蛋白 | 受影響區域 | 主要表現 |
+|---|---|---|---|
+| Alzheimer disease | **Aβ**（斑塊）＋ **tau**（纏結） | 大腦皮質、海馬迴 | 失智 |
+| Frontotemporal lobar degeneration | **tau** 或 **TDP-43** | 額葉、顳葉 | 人格與語言改變 |
+| Parkinson disease | **α-synuclein** | 黑質 | 運動障礙 |
+| Multiple system atrophy | α-synuclein（**寡樹突膠細胞**內） | 黑質紋狀體、橄欖橋腦小腦 | 帕金森、小腦、自律神經症狀 |
+| Huntington disease | **huntingtin**（CAG 擴增） | 紋狀體（尾核） | 舞蹈症、失智 |
+| ALS | TDP-43、SOD1 等 | 上下運動神經元 | 肌無力、萎縮 |
+
+### Alzheimer Disease（阿茲海默症）
+
+- **最常見的失智原因**；年齡是最大危險因子，65 歲後每 5 年盛行率約倍增
+- **致病機轉——類澱粉假說**：
+  - **APP**（amyloid precursor protein）被 β-secretase 與 **γ-secretase** 切割 → 產生易聚集的 **Aβ42**
+  - Aβ 寡聚體具神經毒性，並促進 **tau 過度磷酸化**、形成纏結
+  - 遺傳：早發家族型為 **APP、PSEN1、PSEN2** 突變；**Down syndrome**（APP 在第 21 號染色體）在 40 歲後幾乎都出現病變；晚發型最重要的危險基因是 **APOE ε4**
+- **形態學**：
+  - 大體：**皮質萎縮**（額、顳、頂葉），腦溝變寬、腦室代償性擴大（ex vacuo hydrocephalus）
+  - **Neuritic（senile）plaques**：細胞外，以 **Aβ 類澱粉**為核心，周圍是異常神經突起
+  - **Neurofibrillary tangles**：神經元細胞內的**過度磷酸化 tau** 纖維束（火焰狀）；分布與臨床嚴重度相關，從內嗅皮質、海馬迴開始
+  - **Cerebral amyloid angiopathy**：Aβ 沉積在血管壁 → 葉性腦出血風險
+- **臨床**：隱伏起病的**記憶障礙** → 語言、視空間、執行功能退化 → 完全失能；病程 5–10 年，多死於感染等併發症
+
+{{< fig "28.35" >}}
+{{< fig "28.36" >}}
+{{< fig "28.37" >}}
+
+### Frontotemporal Lobar Degenerations（額顳葉退化症）
+
+- 以**額葉與顳葉**局部萎縮為主，常較 Alzheimer **早發**（50–60 歲）
+- 表現：**行為與人格改變**（失去社會抑制）或**語言障礙**（primary progressive aphasia），記憶相對保留
+- 依堆積蛋白分：**FTLD-tau**（含 **Pick disease**——圓形 **Pick bodies**）、**FTLD-TDP**（部分與 ALS 重疊，**C9orf72** 重複擴增）
+
+{{< fig "28.38" >}}
+
+### Parkinson Disease（巴金森氏症）
+
+- **黑質緻密部多巴胺神經元**流失 → 紋狀體多巴胺不足
+- 遺傳型與 **α-synuclein（SNCA）**、**LRRK2**、parkin、PINK1 等基因相關（與粒線體品質控制有關）
+- **形態學**：
+  - 大體：**黑質與藍斑核蒼白**（失去色素神經元）
+  - 殘存神經元內有 **Lewy bodies**——嗜伊紅、圓形、帶淡色暈的細胞質包涵體，主要成分為 **α-synuclein**
+- **臨床**：**靜止型顫抖**、**僵直**、**動作遲緩**、姿勢不穩；面具臉、小碎步；對 L-DOPA 有反應但效果隨時間減弱
+- 部分病人晚期出現失智；**Lewy body dementia**：早期就有失智，伴隨視幻覺、認知波動與帕金森症狀
+
+{{< fig "28.39" >}}
+
+### Multiple System Atrophy（多系統退化症）
+
+- α-synuclein 堆積在**寡樹突膠細胞**（glial cytoplasmic inclusions），不同於 Parkinson 在神經元
+- 侵犯三個系統：**黑質紋狀體**（帕金森症狀）、**橄欖橋腦小腦**（運動失調）、**自律神經**（姿勢性低血壓、尿失禁）
+- 對 L-DOPA 反應差
+
+{{< fig "28.40" >}}
+
+### Huntington Disease（亨丁頓舞蹈症）
+
+- **體染色體顯性**，第 4 號染色體 **HTT** 基因 **CAG 三核苷酸重複擴增**（>36 次）
+- **Anticipation**：重複次數在**父系遺傳**時容易增加 → 下一代更早發病
+- 突變 huntingtin 造成轉錄失調、粒線體功能障礙
+- **形態學**：**尾核與殼核嚴重萎縮** → 側腦室額角擴大（呈箱形）；中型棘狀神經元流失、膠質增生
+- **臨床**：30–50 歲發病，**舞蹈症**（不自主快速動作）、精神症狀（憂鬱、**自殺**風險高）、進行性失智；病程約 15 年
+
+{{< fig "28.41" >}}
+
+### Amyotrophic Lateral Sclerosis（肌萎縮性脊髓側索硬化症）
+
+- **上運動神經元**（皮質脊髓徑）與**下運動神經元**（脊髓前角、腦幹運動核）同時退化
+- 多為散發；家族型與 **SOD1**、**C9orf72**、TARDBP（TDP-43）、FUS 突變相關
+- **形態學**：脊髓**前根變細**、前角運動神經元流失；**外側皮質脊髓徑**髓鞘流失（側索硬化）；受影響肌肉呈神經性萎縮
+- **臨床**：不對稱的手部無力與肌肉萎縮、**肌束顫動**（下運動神經元），合併**痙攣、反射亢進**（上運動神經元）；**眼外肌與括約肌通常保留**；最終因呼吸肌無力死亡，多在 2–5 年內
+
+{{< fig "28.42" >}}
+
+### Summary: 神經退化性疾病
+
+- Alzheimer：Aβ 斑塊 + tau 纏結；APP／PSEN1／PSEN2（早發）、APOE ε4（晚發）、Down syndrome；皮質萎縮、記憶障礙起始。
+- FTLD：額顳葉萎縮、行為或語言障礙；tau（Pick bodies）或 TDP-43（C9orf72）。
+- Parkinson：黑質多巴胺神經元流失、Lewy bodies（α-synuclein）；顫抖、僵直、動作遲緩。MSA：α-synuclein 在寡樹突膠細胞。
+- Huntington：CAG 擴增、父系 anticipation、尾核萎縮、舞蹈症加精神症狀。
+- ALS：上下運動神經元同時退化，眼外肌與括約肌保留。
+
+---
+
+## Genetic Metabolic Diseases（遺傳代謝疾病）
+
+### Leukodystrophies（白質失養症）
+
+- 髓鞘**合成或維持**異常的遺傳疾病，造成**瀰漫性**白質受損（相對於 MS 的斑塊狀）
+- **Krabbe disease**：體染色體隱性，**galactocerebrosidase** 缺乏 → 毒性的 psychosine 堆積破壞寡樹突膠細胞；白質中可見多核的 **globoid cells**（吞噬 galactocerebroside 的巨噬細胞）；嬰兒期快速惡化
+- **Metachromatic leukodystrophy**：**arylsulfatase A** 缺乏，sulfatide 堆積，組織呈異染性
+- **Adrenoleukodystrophy**：**X-linked**，ABCD1 突變 → **極長鏈脂肪酸**無法代謝；合併**腎上腺功能不足**
+
+{{< fig "28.43" >}}
+
+---
+
+## Acquired Metabolic and Toxic Disturbances（後天代謝與中毒性疾病）
+
+### Nutritional Diseases（營養缺乏）
+
+- **Thiamine（B1）缺乏**：常見於**酒精成癮**者
+  - **Wernicke encephalopathy**：急性**意識混亂、眼肌麻痺、運動失調**三聯徵；**乳頭體**、第三與第四腦室周圍出血壞死；及時給 thiamine 可逆轉
+  - **Korsakoff syndrome**：不可逆的**近期記憶喪失**與**虛談（confabulation）**，與視丘背內側核受損相關
+- **Vitamin B12 缺乏**：**亞急性聯合變性（subacute combined degeneration）**——脊髓**後柱**（本體感覺、振動覺）與**側柱**（痙攣、無力）髓鞘退化；可在貧血出現前發生
+
+### Toxic Disorders（中毒）
+
+- **酒精**：長期飲酒造成**小腦前上蚓部萎縮**（alcoholic cerebellar degeneration）→ 軀幹運動失調、寬基步態；顆粒細胞與 Purkinje 細胞流失
+- **一氧化碳**：選擇性損傷**蒼白球**與皮質、海馬迴
+- **甲醇**：視網膜神經節細胞與**殼核**壞死
+- **放射線與化療**：延遲性白質壞死
+
+{{< fig "28.44" >}}
+
+### Summary: 代謝與中毒
+
+- Krabbe：galactocerebrosidase 缺乏、globoid cells；adrenoleukodystrophy：X-linked、極長鏈脂肪酸、腎上腺功能不足。
+- Wernicke（可逆三聯徵、乳頭體）→ Korsakoff（不可逆記憶喪失與虛談），都與 thiamine 缺乏相關。
+- B12 缺乏：脊髓後柱與側柱退化；酒精：小腦前上蚓部萎縮。
+
+---
+
 ## CNS Tumors（CNS 腫瘤）
 
 ### 星狀細胞腫瘤
@@ -306,30 +467,47 @@ TocOpen: false
 
 {{< fig "28.50" >}}
 
+### Medulloblastoma（髓母細胞瘤）
+
+- **兒童最常見的惡性腦腫瘤**之一，屬胚胎性腫瘤，幾乎都在**小腦**（兒童多在中線蚓部）
+- 組織學：**小而藍、核質比極高**的細胞密集排列，可見 **Homer Wright 菊花狀排列**；核分裂多
+- 分子分型：**WNT 活化型**（預後最好）、**SHH 活化型**、第 3 群（常 **MYC 擴增**，預後最差）、第 4 群
+- 臨床：壓迫第四腦室 → **水腦症**、步態不穩；易經腦脊髓液播散（drop metastasis）
+- **對放射線高度敏感**；結合手術、放療、化療後，5 年存活率可達 75% 左右
+
+{{< fig "28.51" >}}
+
+### Primary CNS Lymphoma（原發性 CNS 淋巴瘤）
+
+- 多為**瀰漫性大型 B 細胞淋巴瘤**；免疫不全者（如 HIV）幾乎都與 **EBV** 相關
+- 常多發、位於深部白質與腦室周圍；腫瘤細胞**圍繞血管**生長
+- 對類固醇有短暫反應；預後不佳
+
+### Meningioma（腦膜瘤）
+
+- 源自**蛛網膜帽細胞**（meningothelial cell），多為**良性**，好發成年**女性**
+- 與 **NF2** 基因失去相關（第 2 型神經纖維瘤症常見多發腦膜瘤）；腫瘤表現**黃體素受體**，懷孕時可能長大
+- **形態學**：
+  - 附著於硬腦膜、**壓迫而不侵入**腦實質的圓形腫塊
+  - 細胞排成**漩渦狀（whorls）**，常見**砂粒體（psammoma bodies）**
+  - 大多為 WHO grade I；非典型（grade II）與退行性（grade III）復發與侵犯風險較高；侵犯腦實質即屬 grade II 以上
+- 臨床：生長緩慢，症狀來自壓迫（頭痛、癲癇、局部神經學缺損）；手術切除為主
+
+{{< fig "28.52" >}}
+
+### Metastatic Tumors（轉移性腫瘤）
+
+- **約占顱內腫瘤的一半**，比原發腦腫瘤更常見
+- 最常見來源：**肺癌、乳癌、黑色素瘤、腎細胞癌、大腸癌**
+- 典型位置在**灰白質交界處**，多發、界線清楚，周圍水腫明顯
+- **Carcinomatous meningitis**：腫瘤沿蜘蛛膜下腔擴散
+
 ### Summary: CNS 腫瘤
 
 - **膠質母細胞瘤**是最常見與最惡性的原發性腦腫瘤，預後惡劣
 - **星狀細胞瘤**根據組織學分級（I-IV）
 - **寡樹突膠細胞瘤**常有 1p/19q 共缺失，對化療敏感
 - **室管膜瘤**起源於腦室襯覆細胞
-
----
-
-## 原書圖片
-
-以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
-
-{{< fig "28.33" >}}
-{{< fig "28.34" >}}
-{{< fig "28.35" >}}
-{{< fig "28.36" >}}
-{{< fig "28.37" >}}
-{{< fig "28.38" >}}
-{{< fig "28.39" >}}
-{{< fig "28.40" >}}
-{{< fig "28.41" >}}
-{{< fig "28.42" >}}
-{{< fig "28.43" >}}
-{{< fig "28.44" >}}
-{{< fig "28.51" >}}
-{{< fig "28.52" >}}
+- **髓母細胞瘤**是兒童小腦的胚胎性惡性腫瘤，依 WNT／SHH 等分子分型，對放療敏感
+- **腦膜瘤**多良性、附著硬腦膜、漩渦狀與砂粒體，與 NF2 相關
+- **轉移瘤**約占顱內腫瘤一半，多在灰白質交界處

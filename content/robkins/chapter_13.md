@@ -10,7 +10,7 @@ TocOpen: false
 
 ## 章節導讀
 
-本章介紹白血球與淋巴造血組織的疾病：非腫瘤性白血球疾病（leukopenia、neutropenia、反應性增生），以及骨髓與淋巴系統腫瘤——急性與慢性白血病（AML、ALL、CML、CLL）、骨髓分化不良症候群（MDS）、各類淋巴瘤（DLBCL、follicular、Burkitt、mantle cell、Hodgkin lymphoma）與漿細胞腫瘤（multiple myeloma、Waldenström macroglobulinemia）。
+本章介紹白血球與淋巴造血組織的疾病：非腫瘤性白血球疾病（leukopenia、neutropenia、反應性增生），以及骨髓與淋巴系統腫瘤——急性與慢性白血病（AML、ALL、CML、CLL）、骨髓分化不良症候群（MDS）、各類淋巴瘤（DLBCL、follicular、Burkitt、mantle cell、Hodgkin lymphoma）、漿細胞腫瘤（multiple myeloma、Waldenström macroglobulinemia）、骨髓增生性腫瘤（PV、ET、PMF）、Langerhans cell histiocytosis 與脾臟疾病。
 
 ---
 
@@ -79,6 +79,24 @@ TocOpen: false
 {{< fig "13.33" >}}
 {{< fig "13.34" >}}
 {{< fig "13.35" >}}
+
+### 其他骨髓增生性腫瘤（Myeloproliferative Neoplasms）
+
+共同特徵：**酪胺酸激酶持續活化**，造血前驅細胞不需生長因子就能增殖；骨髓**高細胞性**、周邊血球增多；常見脾腫大（髓外造血）；可進展為<strong>骨髓纖維化（spent phase）</strong>或轉為急性白血病。CML（BCR-ABL）見上方。
+
+| | Polycythemia Vera（PV） | Essential Thrombocythemia（ET） | Primary Myelofibrosis（PMF） |
+|---|---|---|---|
+| 突變 | **JAK2 V617F**（約 97%） | JAK2（約 50%）、**CALR**、MPL | JAK2（約 50%）、CALR、MPL |
+| 主要表現 | **三系增多，以紅血球為主**；**EPO 低**（與續發性紅血球增多區分） | **血小板持續 >450,000/μL** | 早期即**骨髓纖維化**，造血轉移到脾臟 |
+| 臨床 | 多血面容、搔癢（洗熱水後，嗜鹼性白血球釋放組織胺）、**血栓**（含 Budd-Chiari）、出血、痛風 | 血栓與出血；**紅斑性肢痛症**（erythromelalgia） | 貧血、**巨大脾腫大**；周邊血 **leukoerythroblastosis** 與**淚滴狀紅血球**（dacrocytes） |
+| 病程 | 可進展為 spent phase（纖維化）；少數轉 AML | 最溫和，存活接近正常 | 預後最差，可轉 AML |
+
+- **Spent phase**：後期骨髓被纖維組織取代，血球反而減少，脾臟因髓外造血更大
+- 纖維化來自腫瘤性巨核細胞釋放 **PDGF、TGF-β** 刺激纖維母細胞
+
+{{< fig "13.36" >}}
+{{< fig "13.37" >}}
+{{< fig "13.38" >}}
 
 ### 骨髓分化不良症候群（Myelodysplastic Syndromes，MDS）
 
@@ -243,25 +261,58 @@ TocOpen: false
 
 ---
 
+## Histiocytic Neoplasms（組織球腫瘤）
+
+### Langerhans Cell Histiocytosis（蘭格罕細胞組織球增生症）
+
+- 樹突狀 **Langerhans 細胞**的腫瘤性增生；約一半帶 **BRAF V600E** 突變，其他多為 MAP 激酶路徑突變
+- 腫瘤細胞：細胞質豐富淡染、**核呈咖啡豆狀或有凹痕**；**CD1a、langerin（CD207）、S-100** 陽性；電顯可見網球拍狀的 **Birbeck granules**
+- **臨床型態**：
+  - **多系統型**（舊稱 Letterer-Siwe）：**2 歲以下**；皮膚脂漏樣皮疹、肝脾腫大、淋巴結腫大、骨病灶、肺部侵犯；骨髓侵犯致全血球低下；未治療會快速致死，化療後 5 年存活約 50%
+  - **單系統型**（舊稱 eosinophilic granuloma）：單一或多個**溶骨性病灶**（常在顱骨、肋骨、股骨），伴大量**嗜酸性白血球**；可自行消退或以局部治療控制
+  - 顱骨多發病灶侵犯下視丘後葉 → **尿崩症**，加上**突眼**與顱骨缺損，稱 **Hand-Schüller-Christian 三聯徵**
+  - **肺 LCH**：幾乎只見於**成人吸菸者**，戒菸可改善
+
+{{< fig "13.39" >}}
+
+---
+
+## Spleen（脾臟）
+
+**正常結構與功能**：
+- **白髓**：淋巴濾泡與動脈周圍 T 細胞鞘（PALS），負責對血液抗原的免疫反應
+- **紅髓**：脾索（cords of Billroth）與靜脈竇；老化或異常的紅血球必須擠過內皮間隙，不合格者被巨噬細胞吞噬
+- 功能：吞噬清除老化血球與顆粒、對血源性抗原（尤其**莢膜菌**）產生抗體、儲存血小板（約 1/3）、胎兒或病理狀況下的髓外造血
+
+{{< fig "13.40" >}}
+
+**Splenomegaly（脾腫大）原因**：
+- 感染：傳染性單核球增多症、瘧疾、黑熱病、感染性心內膜炎、結核
+- **門脈高壓造成的鬱血**：肝硬化、門靜脈或脾靜脈血栓、右心衰竭
+- 淋巴造血腫瘤：**CML、PMF**（巨大脾腫大）、毛細胞白血病、淋巴瘤
+- 溶血性貧血、免疫疾病（RA 的 Felty syndrome、SLE）、儲積症（Gaucher）、類澱粉沉積
+- **Hypersplenism（脾功能亢進）**：脾腫大加上**一系或多系血球減少**，切脾後可改善
+
+**脾臟梗塞**：
+- 脾臟只有**終末動脈**供應，所以容易梗塞
+- 原因：**栓塞**（感染性心內膜炎、心房顫動的心臟栓子）、脾腫大時的局部血栓（如 CML、PMF、鐮刀型貧血）
+- 形態：**蒼白、楔形**、底部朝向被膜的梗塞，表面常有纖維素沉積
+
+{{< fig "13.41" >}}
+
+**無脾（asplenia）**：先天或手術切除、**鐮刀型貧血的自體脾切除** → 對**莢膜菌**（肺炎鏈球菌、腦膜炎雙球菌、H. influenzae）的嚴重感染風險上升；血液抹片可見 **Howell-Jolly bodies**；需接種疫苗
+
+---
+
 ## Summary
 
 - AML 是成人急性白血病，染色體易位（t(15;17)→APL 對 ATRA 有反應）是預後關鍵；ALL 是兒童最常見的癌症
 - CML 由費城染色體 BCR-ABL 引起；Imatinib 等 TKIs 使慢性期預後大幅改善
+- 其他 MPN：PV（JAK2 V617F、EPO 低、血栓）、ET（血小板增多）、PMF（骨髓纖維化、巨大脾腫大、淚滴狀紅血球）
+- Langerhans cell histiocytosis：BRAF V600E、CD1a／langerin、Birbeck granules；從單一溶骨性病灶到致命的多系統型
+- 脾臟只有終末動脈，梗塞呈楔形；無脾者易受莢膜菌嚴重感染
 - 淋巴瘤的鑑別需確認克隆性（IgH/TCR gene rearrangement）；反應性增生保留架構、為多克隆性
 - DLBCL 是最常見的 NHL；FL 由 t(14;18)→BCL2 過度表達引起，是不可根治的惰性淋巴瘤
 - Burkitt lymphoma 是生長最快的腫瘤，t(8;14)(MYC-IgH)；星空現象是形態學特徵
 - Hodgkin lymphoma 的診斷基於 Reed-Sternberg cells（CD15+、CD30+、CD45−）
 - Multiple myeloma 的臨床特徵為 CRAB（高血鈣、腎功能障礙、貧血、骨病變）；骨髓瘤腎病由 Bence Jones proteins 引起
-
----
-
-## 原書圖片
-
-以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
-
-{{< fig "13.36" >}}
-{{< fig "13.37" >}}
-{{< fig "13.38" >}}
-{{< fig "13.39" >}}
-{{< fig "13.40" >}}
-{{< fig "13.41" >}}

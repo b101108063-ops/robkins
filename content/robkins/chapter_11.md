@@ -10,7 +10,7 @@ TocOpen: false
 
 ## 章節導讀
 
-血管疾病是心血管病理的核心章節。首先介紹血管的結構與功能：從大彈性 arteries 到 capillaries、veins 與 lymphatics 的各類血管特性，以及 endothelial cells 與 vascular smooth muscle cells 的功能。接著探討先天性血管異常（berry aneurysm、AV fistulas、fibromuscular dysplasia）與血壓調控機制。高血壓分為原發性（essential，約 95%）與續發性，長期高血壓導致小血管病變（hyaline 與 hyperplastic arteriolosclerosis）。然後深入探討 atherosclerosis 的完整病理機制：從 risk factors（血脂異常、高血壓、吸菸、糖尿病）到 pathogenesis（內皮損傷、脂蛋白累積、炎症細胞浸潤、SMC 增殖），再到 plaque morphology 與臨床併發症。最後說明 aneurysm 與 dissection 的形態學與發病機制。理解這些概念，是認識冠狀動脈疾病、腦中風、周邊血管疾病等常見致死病因的基礎。
+血管疾病是心血管病理的核心章節。首先介紹血管的結構與功能：從大彈性 arteries 到 capillaries、veins 與 lymphatics 的各類血管特性，以及 endothelial cells 與 vascular smooth muscle cells 的功能。接著探討先天性血管異常（berry aneurysm、AV fistulas、fibromuscular dysplasia）與血壓調控機制。高血壓分為原發性（essential，約 95%）與續發性，長期高血壓導致小血管病變（hyaline 與 hyperplastic arteriolosclerosis）。然後深入探討 atherosclerosis 的完整病理機制：從 risk factors（血脂異常、高血壓、吸菸、糖尿病）到 pathogenesis（內皮損傷、脂蛋白累積、炎症細胞浸潤、SMC 增殖），再到 plaque morphology 與臨床併發症。接著說明 aneurysm 與 dissection 的形態學與發病機制，最後介紹血管炎、雷諾現象、靜脈與淋巴管疾病、血管腫瘤，以及血管介入治療的病理。理解這些概念，是認識冠狀動脈疾病、腦中風、周邊血管疾病等常見致死病因的基礎。
 
 ---
 
@@ -298,6 +298,194 @@ Atherosclerosis 被視為血管壁對內皮細胞損傷的**慢性炎症反應**
 {{< fig "11.20" >}}
 
 ---
+## Vasculitis（血管炎）
+
+血管壁的發炎。依**受侵犯血管的大小**分類最實用，另依**機轉**分為免疫性與感染性。各型的分布區域有相當重疊。
+
+{{< fig "11.24" >}}
+
+**非感染性血管炎的主要免疫機轉**：
+- **免疫複合體沉積**：SLE、IgA vasculitis、冷凝球蛋白血症、藥物過敏、B 型或 C 型肝炎相關的 polyarteritis nodosa
+- **ANCA（抗嗜中性白血球胞質抗體）**：
+  - **PR3-ANCA（c-ANCA）**：典型見於 **granulomatosis with polyangiitis（GPA）**
+  - **MPO-ANCA（p-ANCA）**：典型見於 **microscopic polyangiitis**、eosinophilic GPA
+  - ANCA 直接活化嗜中性白血球，使其釋放 ROS 與蛋白酶傷害內皮；病灶中**少有免疫複合體**（pauci-immune）
+- **抗內皮細胞抗體**：如 Kawasaki disease
+
+### Large-Vessel Vasculitis（大血管炎）
+
+#### Giant Cell (Temporal) Arteritis（巨細胞動脈炎）
+
+- **老年人最常見的血管炎**（多 >50 歲），女性較多
+- 侵犯主動脈分支，尤其**顳動脈**、椎動脈與**眼動脈**
+- 機轉：對未知血管壁抗原的 **T 細胞**（Th1、Th17）反應
+- **形態學**：受侵犯段呈**節段性**；內膜增厚、管腔變窄；**中膜肉芽腫性發炎**伴**內彈性膜斷裂**與多核巨細胞（但約一半切片看不到巨細胞，且病灶跳躍分布 → 切片陰性不能排除）
+- **臨床**：頭痛、顳動脈觸痛、**下顎跛行**（咀嚼時痛）、發燒、體重減輕；常合併 **polymyalgia rheumatica**；ESR 明顯上升
+- **眼動脈受侵犯可突然失明** → 臨床懷疑即應**立刻給類固醇**
+
+{{< fig "11.25" >}}
+
+#### Takayasu Arteritis（高安氏動脈炎）
+
+- 好發 **<50 歲**、**亞洲年輕女性**
+- 組織學與巨細胞動脈炎類似（肉芽腫性發炎），但以**主動脈弓與其分支**為主，也可侵犯肺動脈、腎動脈
+- 主動脈弓分支纖維性增厚、管腔狹窄 → **上肢脈搏減弱**（「**pulseless disease**」）、兩臂血壓差、眼睛與神經症狀
+- 臨床上主要以**年齡**與巨細胞動脈炎區分
+
+{{< fig "11.26" >}}
+
+### Medium-Vessel Vasculitis（中型血管炎）
+
+#### Polyarteritis Nodosa（結節性多動脈炎，PAN）
+
+- 中小型**肌型動脈**的全身性壞死性血管炎，典型侵犯**腎臟與內臟血管**，**不侵犯肺動脈**
+- 約 1/3 與**慢性 B 型肝炎**相關（免疫複合體）
+- **ANCA 陰性**；**不侵犯微血管與小靜脈**，所以**沒有腎絲球腎炎**
+- **形態學**：**節段性透壁性壞死性發炎**，常在分叉處；**纖維素樣壞死**；**不同時期的病灶同時存在**（急性與慢性並存）；可形成小動脈瘤（「結節」）
+- **臨床**：年輕成人；發燒、體重減輕、腹痛與消化道出血、**腎動脈受侵犯造成高血壓**、肌痛、周邊神經炎（mononeuritis multiplex）
+- 未治療死亡率高；免疫抑制治療大多可緩解
+
+{{< fig "11.27" >}}
+
+#### Kawasaki Disease（川崎病）
+
+- **5 歲以下兒童**的急性發熱性疾病，日本與東亞較常見
+- **已開發國家兒童後天性心臟病的首要原因**：約 20% 未治療者發生**冠狀動脈瘤**，可能血栓、破裂或心肌梗塞
+- 臨床：**發燒 ≥5 天**、結膜充血、口唇與草莓舌、**手足紅腫與脫皮**、皮疹、頸部淋巴結腫大
+- 治療：**IVIG** 與 aspirin，可大幅降低冠狀動脈病變
+
+### Small-Vessel Vasculitis（小血管炎）
+
+#### Microscopic Polyangiitis（顯微多血管炎）
+
+- 侵犯小動脈、微血管與小靜脈的壞死性血管炎；**所有病灶時期相同**（與 PAN 不同）
+- 常見**壞死性腎絲球腎炎**（約 90%）與**肺微血管炎**（肺出血）
+- 多為 **MPO-ANCA** 陽性；**沒有肉芽腫**
+- 也稱 hypersensitivity 或 leukocytoclastic vasculitis：皮膚**可觸及紫斑**，小靜脈有核碎裂的嗜中性白血球
+
+#### Granulomatosis With Polyangiitis（肉芽腫性多血管炎，GPA）
+
+- 舊稱 Wegener granulomatosis；**PR3-ANCA** 陽性（約 95% 活動期）
+- 典型**三聯徵**：
+  - **上呼吸道**（鼻竇炎、鼻中膈穿孔、**鞍鼻**）或**下呼吸道**（肺結節、空洞）的**壞死性肉芽腫**
+  - 中小血管的**壞死性或肉芽腫性血管炎**
+  - **局部壞死性、常為新月體性的腎絲球腎炎**
+- 未治療 1 年死亡率約 80%；cyclophosphamide／rituximab 加類固醇可大幅改善
+
+#### Eosinophilic Granulomatosis With Polyangiitis（嗜酸性肉芽腫性多血管炎）
+
+- 舊稱 Churg-Strauss syndrome
+- **氣喘、過敏性鼻炎、周邊血嗜酸性白血球增多**，加上富含嗜酸性白血球的血管炎與肉芽腫
+- 約一半 **MPO-ANCA** 陽性；常侵犯心臟（心肌病變是主要死因）與周邊神經
+
+{{< fig "11.28" >}}
+
+### Thromboangiitis Obliterans（血栓閉塞性血管炎，Buerger Disease）
+
+- 幾乎只發生在**重度吸菸者**，多為 35 歲前的男性
+- 侵犯四肢**中小型動脈**，常延伸到**鄰近靜脈與神經**
+- **形態學**：節段性急性與慢性發炎，血管內**血栓**中有小微膿瘍；後期整束血管與神經被纖維化包住
+- **臨床**：間歇性跛行、**表淺結節性靜脈炎**、雷諾現象、慢性潰瘍與**壞疽**
+- **戒菸**是唯一有效的治療
+
+{{< fig "11.29" >}}
+
+### Vasculitis Associated With Other Disorders and Infections
+
+- 類風濕性關節炎、SLE、抗磷脂質抗體症候群、癌症、IgA vasculitis（Henoch-Schönlein purpura）等也可合併血管炎
+- **感染性血管炎**：細菌（如 Pseudomonas）或黴菌（**Aspergillus**、**Mucor**）**直接侵犯血管壁**，可造成血栓與梗塞；感染性心內膜炎的栓子也可形成**黴菌性（mycotic）動脈瘤**
+
+### Summary: 血管炎
+
+- 依血管大小分類：大血管（巨細胞動脈炎、Takayasu）、中型（PAN、Kawasaki）、小血管（microscopic polyangiitis、GPA、EGPA）。
+- 巨細胞動脈炎：老年、顳動脈、肉芽腫性中膜發炎、下顎跛行，可失明 → 立即類固醇。Takayasu：亞洲年輕女性、主動脈弓、無脈症。
+- PAN：中型動脈、腎與內臟、B 型肝炎相關、ANCA 陰性、新舊病灶並存、不侵犯肺。Kawasaki：兒童、冠狀動脈瘤，IVIG 治療。
+- Microscopic polyangiitis 與 EGPA 多為 MPO-ANCA；GPA 為 PR3-ANCA，上下呼吸道肉芽腫加腎絲球腎炎。
+- Buerger disease：重度吸菸、四肢血管與神經、壞疽，戒菸為唯一治療。
+
+---
+
+## Disorders of Blood Vessel Hyperreactivity（血管過度反應）
+
+### Raynaud Phenomenon（雷諾現象）
+
+- 四肢末端（尤其**手指**）小動脈與微動脈**過度收縮**，常由**寒冷或情緒**誘發
+- 皮膚依序呈現 **白（缺血）→ 藍（缺氧）→ 紅（再灌流充血）**
+- **原發性雷諾現象**：年輕女性、對稱性，血管本身正常，通常良性、不會有組織壞死
+- **續發性雷諾現象**：繼發於其他疾病造成的血管功能不全——**全身性硬化症（scleroderma）**、SLE、Buerger disease、粥狀硬化；**常不對稱**，病情可進展，**可造成指尖潰瘍與壞疽**
+
+{{< fig "11.30" >}}
+
+---
+
+## Veins and Lymphatics（靜脈與淋巴管）
+
+- **靜脈曲張（varicose veins）**：長期靜脈內壓上升 → 表淺靜脈**擴張、扭曲**、瓣膜失能；好發下肢；危險因子為久站、懷孕、肥胖、家族史；可造成水腫、皮膚潰瘍，但**很少形成栓子**
+- **血栓性靜脈炎與靜脈血栓**：下肢深部靜脈（DVT）最常見，是肺栓塞的主要來源
+- **上腔靜脈症候群**：多由**肺癌**或縱膈淋巴瘤壓迫 → 臉、頸、上肢腫脹發紺
+- **下腔靜脈症候群**：腫瘤（如**肝細胞癌、腎細胞癌**沿靜脈延伸）或血栓 → 下肢水腫
+- **淋巴水腫**：原發（先天）或續發（**乳癌腋下淋巴結廓清**、放射治療、絲蟲感染、腫瘤阻塞）
+
+---
+
+## Vascular Tumors（血管腫瘤）
+
+依惡性度分為良性、中間型與惡性三類。
+
+### Benign Tumors（良性腫瘤）
+
+- **Hemangioma（血管瘤）**：**嬰兒與兒童最常見的腫瘤之一**；多在頭頸部皮膚
+  - **Capillary hemangioma**：最常見，由微血管大小的血管組成；嬰兒型（strawberry type）出生後快速長大，多在 **7 歲前自行消退**
+  - **Cavernous hemangioma**：由**大而擴張的血管腔**組成，不會自行消退；**von Hippel-Lindau disease** 在小腦、腦幹、視網膜可見
+  - **Pyogenic granuloma**：快速生長的息肉狀微血管瘤，常在皮膚或口腔黏膜，易出血；**懷孕性牙齦瘤**屬此類
+- **Lymphangioma**：淋巴管的良性對應病變；**cavernous lymphangioma（cystic hygroma）** 見於頸部、腋下，與 **Turner syndrome** 相關
+- **Glomus tumor**：源自血管球（體溫調節）平滑肌細胞，好發**指甲下**，**非常疼痛**
+- **Bacillary angiomatosis**：**免疫不全者**（如 AIDS）由 **Bartonella** 感染引起的血管增生；皮膚紅色丘疹或結節，組織內可見嗜中性白血球與細菌叢；**抗生素（macrolide）可治癒**
+
+{{< fig "11.31" >}}
+{{< fig "11.32" >}}
+
+### Intermediate-Grade Tumors（中間型腫瘤）
+
+**Kaposi sarcoma（卡波西肉瘤）**：
+- 與 **KSHV（HHV-8）** 感染相關；KSHV 的病毒蛋白促進細胞增殖、抑制凋亡
+- 四種臨床型：
+  - **經典型**：東歐、地中海地區老年男性；下肢皮膚紫紅色斑塊，進展緩慢
+  - **地方型（非洲型）**：撒哈拉以南非洲，可侵犯淋巴結，兒童型具侵襲性
+  - **移植相關型**：長期免疫抑制者；**減少免疫抑制**後病灶可消退
+  - **AIDS 相關型**：最常見的 AIDS 相關惡性腫瘤，可侵犯淋巴結與內臟
+- **病灶演進**：斑塊期（patch）→ 斑塊期（plaque）→ 結節期（nodule）
+- 組織學：**梭形細胞**形成裂隙狀血管空間，夾雜紅血球外滲與含鐵血紅素巨噬細胞
+
+{{< fig "11.33" >}}
+
+### Malignant Tumors（惡性腫瘤）
+
+**Angiosarcoma（血管肉瘤）**：
+- 惡性內皮腫瘤，可從分化良好到高度未分化；多見於**老年人皮膚**（頭皮、頸部）、軟組織、乳房、肝臟
+- **肝血管肉瘤**與致癌物相關：**氯乙烯（vinyl chloride）**、**砷**、Thorotrast（舊式顯影劑）
+- 也可發生在**長期淋巴水腫**的肢體（如乳癌手術後，Stewart-Treves syndrome）或放射治療區域
+- 組織學：不規則吻合的血管腔，內皮細胞異型、核分裂多；**CD31、ERG** 陽性
+- 局部侵犯強、易轉移，5 年存活率約 30%
+
+{{< fig "11.34" >}}
+
+---
+
+## Pathology of Vascular Intervention（血管介入治療的病理）
+
+- **血管成形術與支架**：
+  - 早期併發症：血管剝離、**支架內血栓**
+  - 晚期：**支架內再狹窄**，由平滑肌增生與基質沉積造成的**內膜增生**；藥物塗層支架（抗增生藥物）可降低再狹窄
+- **血管繞道手術**：
+  - 靜脈繞道（大隱靜脈）10 年通暢率約 50%：早期為血栓，晚期為**內膜增生**與繼發的粥狀硬化
+  - **內乳動脈**繞道 10 年通暢率超過 90%
+  - 人工血管在吻合處易出現內膜增生與狹窄
+
+{{< fig "11.36" >}}
+
+---
+
 ## Summary
 
 - 血管由內皮細胞與血管平滑肌細胞構成，各類血管結構差異反映了不同的功能需求
@@ -312,22 +500,7 @@ Atherosclerosis 被視為血管壁對內皮細胞損傷的**慢性炎症反應**
 - Vulnerable plaques 特徵是薄 fibrous cap、大 lipid core、密集炎症細胞浸潤
 - Aneurysm 是血管壁全層的局部擴張；dissection 是血液穿入血管壁各層之間形成假腔
 - MMPs 活性增加與遺傳性基質缺陷（Marfan、Ehlers-Danlos）是 aneurysm 形成的關鍵機制
-
----
-
-## 原書圖片
-
-以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
-
-{{< fig "11.24" >}}
-{{< fig "11.25" >}}
-{{< fig "11.26" >}}
-{{< fig "11.27" >}}
-{{< fig "11.28" >}}
-{{< fig "11.29" >}}
-{{< fig "11.30" >}}
-{{< fig "11.31" >}}
-{{< fig "11.32" >}}
-{{< fig "11.33" >}}
-{{< fig "11.34" >}}
-{{< fig "11.36" >}}
+- 血管炎依血管大小分類；ANCA 相關（GPA 為 PR3、microscopic polyangiitis／EGPA 為 MPO）多為 pauci-immune；PAN 與 B 型肝炎相關、ANCA 陰性
+- 雷諾現象：原發性良性對稱，續發性（scleroderma、SLE）可致壞疽
+- 血管瘤是嬰幼兒常見腫瘤；Kaposi sarcoma 與 HHV-8 相關；血管肉瘤與氯乙烯、砷、慢性淋巴水腫相關
+- 支架與繞道的晚期失敗主要來自內膜增生

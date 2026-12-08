@@ -24,8 +24,22 @@
 - 修正亂碼兩處（第 12、15 章）、簡體字「种」、「睾」→「睪」，清理多餘空行。
 - 把 302 張原本堆在各章末「原書圖片」區的圖，人工對照圖說放進對應段落；剩 159 張因筆記尚無該主題而留在原處，清單見 `docs/unplaced-figures.md`（可當作補寫優先順序的參考）。
 - 第 17 章新增「Colonic Polyps and Neoplastic Disease（結腸息肉與腫瘤）」：hyperplastic／inflammatory／hamartomatous polyps（juvenile、Peutz-Jeghers、Cowden、Cronkhite-Canada）、adenoma、sessile serrated lesion、FAP／Lynch、大腸直腸癌兩大路徑、肛門管腫瘤，並放入 13 張原書圖（17.41–17.54）；17.42 SRUS 從消化性潰瘍段移到發炎性息肉。全書「潰瘤」錯字改為「潰瘍」。
-  - ch17 仍缺：先天異常（Meckel、Hirschsprung）、Ménétrier、胃 NET／GIST、感染性腸炎、憩室病。
 - 已無待歸位圖片的章節（03、05、07、08、14、16、19、29）移除了「原書圖片」區。
+- 第 17 章補完：Ménétrier／Zollinger-Ellison、胃 NET／GIST、Meckel／Hirschsprung、感染性腸炎、乙狀結腸憩室病；本章圖片已全部歸位。
+- 第 15 章新增 sarcoidosis／hypersensitivity pneumonitis、肺栓塞／肺高壓／肺泡出血、肺部感染（細菌、病毒、院內、吸入、地方性黴菌、免疫不全）、肺移植、肺癌／類癌／轉移瘤、胸膜積液／孤立性纖維瘤／間皮瘤；本章圖片已全部歸位。
+- 第 28 章新增 prion diseases、multiple sclerosis、神經退化性疾病（Alzheimer、FTLD、Parkinson、MSA、Huntington、ALS）、leukodystrophies、thiamine／B12 缺乏與酒精中毒，CNS 腫瘤補 medulloblastoma、PCNSL、meningioma、轉移瘤；本章圖片已全部歸位。
+- 第 20 章新增急性腎小管損傷、尿酸腎病變、腎動脈狹窄／粥狀栓塞／瀰漫性皮質壞死、尿路阻塞與結石、腎細胞癌與腎盂泌尿上皮癌；本章圖片已全部歸位。
+- 第 11 章新增血管炎（大／中／小血管、ANCA、Buerger）、雷諾現象、靜脈與淋巴管疾病、血管腫瘤（hemangioma、bacillary angiomatosis、Kaposi、angiosarcoma）、血管介入病理；本章圖片已全部歸位。
+- 第 25 章補上原本空白的命名一節（臨床與組織名詞表），新增魚鱗癬、表皮鬆解性水皰症／紫質症、脂漏性角化症與附屬器腫瘤、黑色素細胞痣、dermatofibroma／DFSP、mycosis fungoides／mastocytosis；本章圖片已全部歸位。
+- 第 26 章新增副甲狀腺機能亢進（brown tumor）、腎性骨病變、骨壞死、aneurysmal bone cyst／nonossifying fibroma／fibrous dysplasia、痛風與假痛風、橫紋肌肉瘤；本章圖片已全部歸位。
+- 第 1 章新增細胞訊息傳遞（受體種類）、生長因子表、細胞外基質與膠原合成、細胞週期與檢查點、組織增殖能力分類、幹細胞；本章圖片已全部歸位。
+- 第 9 章新增氣候變遷、毒物暴露與 xenobiotic 代謝、空氣汙染、吸菸、成癮藥物（cocaine、opioids、amphetamines、大麻）；本章圖片已全部歸位。
+- 第 13 章新增 PV／ET／PMF 比較、Langerhans cell histiocytosis、脾臟（結構、脾腫大、梗塞、無脾）；本章圖片已全部歸位。
+- 第 10 章新增先天代謝異常與其他遺傳疾病（PKU、galactosemia、cystic fibrosis），遺傳機制與第 5 章互相參照；本章圖片已全部歸位。
+- 第 22 章新增女性生殖道感染與 PID、陰道（含 sarcoma botryoides）、子宮頸發炎與息肉；原本誤放在「外陰腫瘤」下的子宮頸癌移到新的 Cervix 節；本章圖片已全部歸位。
+- 第 21 章新增陰莖（尿道下裂／上裂、Bowen disease、鱗狀細胞癌）、膀胱先天異常（外翻、臍尿管）、尿道疾病，並刪除重複的「Summary: 膀胱」標題；本章圖片已全部歸位。
+- 第 18 章新增肝內結石、膽道發育異常（von Meyenburg、先天性肝纖維化、Caroli）、妊娠相關肝病（子癲前症／HELLP、妊娠急性脂肪肝、妊娠肝內膽汁淤積）；本章圖片已全部歸位。
+- 最後一批：第 2 章病理性鈣化、第 4 章充血與鬱血、第 6 章類澱粉沉積症、第 12 章人工瓣膜（並放入 12.22、12.26）、第 23 章男性乳房疾病、第 24 章顱咽管瘤、第 27 章周邊神經鞘腫瘤與 NF1／NF2。全書 1,087 張圖已全部放進正文，各章不再有「原書圖片」區。
 
 ## 章節對照（Basic 24 章 → PBoD 29 章）
 
@@ -58,6 +72,8 @@
 - 移除其他網站遺留的 layout（anesthesia、Huppert、Tintinalli 搜尋頁）。
 
 ## 待辦：內容涵蓋缺口
+
+> 2026-12-08 更新：下表是補寫前的估計。依「每張原書圖都有對應段落」的標準，17 章已補寫（見上方紀錄），所有圖片都已歸位。下一步可依下表剩下的主題或對照原書章首目錄，繼續補細節，並把新內容與原書 PDF 核對。
 
 既有筆記是依 Basic 版寫的，PBoD 內容多出不少。下表是用原書章首目錄英文標題與筆記自動比對的粗估
 （中文為主的章節會被低估，僅供排序參考）：

@@ -10,7 +10,7 @@ TocOpen: false
 
 ## 章節導讀
 
-本章依解剖位置介紹胃腸道疾病。食道：機械性與功能性阻塞（atresia、achalasia）、食道靜脈曲張、食道炎（Mallory-Weiss、reflux esophagitis）與 Barrett esophagus（食道腺癌的癌前病變）。胃：急慢性胃炎、stress-related mucosal disease、peptic ulcer disease 與胃癌。腸道：發炎性腸道疾病（ulcerative colitis、Crohn disease）、吸收不良（celiac disease 等），以及結腸息肉、遺傳性息肉症候群、大腸直腸癌與肛門管腫瘤。
+本章依解剖位置介紹胃腸道疾病。食道：機械性與功能性阻塞（atresia、achalasia）、食道靜脈曲張、食道炎（Mallory-Weiss、reflux esophagitis）與 Barrett esophagus（食道腺癌的癌前病變）。胃：急慢性胃炎、stress-related mucosal disease、peptic ulcer disease 與胃癌。腸道：發炎性腸道疾病（ulcerative colitis、Crohn disease）、吸收不良（celiac disease 等）、Ménétrier disease 與胃 NET／GIST、先天異常（Meckel、Hirschsprung）、感染性腸炎、憩室病，以及結腸息肉、遺傳性息肉症候群、大腸直腸癌與肛門管腫瘤。
 
 ---
 
@@ -150,6 +150,23 @@ TocOpen: false
 - **Type B（幽門螺旋桿菌相關）**：影響胃竇，最常見類型
 - **化學性胃炎**：由 NSAIDs、膽汁逆流等化學刺激引起
 
+### Hypertrophic Gastropathies（肥厚性胃病變）
+
+特徵為胃皺襞**巨大腦迴狀肥厚**，原因是**上皮增生而非發炎**，可被誤認為浸潤性腫瘤。
+
+**Ménétrier disease**：
+- 與 **TGF-α 分泌過多**、EGFR 過度活化有關
+- 胃體與胃底的**表面黏液細胞（foveolar）增生**，腺體萎縮 → 胃酸分泌減少
+- 大量蛋白質經胃流失 → **低白蛋白血症**、周邊水腫（protein-losing enteropathy）
+- 成人胃腺癌風險上升
+
+**Zollinger-Ellison syndrome**：
+- **Gastrinoma**（小腸或胰臟）分泌 gastrin → 胃體**壁細胞增生**、胃酸大量分泌
+- 表現為**多發、難治、位置不典型**（如空腸）的消化性潰瘍，以及胃酸使胰酶失活造成的腹瀉
+- 約 1/4 與 **MEN1** 相關
+
+{{< fig "17.16" >}}
+
 ### Peptic Ulcer Disease
 
 消化性潰瘍是胃或十二指腸黏膜的局部缺損，由胃酸與胃蛋白酶的侵蝕作用超過黏膜防禦機制引起。
@@ -188,6 +205,33 @@ TocOpen: false
 {{< fig "17.19" >}}
 {{< fig "17.20" >}}
 
+### Other Gastric Tumors（其他胃腫瘤）
+
+#### Neuroendocrine (Carcinoid) Tumors（神經內分泌腫瘤）
+
+- 源自**瀰漫性神經內分泌細胞**；胃腸道是最常見部位，以**小腸**最多
+- 胃 NET 與 **萎縮性胃炎、endocrine cell hyperplasia、Zollinger-Ellison** 相關
+- **形態學**：黏膜下、黃褐色的小結節；細胞呈**單調的島狀、小梁狀或巢狀**排列，核染色質「salt-and-pepper」；**chromogranin A、synaptophysin** 陽性
+- 惡性度主要看**分化程度與增生指數（Ki-67）**
+- 與部位的關係：
+  - 前腸（胃、十二指腸、近端空腸）：少轉移，但可分泌 gastrin 等激素
+  - 中腸（空腸、迴腸）：常多發、較具侵襲性
+  - 後腸（闌尾、直腸）：多為偶然發現，闌尾 NET 幾乎都是良性
+- **Carcinoid syndrome**（約 10%）：皮膚潮紅、腹瀉、支氣管痙攣、右側瓣膜纖維化；通常要有**肝臟轉移**才出現（血清素不經肝臟代謝）
+
+{{< fig "17.21" >}}
+
+#### Gastrointestinal Stromal Tumor（GIST，胃腸道基質瘤）
+
+- **最常見的腹腔間質腫瘤**，一半以上發生在**胃**
+- 源自 **interstitial cells of Cajal**（腸道節律細胞）
+- 分子機轉：約 75–80% 為 **KIT** 酪胺酸激酶的功能獲得突變，約 8% 為 **PDGFRA** 突變 → 對 **imatinib** 有反應
+- 年輕患者的 GIST 可見於 **Carney triad**（胃 GIST、paraganglioma、肺軟骨瘤）、NF1，或 **SDH** 缺陷
+- **形態學**：單一、界線清楚的肉質腫塊；細長**梭形細胞**（spindle）或上皮樣細胞；**KIT（CD117）**、**DOG1** 陽性
+- 預後看**大小、核分裂數與位置**（胃比小腸好）
+
+{{< fig "17.22" >}}
+
 ### Summary: 胃
 
 - **急性胃炎**由酒精、NSAIDs 或全身 stress 引起，表現為上腹痛、嘔血。
@@ -196,6 +240,31 @@ TocOpen: false
 ## Small and Large Intestines（腸道）
 
 {{< fig "17.25" >}}
+
+### Congenital Abnormalities（先天異常）
+
+#### Meckel Diverticulum
+
+- **卵黃管（vitelline duct）未完全退化**所致，是**真性憩室**（含腸壁全層）
+- 「**Rule of 2s**」：約 **2%** 人口、距迴盲瓣約 **2 呎**（60 cm）、長約 **2 吋**、男性約 **2 倍**、常在 **2 歲前**出現症狀
+- 可含**異位胃黏膜**（約一半）或胰臟組織 → 胃酸造成鄰近小腸**潰瘍出血**；也可造成腸套疊、憩室炎、穿孔
+- 多數終生無症狀
+
+{{< fig "17.2" >}}
+
+#### Hirschsprung Disease（先天性巨結腸症）
+
+- 約 1/5000 活產，男多於女；約 10% 合併 **Down syndrome**
+- 發生機制：**神經嵴細胞**往遠端遷移受阻 → 遠端腸段**缺乏 Meissner 黏膜下與 Auerbach 肌間神經叢** → 該段無法蠕動、功能性阻塞
+- 主要基因：**RET**（受體酪胺酸激酶）功能缺失突變
+- **形態學**：
+  - 診斷靠**直腸切片找不到神經節細胞**
+  - 一定**從直腸開始**往近端延伸，長度不一
+  - 病變段本身窄縮；**近端正常段**因阻塞而**擴張、肥厚**（巨結腸）
+- **臨床**：新生兒**胎便排出延遲**、嘔吐、腹脹；危險併發症為**小腸結腸炎**、穿孔
+- 治療：手術切除無神經節的腸段
+
+{{< fig "17.3" >}}
 
 ### Inflammatory Bowel Disease
 
@@ -291,6 +360,87 @@ TocOpen: false
 - **Celiac disease** 是對麩質的免疫媒介反應，導致絨毛萎縮與營養素吸收不良。
 
 ---
+
+## Infectious Enterocolitis（感染性腸炎）
+
+腸道感染是全球腹瀉與兒童死亡的重要原因，以**開發中國家**、**5 歲以下兒童**最嚴重。
+
+### Cholera（霍亂）
+
+- **Vibrio cholerae**，經汙染的水與食物傳播
+- 細菌**不侵入**上皮，靠**霍亂毒素**致病：
+  - B 次單位結合 **GM1 ganglioside** → 毒素經逆行運輸進入 ER
+  - A 次單位使 **Gsα 持續活化** → **cAMP 上升** → **CFTR** 開啟，大量氯離子與水分泌
+- 臨床：大量「**米湯樣**」水瀉，可一天數公升 → 脫水、休克；黏膜組織幾乎正常
+- 治療重點：**口服或靜脈補液**
+
+{{< fig "17.28" >}}
+
+### Bacterial Enterocolitis（細菌性腸炎）
+
+| 病原 | 重點 |
+|---|---|
+| **Campylobacter jejuni** | 已開發國家最常見的細菌性腸炎；家禽、未消毒牛奶；併發 **reactive arthritis**、**Guillain-Barré syndrome** |
+| **Shigella** | 極少菌量即可感染；侵犯**遠端結腸**，血便（痢疾）；可併發 HUS |
+| **Salmonella（非傷寒）** | 雞蛋、家禽；自限性腸胃炎 |
+| **Salmonella Typhi（傷寒）** | 侵犯**迴腸 Peyer patches**，沿腸軸形成橢圓形潰瘍；全身性發燒、玫瑰疹；可成為**膽囊帶原者** |
+| **Yersinia** | 侵犯迴腸與闌尾、腸繫膜淋巴結 → 類似闌尾炎 |
+| **E. coli** | ETEC：旅行者腹瀉（毒素型）；**EHEC（O157:H7）**：Shiga-like toxin，血便、**HUS**；EIEC：類似 Shigella |
+| **Clostridioides difficile** | **抗生素相關**；毒素造成**偽膜性大腸炎**——由纖維素、黏液與發炎細胞組成的「**火山爆發狀**」滲出物 |
+
+{{< fig "17.29" >}}
+
+### Whipple Disease
+
+- 由革蘭氏陽性放線菌 **Tropheryma whipplei** 引起，好發於中年白人男性
+- 小腸**固有層充滿泡沫狀巨噬細胞**，內含 **PAS 陽性**、耐澱粉酶的顆粒（細菌） → 淋巴回流受阻
+- 臨床：**吸收不良**、腹瀉、體重減輕，合併**關節炎**、淋巴結腫大、**神經系統**與心臟症狀
+- 需與 HIV 患者的 **Mycobacterium avium complex** 區分：後者巨噬細胞也呈泡沫狀，但**抗酸染色陽性**
+
+{{< fig "17.31" >}}
+
+### Viral and Parasitic Enteritis（病毒與寄生蟲性腸炎）
+
+- **Norovirus**：成人非細菌性腸胃炎最常見原因，常見於郵輪、學校、安養機構的群聚感染
+- **Rotavirus**：嬰幼兒嚴重腹瀉的主要原因，疫苗已大幅降低發生率
+- **Adenovirus**：兒童腹瀉第二常見
+- **Giardia lamblia**：最常見的致病性腸道寄生蟲；汙染水源；附著於十二指腸上皮，**不侵入**，造成吸收不良；IgA 缺乏者易感
+- **Entamoeba histolytica**：盲腸與升結腸**燒瓶狀（flask-shaped）潰瘍**；可經門脈形成**肝膿瘍**
+- **Cryptosporidium**：免疫不全者慢性腹瀉
+- 腸道蠕蟲：Ascaris、Strongyloides（可**自體感染**，免疫抑制者致命的 hyperinfection）、鉤蟲（**缺鐵性貧血**）、Enterobius（肛門搔癢）
+
+{{< fig "17.32" >}}
+
+### Summary: 感染性腸炎
+
+- **霍亂**靠毒素提高 cAMP、打開 CFTR，造成米湯樣水瀉，黏膜幾乎正常。
+- **C. difficile** 造成抗生素相關偽膜性大腸炎；**EHEC** 可併發 HUS；**Campylobacter** 可併發 Guillain-Barré。
+- **Whipple disease**：固有層 PAS 陽性泡沫狀巨噬細胞、吸收不良加關節與神經症狀。
+- Norovirus 是成人群聚腸胃炎最常見原因；Giardia 是最常見的致病性腸道寄生蟲。
+
+---
+
+## Sigmoid Diverticular Disease（乙狀結腸憩室病）
+
+- 指結腸黏膜與黏膜下層經肌層**向外突出**形成的**假性憩室**（後天性，不含全層肌肉）
+- 西方國家 60 歲以上**超過一半**；與**低纖維飲食**有關
+- **致病機轉**：
+  - 結腸肌層在**血管穿入處**（vasa recta）天生較弱
+  - 低纖維 → 糞便量少、分節收縮時**管腔內壓上升**
+- **形態學**：多為小、瓶狀突出，**沿著結腸帶（taeniae coli）之間**排列，以**乙狀結腸**最多；鄰近肌層肥厚
+- **臨床**：
+  - 大多無症狀
+  - **憩室炎**：糞石阻塞 → 發炎，左下腹痛、發燒；可併發穿孔、膿瘍、瘻管（如結腸膀胱瘻）、狹窄
+  - 可造成無痛性**下消化道出血**
+- 高纖飲食可減少惡化；反覆憩室炎可考慮手術
+
+{{< fig "17.40" >}}
+
+### Summary: 憩室病
+
+- 乙狀結腸憩室是**假性憩室**，因肌層在血管穿入處較弱加上低纖維飲食造成高腸內壓。
+- 併發症：憩室炎（左下腹痛）、穿孔、膿瘍、瘻管、出血。
+- 對照：**Meckel diverticulum** 是先天性**真性憩室**。
 
 ## Colonic Polyps and Neoplastic Disease（結腸息肉與腫瘤）
 
@@ -459,20 +609,3 @@ TocOpen: false
 - 大腸癌兩大路徑：**APC/β-catenin**（APC→KRAS→SMAD4→TP53，染色體不穩定，約 80%）與 **MSI**（MMR 缺陷，常 BRAF 突變，預後較好）。
 - 右側大腸癌外生性、以缺鐵性貧血表現；左側縮窄性、以排便習慣改變與阻塞表現；肝臟是最常見轉移部位。
 - 肛門管鱗狀細胞癌與 **HPV-16** 相關。
-
----
-
-## 原書圖片
-
-以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
-
-{{< fig "17.2" >}}
-{{< fig "17.3" >}}
-{{< fig "17.16" >}}
-{{< fig "17.21" >}}
-{{< fig "17.22" >}}
-{{< fig "17.28" >}}
-{{< fig "17.29" >}}
-{{< fig "17.31" >}}
-{{< fig "17.32" >}}
-{{< fig "17.40" >}}
