@@ -2,7 +2,7 @@
 
 這些圖片目前放在各章最後的「原書圖片」區，因為筆記還沒有對應段落。補寫該主題後，把 `{{< fig "N.M" >}}` 移到新段落即可。
 
-共 136 張。
+共 111 張。
 
 | 章 | 圖號 | 原書圖說 |
 |---|---|---|
@@ -54,31 +54,6 @@
 | 13 | 13.39 | Langerhans cell histiocytosis |
 | 13 | 13.40 | Normal splenic architecture |
 | 13 | 13.41 | Splenic infarcts |
-| 15 | 15.1 | Microscopic structure of the alveolar wall |
-| 15 | 15.22 | Bronchus with characteristic noncaseating sarcoidal granulomas (asterisks), with |
-| 15 | 15.23 | Hypersensitivity pneumonitis |
-| 15 | 15.27 | Large saddle embolus from the femoral vein lying astride the main left and right |
-| 15 | 15.28 | Acute hemorrhagic pulmonary infarct |
-| 15 | 15.31 | Diffuse pulmonary hemorrhage syndrome |
-| 15 | 15.32 | Comparison of bronchopneumonia and lobar pneumonia |
-| 15 | 15.33 | Bronchopneumonia |
-| 15 | 15.34 | Lobar pneumonia—gray hepatization |
-| 15 | 15.35 | Stages of bacterial pneumonia |
-| 15 | 15.37 | Histoplasmosis |
-| 15 | 15.38 | Blastomycosis |
-| 15 | 15.39 | Coccidioidomycosis |
-| 15 | 15.40 | Chronic rejection of lung allograft associated with bronchiole (bronchiolitis ob |
-| 15 | 15.41 | Atypical adenomatous hyperplasia |
-| 15 | 15.42 | Adenocarcinoma in situ, mucinous subtype |
-| 15 | 15.43 | Histologic variants of lung carcinoma |
-| 15 | 15.44 | Precursor lesions of squamous cell carcinomas |
-| 15 | 15.45 | Cytologic diagnosis of lung cancer |
-| 15 | 15.46 | Lung carcinoma |
-| 15 | 15.47 | Bronchial carcinoid |
-| 15 | 15.49 | Numerous metastases to lung from a renal cell carcinoma |
-| 15 | 15.50 | Solitary fibrous tumor |
-| 15 | 15.51 | Malignant mesothelioma |
-| 15 | 15.52 | Histologic variants of malignant mesothelioma |
 | 18 | 18.32 | Hepatolithiasis |
 | 18 | 18.37 | Von Meyenburg complex (bile duct hamartoma) |
 | 18 | 18.39 | Congenital hepatic fibrosis |

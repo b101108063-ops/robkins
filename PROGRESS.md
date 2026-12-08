@@ -26,6 +26,7 @@
 - 第 17 章新增「Colonic Polyps and Neoplastic Disease（結腸息肉與腫瘤）」：hyperplastic／inflammatory／hamartomatous polyps（juvenile、Peutz-Jeghers、Cowden、Cronkhite-Canada）、adenoma、sessile serrated lesion、FAP／Lynch、大腸直腸癌兩大路徑、肛門管腫瘤，並放入 13 張原書圖（17.41–17.54）；17.42 SRUS 從消化性潰瘍段移到發炎性息肉。全書「潰瘤」錯字改為「潰瘍」。
 - 已無待歸位圖片的章節（03、05、07、08、14、16、19、29）移除了「原書圖片」區。
 - 第 17 章補完：Ménétrier／Zollinger-Ellison、胃 NET／GIST、Meckel／Hirschsprung、感染性腸炎、乙狀結腸憩室病；本章圖片已全部歸位。
+- 第 15 章新增 sarcoidosis／hypersensitivity pneumonitis、肺栓塞／肺高壓／肺泡出血、肺部感染（細菌、病毒、院內、吸入、地方性黴菌、免疫不全）、肺移植、肺癌／類癌／轉移瘤、胸膜積液／孤立性纖維瘤／間皮瘤；本章圖片已全部歸位。
 
 ## 章節對照（Basic 24 章 → PBoD 29 章）
 
