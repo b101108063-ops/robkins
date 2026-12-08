@@ -54,13 +54,11 @@ TocOpen: false
 
 **黃疸型態快速判讀**：AST／ALT 明顯上升（數百至數千）為**肝細胞型**（病毒、缺血、藥物、自體免疫）；鹼性磷酸酶與 GGT 為主上升為**膽汁淤積型**（膽道阻塞、PBC、PSC、浸潤性病變）；酒精性肝病 **AST:ALT 常 >2**。
 
----
-
-## Liver Failure（肝臟衰竭）
+### Liver Failure（肝臟衰竭）
 
 肝臟功能需喪失約 **80–90%** 才出現衰竭。三種臨床情境：急性肝衰竭、慢性肝病末期（多為肝硬化）、慢性肝病急性惡化。
 
-### Acute Liver Failure（急性肝衰竭）
+#### Acute Liver Failure（急性肝衰竭）
 
 - 定義：原本無肝病者，在出現症狀後 **26 週內**發生**肝性腦病變**與**凝血異常**（INR ≥1.5）
 - 原因：**藥物與毒物**（**acetaminophen** 為已開發國家最常見，常為過量）、**病毒性肝炎**（A、B、E；在亞洲 HBV 較重要）、**自體免疫肝炎**、缺血、**Wilson disease**、妊娠急性脂肪肝、**毒菇（Amanita）**
@@ -69,7 +67,7 @@ TocOpen: false
 
 {{< fig "18.4" >}}
 
-### Chronic Liver Failure and Cirrhosis（慢性肝衰竭與肝硬化）
+#### Chronic Liver Failure and Cirrhosis（慢性肝衰竭與肝硬化）
 
 - **Cirrhosis（肝硬化）**：整個肝臟被**纖維隔**分隔成**再生結節**，正常小葉結構消失；是多數慢性肝病的終點
 - 全球主要原因：**慢性 B 型與 C 型肝炎**（台灣以此為主）、**酒精性肝病**、**非酒精性脂肪肝（NAFLD）**；其他為膽道疾病（PBC、PSC）、血色素沉著症、Wilson disease、α1-antitrypsin 缺乏、自體免疫肝炎
@@ -99,12 +97,12 @@ TocOpen: false
 
 {{< fig "18.7" >}}
 
-### Acute-on-Chronic Liver Failure（慢性肝病急性惡化）
+#### Acute-on-Chronic Liver Failure（慢性肝病急性惡化）
 
 - 原本穩定的慢性肝病（多為肝硬化）因額外打擊快速惡化：**HBV 再活化**、疊加病毒感染（HDV、HAV、HEV）、酒精性肝炎、藥物、**敗血症**、消化道出血
 - 死亡率高，需積極處理誘因與評估移植
 
-### Summary: 肝臟衰竭
+#### Summary: 肝臟衰竭
 
 - 肝腺泡 zone 3 對缺血與毒物最敏感；星狀細胞是纖維化的關鍵；去除病因後纖維化可部分逆轉。
 - 急性肝衰竭：26 週內出現腦病變與凝血異常；acetaminophen、病毒、自體免疫、Wilson；大片壞死。
@@ -278,7 +276,10 @@ TocOpen: false
 - 美國導致需要移植的急性肝衰竭最常見原因
 - 毒性劑不是 acetaminophen 本身，而是細胞色素 P-450 系統產生的有毒代謝產物
 - <strong>N-acetylcysteine（NAC）</strong>是解毒劑
-## Alcoholic and Nonalcoholic Fatty Liver Disease（脂肪肝疾病）
+
+---
+
+## Fatty Liver Disease（脂肪肝疾病）
 
 ### 肝細胞脂肪變性（Steatosis）
 
@@ -377,7 +378,10 @@ NASH 的易感機制：
 - 與代謝症候群、肥胖、2 型糖尿病、血脂異常與/或高血壓相關
 - 可顯示與酒精性肝病相同的所有變化
 - 肝臟活檢是確診 NASH 所必需的
-## Inherited Metabolic Liver Diseases（遺傳性代謝肝病）
+
+---
+
+## Inherited Liver Disease（遺傳性肝病）
 
 ### Hemochromatosis
 
@@ -428,7 +432,10 @@ NASH 的易感機制：
 - **Hemochromatosis**：最常由 HFE 突變引起 → hepcidin 減少 → 腸道鐵吸收增加。鐵累積在肝臟、胰臟與其他組織。
 - **Wilson disease**：ATP7B 功能缺失突變 → 銅在肝臟、腦（基底核）與眼（Kayser-Fleischer rings）累積。
 - **α1AT deficiency**：突變導致錯誤摺疊 → 肝臟毒性；血漿功能缺陷 → 肺氣腫高風險。
-## Cholestatic Diseases（膽汁淤積）
+
+---
+
+## Cholestatic Disease（膽汁淤積疾病）
 
 {{< fig "18.57" >}}
 {{< fig "18.62" >}}
@@ -517,7 +524,15 @@ NASH 的易感機制：
 {{< fig "18.35" >}}
 {{< fig "18.36" >}}
 
-### Anomalies of the Biliary Tree（膽道發育異常，Fibropolycystic Diseases）
+### Summary: 膽汁淤積疾病
+
+- 膽汁淤積發生於膽汁排泄受損 → 黃疸與膽紅素累積
+- **PBC**：自體免疫性肉芽腫性破壞小至中等肝內膽道；最常見於中年女性；與抗粒線體抗體相關
+- **PSC**：進行性發炎性硬化性破壞各級肝內與肝外膽道；最常見於年輕男性；與發炎性腸道疾病強烈相關
+
+---
+
+## Structural Anomalies of the Biliary Tree（膽道結構異常）
 
 源自胚胎**膽管板（ductal plate）重塑異常**的一群疾病，常合併腎臟的囊性病變（ARPKD、ADPKD）。
 
@@ -532,11 +547,8 @@ NASH 的易感機制：
 {{< fig "18.37" >}}
 {{< fig "18.39" >}}
 
-### Summary: 膽汁淤積疾病
+---
 
-- 膽汁淤積發生於膽汁排泄受損 → 黃疸與膽紅素累積
-- **PBC**：自體免疫性肉芽腫性破壞小至中等肝內膽道；最常見於中年女性；與抗粒線體抗體相關
-- **PSC**：進行性發炎性硬化性破壞各級肝內與肝外膽道；最常見於年輕男性；與發炎性腸道疾病強烈相關
 ## Circulatory Disorders（循環障礙）
 
 肝臟因**雙重血液供應**，肝動脈或門靜脈單一分支阻塞時**很少梗塞**。
@@ -592,7 +604,7 @@ NASH 的易感機制：
 
 ---
 
-## Liver Disease Associated With Pregnancy（妊娠相關肝病）
+## Hepatic Disease Associated With Pregnancy（妊娠相關肝病）
 
 - 懷孕期間的肝功能異常多數**輕微**；少數疾病會危及母胎
 - **Preeclampsia 與 eclampsia（子癲前症與子癲症）**：
@@ -728,7 +740,7 @@ NASH 的易感機制：
 
 ---
 
-## Gallbladder Diseases（膽囊）
+## Gallbladder（膽囊）
 
 ### Gallstone Disease
 
