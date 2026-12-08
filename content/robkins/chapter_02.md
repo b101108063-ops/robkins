@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## Causes of Cell Injury
+## Causes of Cell Injury（細胞損傷的原因）
 
 {{< fig "2.4" >}}
 {{< fig "2.18" >}}
@@ -42,10 +42,11 @@ TocOpen: false
 
 在可逆性傷害階段，及時移除有害刺激，細胞可恢復正常。若傷害持續或加劇，超過某臨界點（「無復原點」），則進入不可逆傷害，最終導致 cell death。
 
+{{< fig "2.2" >}}
 {{< fig "2.19" >}}
 
 ---
-## Reversible Cell Injury
+## Reversible Cell Injury（可逆性細胞損傷）
 
 {{< fig "2.3" >}}
 {{< fig "2.5" >}}
@@ -68,7 +69,7 @@ TocOpen: false
 當細胞暴露於特定藥物（如 barbiturates）時，平滑內質網（smooth ER）會增生，這是內質網中執行藥物代謝（cytochrome P-450 系統）的部分。這種適應提升了細胞對持續化學暴露的耐受力。
 
 ---
-## Irreversibles細胞損傷的轉折點
+## Irreversible Cell Injury（不可逆損傷的轉折點）
 
 當細胞進入不可逆損傷階段，即使移除有害刺激也無法恢復。此階段的標誌包括：
 
@@ -79,7 +80,7 @@ TocOpen: false
 臨床上，心肌細胞缺血 1–2 分鐘後即失去收縮能力，但需缺血 20–30 分鐘才會死亡——功能喪失遠早於形態學可見的細胞死亡。
 
 ---
-## Necrosis
+## Necrosis（壞死）
 
 {{< fig "2.9" >}}
 {{< fig "2.11" >}}
@@ -129,7 +130,7 @@ Necrosis 是細胞死亡的一種形式，以細胞膜結構破壞、細胞內�
 {{< fig "2.10" >}}
 
 ---
-## Apoptosis
+## Apoptosis（細胞凋亡）
 
 ### 定義與基本概念
 
@@ -184,7 +185,7 @@ Apoptosis 在生理與病理情境中均扮演關鍵角色：
 {{< fig "2.14" >}}
 
 ---
-## 其他受調控的細胞死亡形式
+## Other Regulated Cell Death Pathways（其他受調控的細胞死亡）
 
 ### Necroptosis
 
@@ -214,7 +215,7 @@ Autophagy（「自己吃自己」）是細胞透過溶酶體降解自身組分�
 {{< fig "2.17" >}}
 
 ---
-## Cellular Adaptations
+## Cellular Adaptations（細胞適應）
 
 面對增加的 workload、hormonal stimulation 或環境 stress，細胞可啟動一系列適應性變化，以維持生存並滿足功能需求。
 
@@ -284,7 +285,7 @@ Autophagy（「自己吃自己」）是細胞透過溶酶體降解自身組分�
 細胞大小、形狀、排列失去正常一致性，且細胞核與細胞質比例增大。這是一種**癌前病變（premalignant lesion）**，可見於宮頸，子宮內膜及呼吸道。
 
 ---
-## Intracellular Accumulations
+## Intracellular Accumulations（細胞內堆積）
 
 {{< fig "2.24" >}}
 {{< fig "2.29" >}}
@@ -296,6 +297,8 @@ Autophagy（「自己吃自己」）是細胞透過溶酶體降解自身組分�
 常見原因：
 - **肝臟**：酒精性肝病、糖尿病、營養不良、藥物（tetracycline）、急性胰臟炎
 - **心肌**：維生素 B1 缺乏（腳氣病）
+
+{{< fig "2.31" >}}
 
 ### Protein Accumulation（蛋白質累積）
 
@@ -321,8 +324,10 @@ Autophagy（「自己吃自己」）是細胞透過溶酶體降解自身組分�
 - **Melanin**：黑色素，存在於 melanocytes
 - **Bilirubin**：膽紅素，淤積性黃疸時沉著於肝細胞
 
+{{< fig "2.33" >}}
+
 ---
-## Cellular Aging
+## Cellular Aging（細胞老化）
 
 細胞老化是隨時間累積的分子與結構損傷的最終表現，涉及多種相互關聯的機制。
 
@@ -335,6 +340,8 @@ Autophagy（「自己吃自己」）是細胞透過溶酶體降解自身組分�
 - **Genome instability**：累積突變、染色體異常、epigenetic changes
 - **Proteostasis 崩潰**：錯誤折疊蛋白增加，autophagy 活性下降
 - **Stem cell exhaustion**：組織特異性 stem cells 耗竭，再生能力喪失
+
+{{< fig "2.36" >}}
 
 ### 老化細胞的分泌表型（SASP）
 
@@ -362,10 +369,6 @@ SASP 可誘導鄰近細胞的衰老樣變化，並激活免疫系統清除衰老
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
-{{< fig "2.2" >}}
-{{< fig "2.31" >}}
-{{< fig "2.33" >}}
 {{< fig "2.34" >}}
-{{< fig "2.36" >}}

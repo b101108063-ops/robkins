@@ -20,9 +20,9 @@ TocOpen: false
 
 ---
 
-## 皮膚病變的命名學
+## Nomenclature of Skin Lesions（皮膚病變的命名）
 
-## 急性發炎性皮膚病
+## Acute Inflammatory Dermatoses（急性發炎性皮膚病）
 
 {{< fig "25.37" >}}
 
@@ -62,6 +62,7 @@ TocOpen: false
 - 瘙癢、浮腫、滲出斑塊，常有水皰
 - **Atopic dermatitis**：遺傳性傾向；與氣喘與過敏性鼻炎相關（**atopic triad**）
 
+{{< fig "25.22" >}}
 {{< fig "25.23" >}}
 
 ### 紅斑多形（Erythema Multiforme）
@@ -84,7 +85,7 @@ TocOpen: false
 
 {{< fig "25.24" >}}
 
-## 慢性發炎性皮膚病
+## Chronic Inflammatory Dermatoses（慢性發炎性皮膚病）
 
 ### 牛皮癬（Psoriasis）
 
@@ -125,7 +126,9 @@ TocOpen: false
 
 - **牛皮癬**是 T 細胞媒介的發炎性皮膚病，特徵為表皮增殖與銀白色鱗屑
 - **扁平苔蘚**是 CD8+ T 細胞媒介的細胞毒性反應，特徵為紫、多角形平面丘疹與 Wickham striae
-## 傳染性皮膚病
+## Infectious Dermatoses（傳染性皮膚病）
+
+{{< fig "25.39" >}}
 
 ### 膿痂疹（Impetigo）
 
@@ -149,6 +152,8 @@ TocOpen: false
 - 淺表感染：常與表皮內**嗜中性粒細胞浸潤**相關
 - 深部黴菌感染：更大組織損傷，常為**肉芽腫性反應**
 
+{{< fig "25.40" >}}
+
 ### 疣（Verrucae）
 
 疣是由 **HPV** 引起的鱗狀上皮細胞增殖性病變。
@@ -156,8 +161,9 @@ TocOpen: false
 **形態學**：
 - 表皮增生，伴有起伏的（verrucous/papillomatous）特徵
 - **Koilocytosis**：淺表表皮細胞層中的細胞質空泡化
-## 水皰性疾病
+## Blistering (Bullous) Diseases（水皰性疾病）
 
+{{< fig "25.27" >}}
 {{< fig "25.28" >}}
 
 ### 天皰瘡（Pemphigus Vulgaris 與 Foliaceus）
@@ -206,6 +212,7 @@ TocOpen: false
 - 趨向**緩解與復發**過程
 
 {{< fig "25.32" >}}
+{{< fig "25.33" >}}
 
 ### 皰疹樣皮炎（Dermatitis Herpetiformis）
 
@@ -218,7 +225,7 @@ TocOpen: false
 
 {{< fig "25.34" >}}
 
-## 皮膚腫瘤
+## Tumors of the Skin（皮膚腫瘤）
 
 ### 日光性角化病（Actinic Keratosis）
 
@@ -265,6 +272,7 @@ TocOpen: false
 - **珍珠樣丘疹**，常有顯著的擴張真皮下血管（毛細血管擴張）
 - 腫瘤細胞類似正常的**表皮基底細胞層**或**毛囊胚芽元素**
 
+{{< fig "25.14" >}}
 {{< fig "25.15" >}}
 
 ### 黑色素瘤（Melanoma）
@@ -286,6 +294,8 @@ TocOpen: false
 - **潰瘤**
 - **淋巴結轉移**
 
+{{< fig "25.5" >}}
+{{< fig "25.6" >}}
 {{< fig "25.7" >}}
 {{< fig "25.8" >}}
 
@@ -303,25 +313,17 @@ TocOpen: false
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
 {{< fig "25.2" >}}
 {{< fig "25.3" >}}
 {{< fig "25.4" >}}
-{{< fig "25.5" >}}
-{{< fig "25.6" >}}
 {{< fig "25.10" >}}
 {{< fig "25.11" >}}
-{{< fig "25.14" >}}
 {{< fig "25.16" >}}
 {{< fig "25.17" >}}
 {{< fig "25.18" >}}
 {{< fig "25.19" >}}
 {{< fig "25.20" >}}
-{{< fig "25.22" >}}
-{{< fig "25.27" >}}
-{{< fig "25.33" >}}
 {{< fig "25.35" >}}
 {{< fig "25.36" >}}
-{{< fig "25.39" >}}
-{{< fig "25.40" >}}

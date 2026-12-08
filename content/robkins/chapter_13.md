@@ -14,8 +14,9 @@ TocOpen: false
 
 ---
 
-## White Cell Disorders
+## White Cell Disorders（白血球疾病）
 
+{{< fig "13.1" >}}
 {{< fig "13.4" >}}
 
 ### Leukopenia 與 Neutropenia
@@ -68,8 +69,16 @@ TocOpen: false
 - **免疫表型**：CD5+、CD19+、CD20 dim、CD23+；表面免疫球蛋白 light chain（κ或λ）——單克隆
 - **臨床特點**：無痛性淋巴結腫大、脾腫大；許多患者多年無症狀；化療合併 anti-CD20（rituximab）治療
 
+{{< fig "13.6" >}}
+{{< fig "13.7" >}}
+{{< fig "13.8" >}}
 {{< fig "13.9" >}}
+{{< fig "13.17" >}}
+{{< fig "13.30" >}}
+{{< fig "13.31" >}}
 {{< fig "13.33" >}}
+{{< fig "13.34" >}}
+{{< fig "13.35" >}}
 
 ### 骨髓分化不良症候群（Myelodysplastic Syndromes，MDS）
 
@@ -78,8 +87,10 @@ TocOpen: false
 - **臨床**：全血球減少（cytopenias）；骨髓細胞過多（hypercellular）但外周血 cytopenias（無效造血）；10-40% 進展為 AML
 - **預後因子**：IPSS-R（基於染色體核型、血球減少程度、骨芽細胞%）
 
+{{< fig "13.32" >}}
+
 ---
-## Lymphoid Neoplasms
+## Lymphoid Neoplasms（淋巴腫瘤）
 
 {{< fig "13.5" >}}
 {{< fig "13.29" >}}
@@ -176,13 +187,14 @@ TocOpen: false
 | **Nodular lymphocyte-predominant（結節性淋巴球優勢型，NLPHL）** | **LP cells（popcorn cells）**——多葉核、嗜鹼性核仁（表達 CD20+，不表達 CD15/CD30）| 預後極佳（即使不治療） |
 
 {{< fig "13.23" >}}
+{{< fig "13.24" >}}
 {{< fig "13.25" >}}
 {{< fig "13.26" >}}
 {{< fig "13.27" >}}
 {{< fig "13.28" >}}
 
 ---
-## 漿細胞疾病（Plasma Cell Neoplasms）
+## Plasma Cell Neoplasms（漿細胞腫瘤）
 
 ### Multiple Myeloma（多發性骨髓瘤）
 
@@ -245,19 +257,8 @@ TocOpen: false
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
-{{< fig "13.1" >}}
-{{< fig "13.6" >}}
-{{< fig "13.7" >}}
-{{< fig "13.8" >}}
-{{< fig "13.17" >}}
-{{< fig "13.24" >}}
-{{< fig "13.30" >}}
-{{< fig "13.31" >}}
-{{< fig "13.32" >}}
-{{< fig "13.34" >}}
-{{< fig "13.35" >}}
 {{< fig "13.36" >}}
 {{< fig "13.37" >}}
 {{< fig "13.38" >}}

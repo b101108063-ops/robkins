@@ -10,7 +10,7 @@ TocOpen: false
 
 ## 章節導讀
 
-本章節介紹男性生殖系統與下泌尿道的病理學。睾丸部分涵蓋 cryptorchidism（隱睾症）、testicular neoplasms（精細胞腫瘤）與 inflammatory lesions。Testicular tumors 根據 germ cell vs sex cord-stromal origin分類，臨床與病理特徵各有不同；seminoma 是最常見的精細胞腫瘤，與 dysgerminoma 和 CNS germinoma 組織學相同。Tumor markers（AFP、hCG、LDH）在診斷與追蹤中扮演重要角色。
+本章節介紹男性生殖系統與下泌尿道的病理學。睪丸部分涵蓋 cryptorchidism（隱睪症）、testicular neoplasms（精細胞腫瘤）與 inflammatory lesions。Testicular tumors 根據 germ cell vs sex cord-stromal origin分類，臨床與病理特徵各有不同；seminoma 是最常見的精細胞腫瘤，與 dysgerminoma 和 CNS germinoma 組織學相同。Tumor markers（AFP、hCG、LDH）在診斷與追蹤中扮演重要角色。
 
 前列腺部分說明 prostatitis 的分類、BPH（良性前列腺增生）的致病機制與臨床表現、以及 prostate adenocarcinoma——這是男性最常見的癌症之一，其發生與 androgen、TMPRSS2-ETS fusion genes、PI3K/AKT pathway activation 等分子改變密切相關。
 
@@ -18,39 +18,41 @@ TocOpen: false
 
 ---
 
-## 陰囊、睾丸與副睾
+## Scrotum, Testis, and Epididymis（陰囊、睪丸與副睪）
 
-### 睾丸增大
+### 睪丸增大
 
 陰囊皮膚可受多種發炎過程影響，包括局部黴菌感染與全身皮膚病（如乾癬）。陰囊 Sac 腫瘤少見。**鱗狀細胞癌**是最常見的此類腫瘤，在歷史上很重要，因為是第一個與環境暴露相關的人類惡性腫瘤——Sir Percival Pott 觀察到煙囪清潔工人中這種疾病的高發生率。
 
-幾種與睾丸及副睾無關的疾病可能表現為陰囊增大：
+幾種與睪丸及副睪無關的疾病可能表現為陰囊增大：
 
 - **陰囊積水（Hydrocele）**：最常見的陰囊腫大原因；由液體積聚在 tunica vaginalis 內引起。可為特發性或由鄰近感染或腫瘤引起。液體清亮，允許光線通過（transillumination），可與血液、膿或淋巴積聚區分。
 - **血囊腫（Hematocele）**：血液積聚在 tunica vaginalis 內
 - **乳糜囊腫（Chylocele）**：淋巴液積聚在 tunica vaginalis 內
 - **象皮病（Elephantiasis）**：淋巴結阻塞（如絲蟲病）嚴重案例中，陰囊與下肢可增大到怪異的大小
 
-### Cryptorchidism 與睾丸萎縮
+{{< fig "21.17" >}}
 
-**Cryptorchidism** 是睾丸未能下降到陰囊的狀態。
+### Cryptorchidism 與睪丸萎縮
 
-- 通常在妊娠第三個月時睾丸從腹腔下降到盆腔，然後在宮內最後兩個月通過腹股溝管下降到陰囊
+**Cryptorchidism** 是睪丸未能下降到陰囊的狀態。
+
+- 通常在妊娠第三個月時睪丸從腹腔下降到盆腔，然後在宮內最後兩個月通過腹股溝管下降到陰囊
 - 診斷只有在 1 歲後才能確切確立
 - 影響約 1% 的男性人口
 - 約 10% 為雙側性
 
 **臨床意義**：
-- 因為未下降的睾丸會萎縮，雙側 cryptorchidism 導致不育
-- 睾丸癌風險增加 3-5 倍
-- 即使單側 cryptorchidism 也可能與對側下降睾丸萎縮相關
+- 因為未下降的睪丸會萎縮，雙側 cryptorchidism 導致不育
+- 睪丸癌風險增加 3-5 倍
+- 即使單側 cryptorchidism 也可能與對側下降睪丸萎縮相關
 - 建議 18 個月大前行**睪丸固定術（orchiopexy）**
 
 {{< fig "21.15" >}}
 
-### 睾丸腫瘤
+### 睪丸腫瘤
 
-睾丸腫瘤發生率約每 10 萬男性 6 例。在 15-34 歲年齡組，是男性最常見的腫瘤。
+睪丸腫瘤發生率約每 10 萬男性 6 例。在 15-34 歲年齡組，是男性最常見的腫瘤。
 
 **分類**：
 - **Germ cell tumors**：佔睪丸腫瘤的 95%；幾乎都是惡性
@@ -61,13 +63,15 @@ TocOpen: false
 - 白人（比黑人更常見）
 - 家族史（兄弟風險增加 8-10 倍）
 - 間性症候群
-- 一側睾丸癌症史
+- 一側睪丸癌症史
 - **Isochromosome 12p [i(12p)]**：幾乎存在於所有 germ cell tumors
 
 **Germ Cell Neoplasia in-situ（GCNIS）**：
 - 高風險 Germ cell tumors 的前驅病變
 - 與完全發育的 germ cell tumors 有相同的染色體 12 異常
-- 常在完全發育的 germ cell tumors 旁邊的「正常」睾丸中發現
+- 常在完全發育的 germ cell tumors 旁邊的「正常」睪丸中發現
+
+{{< fig "21.18" >}}
 
 #### Seminoma
 
@@ -134,7 +138,10 @@ TocOpen: false
 - Germ cell tumors 分為 seminomas 與 nonseminomatous tumors
 - **Seminomas** 長期局限於睪丸；主要轉移到主動脈旁淋巴結
 - **Nonseminomatous tumors** 趨向更早通過淋巴與血液轉移
-## 前列腺
+## Prostate（前列腺）
+
+{{< fig "21.26" >}}
+{{< fig "21.27" >}}
 
 ### Prostatitis
 
@@ -151,7 +158,7 @@ TocOpen: false
 
 - 細菌性前列腺炎可能是急性或慢性；通常由大腸桿菌或其他革蘭氏陰性桿菌引起
 - 慢性骨盆疼痛症候群病因不明，治療困難
-## 良性前列腺增生（BPH）
+### Benign Prostatic Hyperplasia（良性前列腺增生，BPH）
 
 BPH 是前列腺增生的常見原因，由基質與腺體元素增殖引起。
 
@@ -181,12 +188,12 @@ BPH 是前列腺增生的常見原因，由基質與腺體元素增殖引起。
 {{< fig "21.28" >}}
 {{< fig "21.29" >}}
 
-### Summary: BPH
+#### Summary: BPH
 
 - BPH 的特徵是良性基質與腺體元素的增殖；DHT 是主要的激素刺激
 - BPH 起源於尿道周圍過渡區
 - 臨床發現源於泌尿道阻塞：hesitancy、尿急、夜尿、弱的尿流
-## 前列腺癌
+### Carcinoma of the Prostate（前列腺癌）
 
 **前列腺腺癌**是男性最常見的癌症形式（美國所有癌症病例的 27%）。
 
@@ -226,7 +233,14 @@ BPH 是前列腺增生的常見原因，由基質與腺體元素增殖引起。
 - 70-80% 起源的外部（周圍）腺體；有些可觸及為不規則硬結節
 - **骨轉移**（尤其軸向骨骼）：常見的晚期發現；典型為 <strong>成骨細胞性（骨生成）</strong>病變
 
-### Summary: 前列腺癌
+{{< fig "21.30" >}}
+{{< fig "21.31" >}}
+{{< fig "21.32" >}}
+{{< fig "21.33" >}}
+{{< fig "21.34" >}}
+{{< fig "21.35" >}}
+
+#### Summary: 前列腺癌
 
 - 老年男性的常見癌症（65-75 歲）
 - 範圍從惰性病變到侵襲性致命腫瘤（非裔美國人更常見）
@@ -234,7 +248,7 @@ BPH 是前列腺增生的常見原因，由基質與腺體元素增殖引起。
 - 最常起源於外周區
 - Gleason 分級系統分級與病理分期和預後相關
 - 血清 PSA 是有爭議的篩查測試但對監測進行性或復發疾病有價值
-## 輸尿管、膀胱與尿道
+## Ureter, Bladder, and Urethra（輸尿管、膀胱與尿道）
 
 ### 膀胱
 
@@ -246,6 +260,8 @@ BPH 是前列腺增生的常見原因，由基質與腺體元素增殖引起。
 - **Malakoplakia**：發炎性疾病，最常見於膀胱
   - 由巨噬細胞噬菌/降解功能缺陷引起
   - **Michaelis-Gutmann bodies**：在擴大溶酶體中鈣鹽沉積形成的層狀礦化 concretions
+
+{{< fig "21.3" >}}
 
 #### 腫瘤
 
@@ -287,13 +303,21 @@ BPH 是前列腺增生的常見原因，由基質與腺體元素增殖引起。
 - **高風險腫瘤**：局部免疫治療（膀胱內 BCG）
 - **根治性膀胱切除術**：用於侵犯肌層的腫瘤
 
+{{< fig "21.1" >}}
+{{< fig "21.4" >}}
+{{< fig "21.5" >}}
+{{< fig "21.6" >}}
+{{< fig "21.7" >}}
+{{< fig "21.8" >}}
+{{< fig "21.9" >}}
+
 ### Summary: 膀胱
 
 - <strong>泌尿道感染（UTI）</strong>是常見的臨床問題，由大腸桿菌或其他革蘭氏陰性桿菌引起
 - **泌尿道（上皮）癌**是膀胱最常見的惡性腫瘤；與吸菸和職業暴露相關
 - 最常以無痛性血尿表現
 - 復發常見；需要長期監測
-## 性傳染病
+## Sexually Transmitted Infections（性傳染病）
 
 ### Syphilis
 
@@ -346,7 +370,7 @@ BPH 是前列腺增生的常見原因，由基質與腺體元素增殖引起。
 
 *男性*：
 - 排尿困難、尿頻、膿性尿道分泌物（2-14 天內）
-- 未治療：上行到前列腺炎、儲精囊炎、副睾炎、睪丸炎
+- 未治療：上行到前列腺炎、儲精囊炎、副睪炎、睪丸炎
 
 *女性*：
 - 可能無症狀或有排尿困難、下腹痛、陰道分泌物
@@ -428,6 +452,7 @@ HPV 導致：
 **形態學**：
 - 從小無柄病變到大的乳頭狀增殖
 
+{{< fig "21.12" >}}
 {{< fig "21.16" >}}
 
 ### Summary: HSV 與 HPV
@@ -441,28 +466,9 @@ HPV 導致：
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
-{{< fig "21.1" >}}
 {{< fig "21.2" >}}
-{{< fig "21.3" >}}
-{{< fig "21.4" >}}
-{{< fig "21.5" >}}
-{{< fig "21.6" >}}
-{{< fig "21.7" >}}
-{{< fig "21.8" >}}
-{{< fig "21.9" >}}
 {{< fig "21.11" >}}
-{{< fig "21.12" >}}
 {{< fig "21.13" >}}
 {{< fig "21.14" >}}
-{{< fig "21.17" >}}
-{{< fig "21.18" >}}
-{{< fig "21.26" >}}
-{{< fig "21.27" >}}
-{{< fig "21.30" >}}
-{{< fig "21.31" >}}
-{{< fig "21.32" >}}
-{{< fig "21.33" >}}
-{{< fig "21.34" >}}
-{{< fig "21.35" >}}

@@ -18,7 +18,7 @@ TocOpen: false
 
 ---
 
-## 周邊神經疾病的模式
+## Patterns of Peripheral Nerve Injury（周邊神經損傷模式）
 
 周邊神經損傷的兩種基本模式：
 
@@ -30,6 +30,7 @@ TocOpen: false
 - Demyelination：再髓鞘化發生，但新的髓鞘間隔也較短且較薄
 
 {{< fig "27.2" >}}
+{{< fig "27.3" >}}
 {{< fig "27.4" >}}
 {{< fig "27.5" >}}
 
@@ -40,7 +41,7 @@ TocOpen: false
   - 感覺喪失從足趾開始向上（"stocking-and-glove" 分布）
 - **多發單神經炎（Mononeuritis multiplex）**：隨機損傷各個神經
 - **單神經病變（Mononeuropathy）**：涉及單一神經
-## 周邊神經疾病
+## Peripheral Neuropathies（周邊神經疾病）
 
 ### Guillain-Barré 症候群
 
@@ -82,7 +83,7 @@ TocOpen: false
 - **軸突性**與**脫髓鞘性**周邊神經病變可根據臨床與病理特徵區分；部分疾病顯示混合模式
 - **糖尿病**是周邊神經病變最常見的原因
 - **Guillain-Barré 症候群**與**CIDP**是免疫媒介的脫髓鞘性疾病
-## 神經肌肉接合處疾病
+## Neuromuscular Junction Disorders（神經肌肉接合處疾病）
 
 ### 正常神經肌肉接合處結構與功能
 
@@ -138,7 +139,7 @@ TocOpen: false
 - **Lambert-Eaton 症候群**由抗體靶向**突觸前鈣通道**引起
 - 重症肌無力常與**胸腺增生**或**胸腺瘤**相關
 - Lambert-Eaton 症候群是多數病例的 paraneoplastic 疾病；與**肺小細胞癌**關聯最強
-## 骨骼肌疾病
+## Skeletal Muscle Diseases（骨骼肌疾病）
 
 ### 肌肉萎縮的模式
 
@@ -156,6 +157,9 @@ TocOpen: false
 | 疲勞抵抗 | 高 | 低 |
 | 能量代謝 | 低糖解，高氧化 | 高糖解，低氧化 |
 | 顏色 | 紅（高肌紅蛋白） | 淡紅/棕（低肌紅蛋白） |
+
+{{< fig "27.7" >}}
+{{< fig "27.13" >}}
 
 ### 肌肉營養不良
 
@@ -227,6 +231,8 @@ TocOpen: false
 - **Ragged red fibers**：特殊染色中塊狀紅色外觀
 - 超微結構：異常形狀與大小的粒線體聚集，部分有 crystalline inclusions
 
+{{< fig "27.12" >}}
+
 ### 發炎性肌病
 
 傳統三聯：**Polymyositis**、**Dermatomyositis** 與 **Inclusion body myositis**。
@@ -265,10 +271,6 @@ TocOpen: false
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
-{{< fig "27.3" >}}
-{{< fig "27.7" >}}
-{{< fig "27.12" >}}
-{{< fig "27.13" >}}
 {{< fig "27.14" >}}

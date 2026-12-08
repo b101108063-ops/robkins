@@ -16,7 +16,7 @@ TocOpen: false
 
 ---
 
-## 牙齒與支持結構疾病
+## Teeth and Supporting Structures（牙齒與支持結構疾病）
 
 ### Caries
 
@@ -60,7 +60,7 @@ Periodontitis 是影響牙齒支持結構（牙周韌帶、齒槽骨與牙骨質
 - **Caries** 是 35 歲以下牙齒喪失的最常見原因，主要由口腔細菌發酵糖類產生的酸破壞牙齒結構引起。
 - **Gingivitis** 是口腔黏膜周圍的常見可逆性炎症，與牙菌斑與牙結石堆積相關。
 - **Periodontitis** 是一種慢性炎症，可導致牙齒支持結構破壞與最終牙齒脫落。
-## 口腔發炎病灶
+## Inflammatory/Reactive Lesions（口腔發炎病灶）
 
 ### Aphthous Ulcers（Canker Sores）
 
@@ -121,7 +121,7 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 - **Aphthous ulcers** 是疼痛的淺表潰瘍，原因不明，部分可能與全身性疾病相關。
 - **Herpes simplex virus** 引起自限性感染，表現為皰疹（「唇瘡」），可復發並在神經節中潛伏。
 - **口腔念珠菌病**可能在口腔微生物叢改變時發生，免疫抑制個體可能發生侵襲性疾病。
-## 口腔增生病灶與腫瘤
+## Proliferative and Neoplastic Lesions（口腔增生病灶與腫瘤）
 
 ### 纖維性增生病灶
 
@@ -131,6 +131,8 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 - 由慢性刺激引起反應性結締組織增生形成
 - 最常發生在沿咬合線的頰黏膜
 - 治療：完整手術切除並去除刺激源
+
+{{< fig "16.2" >}}
 
 #### Pyogenic Granuloma
 
@@ -241,7 +243,7 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 
 ---
 
-## 牙源性囊腫與腫瘤
+## Odontogenic Cysts and Tumors（牙源性囊腫與腫瘤）
 
 ### 發育性囊腫
 
@@ -496,7 +498,7 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 
 ---
 
-## 唾液腺疾病
+## Salivary Glands（唾液腺疾病）
 
 ### Xerostomia
 
@@ -634,11 +636,3 @@ Aphthous ulcers 是一種常見的淺層黏膜潰瘍，影響高達 40% 的人�
 - **Cholesteatoma** 為慢性中耳炎的角質囊腫，可侵蝕聽小骨；**otosclerosis** 固定 stapes，AD 遺傳
 - **Branchial cyst** 在頸外側、**thyroglossal duct cyst** 在中線；**carotid body tumor** 呈 zellballen（chief cells + S-100 sustentacular cells），SDH 突變
 - 唾液腺：越小的腺體惡性比例越高；**pleomorphic adenoma** 最常見，**mucoepidermoid carcinoma** 是最常見原發惡性腫瘤
-
----
-
-## 原書圖片
-
-以下為本章其他原書圖片（依圖號排列）。
-
-{{< fig "16.2" >}}

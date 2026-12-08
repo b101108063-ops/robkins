@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## Edema
+## Edema（水腫）
 
 ### 定義與概覽
 
@@ -50,6 +50,8 @@ TocOpen: false
 - **Transudate（滲出液）**：蛋白含量低（<3 g/dL）、比重低——因 hydrostatic pressure 增加或血漿滲透壓降低而起
 - **Exudate（漏出液）**：蛋白含量高（>3 g/dL）、比重高——因血管通透性增加或炎症而起
 
+{{< fig "4.1" >}}
+
 ### 局部與全身性水腫
 
 **局部水腫**：
@@ -75,7 +77,7 @@ TocOpen: false
 - 嚴重時導致腦疝（herniation through foramen magnum），壓迫腦幹致死
 
 ---
-## Hemorrhage
+## Hemorrhage（出血）
 
 ### 定義
 
@@ -93,6 +95,8 @@ TocOpen: false
 | **Purpura** | 3-5 mm | 較大的出血斑 | 同上+創傷、血管炎、血管脆弱性增加 |
 | **Ecchymoses** | 1-2 cm | 皮下血腫（瘀傷） | 外傷；顏色變化：血紅素（紅藍）→膽紅素（藍綠）→血鐵質（棕黃） |
 
+{{< fig "4.11" >}}
+
 ### 臨床意義
 
 **出血的重要性取決於：**
@@ -106,7 +110,7 @@ TocOpen: false
 - **慢性外出血**（消化性潰瘍、月經過多）→缺鐵性貧血
 
 ---
-## Hemostasis
+## Hemostasis（止血）
 
 {{< fig "4.4" >}}
 
@@ -185,6 +189,7 @@ TocOpen: false
 - **α2-plasmin inhibitor** 抑制游離 plasmin，防止不當溶解
 
 {{< fig "4.6" >}}
+{{< fig "4.7" >}}
 {{< fig "4.9" >}}
 
 ### Endothelium 的 dual role
@@ -207,7 +212,7 @@ TocOpen: false
 {{< fig "4.10" >}}
 
 ---
-## Thrombosis
+## Thrombosis（血栓形成）
 
 {{< fig "4.16" >}}
 
@@ -253,6 +258,8 @@ TocOpen: false
 - 手術後、創傷、長期制動
 - 懷孕、口服避孕藥（estrogen 促進肝臟合成凝血因子）
 
+{{< fig "4.13" >}}
+
 ### 血栓的形態與種類
 
 **Arterial/心內血栓**：
@@ -269,12 +276,18 @@ TocOpen: false
 - 見於 **DIC（disseminated intravascular coagulation）**
 - 廣泛性微血管纖維蛋白/血小板血栓沉積
 
+{{< fig "4.14" >}}
+{{< fig "4.15" >}}
+
 ---
-## Thromboembolism
+## Thromboembolism（血栓栓塞）
 
 ### 定義與類型
 
 <strong>Thromboembolism（血栓栓塞症）</strong>是指血栓脫落後隨血流遷移並堵塞遠端血管。
+
+{{< fig "4.17" >}}
+{{< fig "4.18" >}}
 
 ### 靜脈血栓栓塞症（VTE）
 
@@ -308,8 +321,11 @@ TocOpen: false
 - **貧血性梗死（Anemic infarct）**：組織實心、缺血，無血液再灌流——見於腎、脾、心、腦（白梗死）
 - **出血性梗死（Hemorrhagic infarct）**：血液再灌流或雙重血液供應導致出血——見於肺、腸、卵巢（紅梗死）
 
+{{< fig "4.19" >}}
+{{< fig "4.20" >}}
+
 ---
-## Shock
+## Shock（休克）
 
 ### 定義與分期
 
@@ -382,16 +398,6 @@ TocOpen: false
 
 ## 原書圖片
 
-以下為本章其他原書圖片（依圖號排列）。
+以下圖片對應的主題，筆記目前尚未涵蓋（依圖號排列）。補寫該段落後，再把圖移到對應位置。
 
-{{< fig "4.1" >}}
 {{< fig "4.3" >}}
-{{< fig "4.7" >}}
-{{< fig "4.11" >}}
-{{< fig "4.13" >}}
-{{< fig "4.14" >}}
-{{< fig "4.15" >}}
-{{< fig "4.17" >}}
-{{< fig "4.18" >}}
-{{< fig "4.19" >}}
-{{< fig "4.20" >}}

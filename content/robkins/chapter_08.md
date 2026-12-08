@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## Classes of Human Pathogens
+## Classes of Human Pathogens（人類病原體分類）
 
 人體病原體可分為六大類（從最小到最大）：
 
@@ -30,7 +30,7 @@ TocOpen: false
 {{< fig "8.2" >}}
 
 ---
-## General Principles of Microbial Pathogenesis
+## General Principles of Microbial Pathogenesis（微生物致病通則）
 
 ### 病原體致病的共同原則
 
@@ -70,7 +70,7 @@ TocOpen: false
 {{< fig "8.36" >}}
 
 ---
-## Viruses
+## Viruses（病毒）
 
 {{< fig "8.3" >}}
 
@@ -110,8 +110,13 @@ TocOpen: false
 | **Retrovirus** | ssRNA（→cDNA） | Blood、sexual、vertical | HIV/AIDS | HTLV-1（T-cell leukemia/lymphoma）|
 | **Polyomavirus** | dsDNA | Respiratory、contact | PML（JC virus in 免疫抑制者） | BK virus（移植後腎病）|
 
+{{< fig "8.5" >}}
+{{< fig "8.7" >}}
+{{< fig "8.10" >}}
+{{< fig "8.13" >}}
+
 ---
-## Bacteria
+## Bacteria（細菌）
 
 ### 細胞壁結構與 Gram stain 分類
 
@@ -176,10 +181,31 @@ TocOpen: false
 | ***Helicobacter pylori*** | - | 螺旋形、多鞭毛、urease 強陽性 | 胃/十二指腸潰瘍、胃癌 |
 | ***Clostridium difficile*** | + | 厭氧、spore-forming、產生 toxin A/B | 抗生素相關偽膜性結腸炎 |
 
+{{< fig "8.4" >}}
+{{< fig "8.15" >}}
+{{< fig "8.16" >}}
+{{< fig "8.17" >}}
+{{< fig "8.19" >}}
+{{< fig "8.21" >}}
+{{< fig "8.22" >}}
+{{< fig "8.23" >}}
+{{< fig "8.24" >}}
+{{< fig "8.25" >}}
+{{< fig "8.26" >}}
+{{< fig "8.27" >}}
+{{< fig "8.28" >}}
 {{< fig "8.29" >}}
+{{< fig "8.30" >}}
+{{< fig "8.31" >}}
+{{< fig "8.32" >}}
+{{< fig "8.33" >}}
+{{< fig "8.34" >}}
+{{< fig "8.35" >}}
+{{< fig "8.38" >}}
+{{< fig "8.39" >}}
 
 ---
-## Fungi
+## Fungi（真菌）
 
 ### 結構與分類
 
@@ -202,11 +228,14 @@ TocOpen: false
 - **Dimorphic fungi（二形性真菌）**：在組織內為酵母形（37°C），在環境中為黴菌形（室溫）。例如 *Histoplasma*、*Coccidioides*、*Blastomyces*。
 - **Mucor/Rhizopus**：常見於糖尿病與免疫抑制者，表現為 rhinocerebral infection。
 
+{{< fig "8.41" >}}
+{{< fig "8.42" >}}
+{{< fig "8.43" >}}
 {{< fig "8.44" >}}
 {{< fig "8.45" >}}
 
 ---
-## Protozoa
+## Protozoa（原蟲）
 
 單細胞真核生物，是開發中國家疾病與死亡的主要原因，感染可分為腸道、血液/組織與細胞內三大類。
 
@@ -221,11 +250,15 @@ TocOpen: false
 | ***Giardia lamblia*** | 梨形蟲病（Giardiasis）| 滋養體吸附腸道上皮微絨毛→絨毛萎縮→吸收不良→脂肪痢（steatorrhea）與腹瀉；常見於旅遊者腹瀉 |
 | ***Toxoplasma gondii*** | 弓蟲症（Toxoplasmosis）| 貓糞便中的 oocysts 或未煮熟的肉類中的 tissue cysts；免疫正常者通常無症狀或輕微淋巴結病；先天性感染（經胎盤）→脈絡膜視網膜炎、顱內鈣化、智能障礙；免疫抑制者（愛滋病）→腦炎（壞死性腦炎，*T. gondii* tachyzoites）|
 
+{{< fig "8.46" >}}
 {{< fig "8.47" >}}
+{{< fig "8.48" >}}
+{{< fig "8.49" >}}
+{{< fig "8.50" >}}
 {{< fig "8.51" >}}
 
 ---
-## Helminths
+## Helminths（蠕蟲）
 
 寄生蠕蟲是多細胞生物，具有複雜的生活史，在終宿主與一個或多個中間宿主之間交替。臨床表現與蟲體負荷（worm burden）直接相關。
 
@@ -258,12 +291,16 @@ TocOpen: false
 - 慢性炎症與纖維化是組織損傷的核心機制
 
 {{< fig "8.6" >}}
+{{< fig "8.52" >}}
+{{< fig "8.53" >}}
 {{< fig "8.54" >}}
 {{< fig "8.55" >}}
 {{< fig "8.56" >}}
+{{< fig "8.57" >}}
+{{< fig "8.58" >}}
 
 ---
-## 感染途徑與散布方式
+## Routes of Entry and Spread（感染途徑與散布方式）
 
 ### 進入途徑
 
@@ -273,6 +310,8 @@ TocOpen: false
 | **呼吸道** | 黏液纖毛清除（mucociliary escalator）、alveolar macrophages、sIgA | *M. tuberculosis*（抵抗 alveolar macrophage 殺傷）；病毒（破坏纖毛上皮）；*Bordetella pertussis*（colonizes respiratory epithelium）|
 | **胃腸道** | 胃酸（pH <2）、膽鹽、黏液層、normal gut flora、sIgA | *V. cholerae*（耐胃酸，大量繁殖）；*Shigella*（侵犯腸道上皮）；寄生蟲卵/囊體 |
 | **泌尿生殖道** | 尿液沖洗（micturition）、低 pH（陰道）、正常的 lactobacilli | *E. coli*（泌尿道感染最常見）；*N. gonorrhoeae*；*Chlamydia trachomatis*|
+
+{{< fig "8.1" >}}
 
 ### 病原體的散布方式
 
@@ -285,7 +324,7 @@ TocOpen: false
 {{< fig "8.11" >}}
 
 ---
-## How Microorganisms Cause Disease
+## How Microorganisms Cause Disease（微生物如何致病）
 
 ### 三種主要損傷機制
 
@@ -305,7 +344,7 @@ TocOpen: false
 | **隱藏於免疫豁免區（Immune-privileged sites）** | 病毒在 CNS、眼部或睪丸等免疫抑制微環境中存活 | HSV 在 dorsal root ganglion 潛伏；CMV 在 monocyte/macrophage 中潛伏 |
 
 ---
-## 新興與再浮現傳染病
+## Emerging and Reemerging Infections（新興與再浮現傳染病）
 
 ### 新病原體的發現因素
 
@@ -334,47 +373,3 @@ TocOpen: false
 - 感染途徑包括皮膚、呼吸道、胃腸道與泌尿生殖道；散布方式包括直接擴散、淋巴/血行散布與神經元軸突運輸
 - 病原體通過 antigenic variation、抗吞噬、阻斷 phagolysosome fusion、干擾 IFN 等機制逃避宿主免疫
 - 新興傳染病的出現與動物來源、檢測技術進步、免疫抑制增加密切相關
-
----
-
-## 原書圖片
-
-以下為本章其他原書圖片（依圖號排列）。
-
-{{< fig "8.1" >}}
-{{< fig "8.4" >}}
-{{< fig "8.5" >}}
-{{< fig "8.7" >}}
-{{< fig "8.10" >}}
-{{< fig "8.13" >}}
-{{< fig "8.15" >}}
-{{< fig "8.16" >}}
-{{< fig "8.17" >}}
-{{< fig "8.19" >}}
-{{< fig "8.21" >}}
-{{< fig "8.22" >}}
-{{< fig "8.23" >}}
-{{< fig "8.24" >}}
-{{< fig "8.25" >}}
-{{< fig "8.26" >}}
-{{< fig "8.27" >}}
-{{< fig "8.28" >}}
-{{< fig "8.30" >}}
-{{< fig "8.31" >}}
-{{< fig "8.32" >}}
-{{< fig "8.33" >}}
-{{< fig "8.34" >}}
-{{< fig "8.35" >}}
-{{< fig "8.38" >}}
-{{< fig "8.39" >}}
-{{< fig "8.41" >}}
-{{< fig "8.42" >}}
-{{< fig "8.43" >}}
-{{< fig "8.46" >}}
-{{< fig "8.48" >}}
-{{< fig "8.49" >}}
-{{< fig "8.50" >}}
-{{< fig "8.52" >}}
-{{< fig "8.53" >}}
-{{< fig "8.57" >}}
-{{< fig "8.58" >}}

@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## Red Cell Disorders
+## Red Cell Disorders（紅血球疾病）
 
 {{< fig "14.2" >}}
 
@@ -112,8 +112,15 @@ TocOpen: false
 - **確診**：Direct Coombs test（DAT，direct antiglobulin test）——檢測紅血球表面的抗體或補體
 
 {{< fig "14.1" >}}
+{{< fig "14.3" >}}
+{{< fig "14.4" >}}
 {{< fig "14.5" >}}
 {{< fig "14.6" >}}
+{{< fig "14.8" >}}
+{{< fig "14.9" >}}
+{{< fig "14.10" >}}
+{{< fig "14.11" >}}
+{{< fig "14.13" >}}
 {{< fig "14.14" >}}
 {{< fig "14.15" >}}
 
@@ -161,6 +168,9 @@ TocOpen: false
 
 {{< fig "14.16" >}}
 {{< fig "14.17" >}}
+{{< fig "14.18" >}}
+{{< fig "14.19" >}}
+{{< fig "14.20" >}}
 
 #### Aplastic Anemia（再生不良性貧血）
 
@@ -173,7 +183,7 @@ TocOpen: false
 {{< fig "14.25" >}}
 
 ---
-## Hemostasis 與 Bleeding Disorders
+## Bleeding Disorders（止血與出血性疾病）
 
 ### 止血系統概述
 
@@ -270,20 +280,3 @@ TocOpen: false
 - HIT 是 thrombosis > bleeding 的自體免疫疾病；TTP 由 ADAMTS13 缺乏引起（五聯症）
 - Hemophilia A/B 是 X 連鎖隱性因子 VIII/IX 缺乏；Hemarthrosis 是特徵性表現
 - DIC 是全身性凝血激活→微血栓+出血；根本病因治療是最關鍵的干預
-
----
-
-## 原書圖片
-
-以下為本章其他原書圖片（依圖號排列）。
-
-{{< fig "14.3" >}}
-{{< fig "14.4" >}}
-{{< fig "14.8" >}}
-{{< fig "14.9" >}}
-{{< fig "14.10" >}}
-{{< fig "14.11" >}}
-{{< fig "14.13" >}}
-{{< fig "14.18" >}}
-{{< fig "14.19" >}}
-{{< fig "14.20" >}}

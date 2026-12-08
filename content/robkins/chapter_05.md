@@ -14,7 +14,7 @@ TocOpen: false
 
 ---
 
-## Genetic Abnormalities Contributing to Human Disease
+## Genetic Abnormalities Contributing to Human Disease（致病的基因異常）
 
 ### Mutations in Protein-Coding Genes
 
@@ -50,7 +50,7 @@ TocOpen: false
 4. **其他非典型遺傳疾病**：如三核苷酸重複突變、粒線體 DNA 突變、基因體印記異常。
 
 ---
-## Mendelian Disorders: Single-Gene Defects
+## Mendelian Disorders: Single-Gene Defects（孟德爾單基因疾病）
 
 單一基因缺陷遵循孟德爾遺傳模式，個別罕見，但合計約佔所有成人住院病患的 1%、兒科住院病患的 6%-8%。
 
@@ -88,6 +88,8 @@ TocOpen: false
 - 突變常影響 **enzyme（酶）**
 - 異合子因安全餘裕通常功能正常
 
+{{< fig "5.5" >}}
+
 #### X-Linked Inheritance（X 連鎖遺傳）
 
 - Y 染色體無連鎖疾病（僅攜帶 SRY 基因）
@@ -99,7 +101,7 @@ TocOpen: false
 - 受影響男性不傳給兒子；所有女兒均為帶因者
 
 ---
-## Diseases of Structural Proteins
+## Diseases of Structural Proteins（結構蛋白疾病）
 
 ### Marfan Syndrome
 
@@ -131,7 +133,7 @@ TocOpen: false
 - **Classical EDS**：COL5A1/COL5A2 突變 → type V collagen 減少（自體顯性）
 
 ---
-## Diseases of Receptor Proteins or Channels
+## Diseases of Receptor Proteins or Channels（受體與通道蛋白疾病）
 
 {{< fig "5.7" >}}
 
@@ -150,6 +152,7 @@ TocOpen: false
 - **Class IV**：受體結合 LDL 後無法在 clathrin pits 內吞
 - **Class V**：受體可結合並內吞 LDL 但被困在 endosome 內
 
+{{< fig "5.6" >}}
 {{< fig "5.26" >}}
 
 ### Cystic Fibrosis (CF)
@@ -201,7 +204,7 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 **臨床表現：** 出生後第一週黃疸、肝腫大，攝取奶類後數天內嘔吐、腹瀉，生長遲緩，E. coli 敗血症風險增加。
 
 ---
-## Lysosomal Storage Diseases
+## Lysosomal Storage Diseases（溶酶體儲積症）
 
 **致病機制：** 遺傳性 lysosomal enzyme 缺乏 → 受質無法完全分解 → 不溶性代謝物堆積於 lysosome（**primary storage**）。自噬受損導致 **secondary storage**，累積功能失常的粒線體，產生自由基並誘發 apoptosis。
 
@@ -258,7 +261,7 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 **MPS II（Hunter syndrome）：** L-iduronate sulfatase 缺乏；X 連鎖隱性遺傳；無角膜混濁，病情通常較輕。
 
 ---
-## Glycogen Storage Diseases
+## Glycogen Storage Diseases（肝醣儲積症）
 
 肝醣代謝相關 enzyme 缺乏導致肝醣或異常肝醣在組織過度堆積。大多數為自體隱性遺傳。
 
@@ -272,7 +275,7 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 {{< fig "5.16" >}}
 
 ---
-## Complex Multigenic Disorders
+## Complex Multigenic Disorders（多基因複雜疾病）
 
 又稱 **multifactorial** 或 **polygenic disorders**，由遺傳變異與環境因素交互作用致病。
 
@@ -282,9 +285,11 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 - 許多疾病相關多形性位於非編碼區 → 影響表觀遺傳調控
 
 ---
-## Cytogenetic Disorders
+## Cytogenetic Disorders（染色體疾病）
 
 約每 200 名新生兒中有 1 名有染色體異常；無法存活的胚胎中比例更高（第一孕期自然流產中約 50%）。
+
+{{< fig "5.17" >}}
 
 ### Numeric Abnormalities
 
@@ -330,7 +335,7 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 {{< fig "5.21" >}}
 
 ---
-## Cytogenetic Disorders Involving Sex Chromosomes
+## Cytogenetic Disorders Involving Sex Chromosomes（性染色體疾病）
 
 ### Lyon Hypothesis
 
@@ -353,9 +358,11 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 {{< fig "5.22" >}}
 
 ---
-## Atypical Patterns of Single-Gene Inheritance
+## Atypical Patterns of Single-Gene Inheritance（非典型單基因遺傳）
 
 ### Triplet Repeat Mutations
+
+{{< fig "5.23" >}}
 
 #### Fragile X Syndrome
 
@@ -386,7 +393,7 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 {{< fig "5.28" >}}
 
 ---
-## Molecular Diagnosis
+## Molecular Diagnosis（分子診斷）
 
 **技術進展：** 人類基因組定序、PCR試劑、高解析度 microarray（gene chip）、next-generation sequencing (NGS)。
 
@@ -397,18 +404,7 @@ CFTR 為上皮細胞分泌 chloride 的主要途徑。CFTR 功能異常導致：
 - **Next-generation sequencing (NGS)**：可做 targeted sequencing（少量至數百個基因 panel）、whole exome sequencing (WES)、whole genome sequencing (WGS)
 - **Genomewide Association Studies (GWAS)**：識別與複雜疾病相關的全基因組變異 SNP
 
-{{< fig "5.31" >}}
-{{< fig "5.33" >}}
-
----
-
-## 原書圖片
-
-以下為本章其他原書圖片（依圖號排列）。
-
-{{< fig "5.5" >}}
-{{< fig "5.6" >}}
-{{< fig "5.17" >}}
 {{< fig "5.19" >}}
-{{< fig "5.23" >}}
+{{< fig "5.31" >}}
 {{< fig "5.32" >}}
+{{< fig "5.33" >}}

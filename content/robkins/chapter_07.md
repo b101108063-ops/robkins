@@ -14,7 +14,7 @@ Neoplasia（腫瘤）是病理學的核心章節，涵蓋從分子機制到臨�
 
 ---
 
-## Nomenclature and Epidemiology
+## Nomenclature and Epidemiology（命名與流行病學）
 
 ### Neoplasm 的命名規則
 
@@ -31,6 +31,9 @@ Neoplasia（腫瘤）是病理學的核心章節，涵蓋從分子機制到臨�
 - **Lymphoma** 總是惡性的
 - **Grading 與 Staging**：用於量化癌症侵襲性與擴散程度，Staging 在臨床上比 Grading 更有價值
 
+{{< fig "7.1" >}}
+{{< fig "7.2" >}}
+{{< fig "7.3" >}}
 {{< fig "7.23" >}}
 
 ### 良性腫瘤與惡性腫瘤的區別
@@ -43,8 +46,17 @@ Neoplasia（腫瘤）是病理學的核心章節，涵蓋從分子機制到臨�
 | 核分裂 | 少見 | 常見 |
 | 邊界 | 清楚 | 不清楚 |
 
+{{< fig "7.4" >}}
+{{< fig "7.5" >}}
+{{< fig "7.6" >}}
+{{< fig "7.9" >}}
+{{< fig "7.10" >}}
+{{< fig "7.11" >}}
+{{< fig "7.12" >}}
+{{< fig "7.16" >}}
+
 ---
-## Molecular Basis of Neoplasia
+## Molecular Basis of Neoplasia（腫瘤的分子基礎）
 
 {{< fig "7.40" >}}
 {{< fig "7.48" >}}
@@ -87,7 +99,7 @@ Neoplasia（腫瘤）是病理學的核心章節，涵蓋從分子機制到臨�
 **非整倍體**是指染色體數目不是23（單倍體）的整倍數。機制：的有絲分裂檢查點錯誤。
 
 ---
-## Carcinogenesis: A Multistep Process
+## Carcinogenesis: A Multistep Process（多步驟致癌）
 
 癌症的發生是**多步驟過程**，需要累積多個基因改變。
 
@@ -104,8 +116,10 @@ Neoplasia（腫瘤）是病理學的核心章節，涵蓋從分子機制到臨�
 
 儘管起源於單克隆，惡性腫瘤在臨床表現時通常是**基因異質的**。
 
+{{< fig "7.20" >}}
+
 ---
-## Hallmarks of Cancer
+## Hallmarks of Cancer（癌症特徵）
 
 所有癌症都展現細胞生理的八種基本改變（癌症的標誌）：
 
@@ -200,7 +214,7 @@ MYC 失調來源：
 所有癌症似乎都有使 G1/S 檢查點失活的基因損傷。
 
 ---
-## Tumor Suppressor Genes
+## Tumor Suppressor Genes（抑癌基因）
 
 **腫瘤抑制基因**編碼對細胞增殖「踩剎車」的蛋白質。其失活使細胞對生長抑制信號不再敏感。
 
@@ -230,6 +244,9 @@ G1/S 檢查點機制：
 - **CDK4 激活**和 **cyclin D 過表達** → 磷酸化/抑制 RB
 - **CDKN2A (p16) 丟失** → 移除對 CDK4/6 的抑制 → RB 抑制
 
+{{< fig "7.25" >}}
+{{< fig "7.26" >}}
+
 ### TP53：基因組的守護者
 
 **TP53** 編碼 **p53**——細胞應激的中心監測器。
@@ -251,6 +268,8 @@ p53 被稱為<strong>「基因組的守護者」</strong>。p53 丟失後，DNA 
 - 超過70%的人類癌症有 TP53 突變
 - 其餘癌症通常有 TP53 上游或下游基因的缺陷
 - **Li-Fraumeni 症候群**——遺傳突變 TP53 等位基因；50歲前惡性腫瘤風險增加25倍
+
+{{< fig "7.27" >}}
 
 ### TGF-β 路徑
 
@@ -287,7 +306,7 @@ APC 功能：
 {{< fig "7.28" >}}
 
 ---
-## Altered Cellular Metabolism
+## Altered Cellular Metabolism（細胞代謝改變）
 
 癌細胞表現**Warburg 效應**（有氧糖酵解）——即使在氧氣充足的情況下也高度攝取葡萄糖並轉化為乳酸。
 
@@ -316,7 +335,7 @@ APC 功能：
 見於膽管癌、神經膠質瘤、急性骨髓性白血病和肉瘤。
 
 ---
-## Evasion of Cell Death
+## Evasion of Cell Death（逃避細胞死亡）
 
 癌細胞面臨內在應激（DNA 損傷、代謝紊亂、缺氧），可誘導細胞凋亡——尤其是在化療和放療時。
 
@@ -363,6 +382,8 @@ Telomere 危機途徑：
 - **85-95%的癌症**使用 telomerase 上調來維持 telomere
 - 某些腫瘤使用**替代性 telomere 延長機制（ALT）**（依賴 DNA 重組）
 
+{{< fig "7.32" >}}
+
 ---
 ## Sustained Angiogenesis（持續血管新生）
 
@@ -392,6 +413,9 @@ Telomere 危機途徑：
 5. 形成微轉移
 6. 生長成肉眼可見的腫瘤
 
+{{< fig "7.13" >}}
+{{< fig "7.14" >}}
+{{< fig "7.34" >}}
 {{< fig "7.35" >}}
 
 ### 侵襲細胞外基質
@@ -431,7 +455,7 @@ Telomere 危機途徑：
 
 {{< fig "7.38" >}}
 
-#### 腫瘤抗原
+### 腫瘤抗原
 
 癌細胞表達刺激免疫系統的抗原。腫瘤抗原的來源：
 
@@ -440,7 +464,9 @@ Telomere 危機途徑：
 3. **癌症-睪丸抗原**——在除睪丸生殖細胞外的所有成人組織中沉默
 4. **病毒抗原**——來自致癌病毒的蛋白質（HPV、EBV）
 
-#### 腫瘤的免疫逃避機制
+{{< fig "7.36" >}}
+
+### 腫瘤的免疫逃避機制
 
 腫瘤透過以下機制逃避免疫力：
 1. **抗原表達丟失**——腫瘤細胞下調新抗原或 MHC class I
@@ -455,10 +481,12 @@ Telomere 危機途徑：
 - **抗 CTLA4 抗體**（如 ipilimumab）——釋放淋巴結中 T 細胞激活的剎車
 - **抗 PD-1/抗 PD-L1 抗體**（如 pembrolizumab、nivolumab）——恢復腫瘤組織中 CTL 的殺傷能力
 
----
-## Genomic Instability as an Enabler of Malignancy
+{{< fig "7.39" >}}
 
-#### 遺傳性非息肉病結腸癌（HNPCC）症候群
+---
+## Genomic Instability as an Enabler of Malignancy（基因體不穩定）
+
+### 遺傳性非息肉病結腸癌（HNPCC）症候群
 
 - **DNA 錯配修復**基因缺陷
 - 錯配修復基因作為 DNA 的「拼寫檢查器」
@@ -466,20 +494,20 @@ Telomere 危機途徑：
 
 {{< fig "7.8" >}}
 
-#### 色素性乾皮病
+### 色素性乾皮病
 
 - **核苷酸切除修復**途徑缺陷
 - 無法修復 UV 誘導的**嘧啶二聚體**
 - 大幅增加陽光暴露區域**皮膚癌**的風險
 
-#### BRCA1 與 BRCA2
+### BRCA1 與 BRCA2
 
 - 種系突變佔家族性乳癌的50%
 - 功能於**同源重組 DNA 修復**途徑
 - 兩個拷貝都必須失活才能發生癌症
 
 ---
-## Tumor-Promoting Inflammation as an Enabler of Malignancy
+## Tumor-Promoting Inflammation as an Enabler of Malignancy（促腫瘤發炎）
 
 發炎細胞修改腫瘤微環境以 enable 癌症標誌：
 
@@ -493,7 +521,7 @@ Telomere 危機途徑：
 「癌症就像不癒合的傷口。」
 
 ---
-## Etiology of Cancer: Carcinogenic Agents
+## Etiology of Cancer: Carcinogenic Agents（致癌因子）
 
 ### 化學致癌物
 
@@ -526,7 +554,7 @@ Telomere 危機途徑：
 - **黑色素瘤**——與強烈間歇性暴露相關（日光浴）
 
 ---
-## Viral and Microbial Oncogenesis
+## Viral and Microbial Oncogenesis（病毒與微生物致癌）
 
 ### 人類乳突病毒（HPV）
 
@@ -575,7 +603,7 @@ Telomere 危機途徑：
 - **CagA**（細胞毒素相關 A 基因）——通過致病島注入胃上皮細胞 → 模擬不受調節的生長因子刺激
 
 ---
-## Clinical Aspects of Neoplasia
+## Clinical Aspects of Neoplasia（腫瘤的臨床面向）
 
 ### 腫瘤對宿主的影響
 
@@ -605,7 +633,7 @@ Telomere 危機途徑：
 - **非細菌性血栓性心內膜炎**——高凝狀態
 
 ---
-## Laboratory Diagnosis of Cancer
+## Laboratory Diagnosis of Cancer（癌症的實驗室診斷）
 
 ### 形態學方法
 
@@ -614,9 +642,13 @@ Telomere 危機途徑：
 - **細針穿刺**——從可觸及或深部腫塊抽取細胞
 - **細胞學（Papanicolaou）抹片**——檢測脫落癌細胞
 
+{{< fig "7.44" >}}
+
 ### 免疫組織化學與流式細胞術
 
 檢測蛋白質表達模式；幫助診斷和分類。
+
+{{< fig "7.45" >}}
 
 ### 腫瘤標記
 
@@ -643,33 +675,3 @@ Telomere 危機途徑：
 | 侵襲與轉移 | E-cadherin 丟失； EMT（SNAIL/TWIST）； MMPs；趨化因子受體（CXCR4） |
 | 逃避免疫監控 | 抗原丟失；檢查點激活（PD-L1/PD-1、CTLA4）；免疫抑制微環境 |
 | .enable 特徵 | 基因組不穩定性（DNA 修復缺陷）；腫瘤促進性發炎 |
-
----
-
-## 原書圖片
-
-以下為本章其他原書圖片（依圖號排列）。
-
-{{< fig "7.1" >}}
-{{< fig "7.2" >}}
-{{< fig "7.3" >}}
-{{< fig "7.4" >}}
-{{< fig "7.5" >}}
-{{< fig "7.6" >}}
-{{< fig "7.9" >}}
-{{< fig "7.10" >}}
-{{< fig "7.11" >}}
-{{< fig "7.12" >}}
-{{< fig "7.13" >}}
-{{< fig "7.14" >}}
-{{< fig "7.16" >}}
-{{< fig "7.20" >}}
-{{< fig "7.25" >}}
-{{< fig "7.26" >}}
-{{< fig "7.27" >}}
-{{< fig "7.32" >}}
-{{< fig "7.34" >}}
-{{< fig "7.36" >}}
-{{< fig "7.39" >}}
-{{< fig "7.44" >}}
-{{< fig "7.45" >}}
