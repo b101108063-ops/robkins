@@ -31,6 +31,7 @@
 - 第 20 章新增急性腎小管損傷、尿酸腎病變、腎動脈狹窄／粥狀栓塞／瀰漫性皮質壞死、尿路阻塞與結石、腎細胞癌與腎盂泌尿上皮癌；本章圖片已全部歸位。
 - 第 11 章新增血管炎（大／中／小血管、ANCA、Buerger）、雷諾現象、靜脈與淋巴管疾病、血管腫瘤（hemangioma、bacillary angiomatosis、Kaposi、angiosarcoma）、血管介入病理；本章圖片已全部歸位。
 - 第 25 章補上原本空白的命名一節（臨床與組織名詞表），新增魚鱗癬、表皮鬆解性水皰症／紫質症、脂漏性角化症與附屬器腫瘤、黑色素細胞痣、dermatofibroma／DFSP、mycosis fungoides／mastocytosis；本章圖片已全部歸位。
+- 第 26 章新增副甲狀腺機能亢進（brown tumor）、腎性骨病變、骨壞死、aneurysmal bone cyst／nonossifying fibroma／fibrous dysplasia、痛風與假痛風、橫紋肌肉瘤；本章圖片已全部歸位。
 
 ## 章節對照（Basic 24 章 → PBoD 29 章）
 

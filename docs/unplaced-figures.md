@@ -2,7 +2,7 @@
 
 這些圖片目前放在各章最後的「原書圖片」區，因為筆記還沒有對應段落。補寫該主題後，把 `{{< fig "N.M" >}}` 移到新段落即可。
 
-共 60 張。
+共 52 張。
 
 | 章 | 圖號 | 原書圖說 |
 |---|---|---|
@@ -57,12 +57,4 @@
 | 22 | 22.13 | Endocervical polyp composed of a dense fibrous stroma covered with endocervical  |
 | 23 | 23.10 | Gynecomastia |
 | 24 | 24.7 | Adamantinomatous craniopharyngioma, demonstrating characteristic compact, lamell |
-| 26 | 26.12 | Hyperparathyroidism with osteoclasts boring into the center of the trabeculum (d |
-| 26 | 26.13 | Resected rib, harboring an expansile brown tumor adjacent to the costal cartilag |
-| 26 | 26.14 | Mechanisms of renal osteodystrophy involve homeostasis and endocrine signaling b |
-| 26 | 26.19 | Femoral head with a subchondral, wedge-shaped pale area of osteonecrosis |
-| 26 | 26.33 | (A) Coronal computed axial tomography scan showing an eccentric delineated by a  |
-| 26 | 26.37 | Fibrous dysplasia composed of curvilinear trabeculae of woven bone that lack con |
-| 26 | 26.48 | Pseudogout. (A) Deposits are present in cartilage and consist of amorphous basop |
-| 26 | 26.53 | Rhabdomyosarcoma |
 | 27 | 27.14 | Schwannoma and plexiform neurofibroma |
