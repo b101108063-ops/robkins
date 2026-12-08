@@ -74,7 +74,8 @@ TocOpen: false
 
 **致病機制**：
 - 多數病例源於**即發性（第一型）過敏反應**
-- 過敏原通過附著於肥大細胞表面的 **IgG 抗體**觸發肥大細胞脫顆粒
+- 過敏原與附著在肥大細胞表面的 **IgE 抗體**結合（交聯）而觸發脫顆粒
+- 非 IgE 媒介：直接刺激肥大細胞的物質（opiates、某些抗生素、顯影劑）、**ACE 抑制劑**（bradykinin，造成血管性水腫）、**遺傳性血管性水腫**（C1 inhibitor 缺乏）；慢性蕁麻疹常為自體免疫（抗 FcεRI 或抗 IgE 抗體）脫顆粒
 
 **形態學**：
 - 稀疏的淺表血管周浸潤，單核細胞，嗜中性粒細胞，有時嗜酸性粒細胞
@@ -127,6 +128,13 @@ TocOpen: false
 
 {{< fig "25.24" >}}
 
+**Stevens-Johnson syndrome（SJS）與 toxic epidermal necrolysis（TEN）**：
+- 同一疾病光譜，依**表皮剝離面積**分：SJS <10%、TEN >30%
+- 多由**藥物**引起：**sulfonamides**、**allopurinol**、**抗癲癇藥（carbamazepine、phenytoin、lamotrigine）**、NSAIDs、nevirapine
+- **HLA-B*15:02** 與 carbamazepine 引發 SJS／TEN 高度相關（**台灣與東南亞人**用藥前建議篩檢）；HLA-B*58:01 與 allopurinol 相關
+- CD8+ T 細胞與 **granulysin** 造成廣泛角質細胞凋亡 → 全層表皮壞死、**表皮下水泡**
+- 臨床：發燒、皮膚疼痛、大片剝離（**Nikolsky sign** 陽性）、**兩處以上黏膜**糜爛（口、眼、生殖器）；TEN 死亡率可達 30%（感染、體液流失），按燒傷照護
+
 ## Chronic Inflammatory Dermatoses（慢性發炎性皮膚病）
 
 ### 牛皮癬（Psoriasis）
@@ -164,6 +172,36 @@ TocOpen: false
 
 {{< fig "25.26" >}}
 
+### Seborrheic Dermatitis（脂漏性皮膚炎）
+
+- 好發**皮脂腺豐富**區域：頭皮（頭皮屑、嬰兒的乳痂）、臉部（眉間、鼻唇溝）、耳後、胸前
+- 與皮脂與 **Malassezia** 酵母菌相關；**帕金森病**與 **HIV** 患者常見且嚴重
+- 油膩、黃色鱗屑的紅斑；組織學類似乾癬與海綿樣皮膚炎混合
+
+### Lichen Simplex Chronicus（慢性單純苔蘚）
+
+- 反覆**搔抓摩擦**造成的皮膚增厚（苔蘚化）；組織學為**棘層增厚**、角化過度、真皮乳頭纖維化
+- 常見於頸後、手腕、小腿、外陰；可與其他搔癢性皮膚病並存
+
+### Lupus Erythematosus（皮膚紅斑性狼瘡）
+
+- **全身性紅斑性狼瘡**：臉部**蝴蝶斑**、光敏感
+- **盤狀紅斑性狼瘡（discoid LE）**：多侷限於皮膚，約 10% 進展為全身性；臉與頭皮的鱗屑性紅斑，留下疤痕與**疤痕性禿髮**
+- 組織學：**介面性皮膚炎**（基底細胞空泡變性）、血管與附屬器周圍淋巴球浸潤、真皮黏液沉積；直接免疫螢光在真皮表皮交界見 **IgG 與補體帶狀沉積（lupus band）**
+
+### Acne Vulgaris（尋常性痤瘡）
+
+- 青春期幾乎普遍；**毛囊皮脂腺單位**的慢性發炎
+- 四大機轉：**雄性素**刺激皮脂分泌、毛囊**角化異常**阻塞開口（粉刺）、**Cutibacterium acnes** 增殖、發炎反應
+- 非發炎性的開放（黑頭）與閉鎖（白頭）粉刺 → 發炎性丘疹、膿皰、結節囊腫、疤痕
+- 藥物（類固醇、lithium、雄性素）可誘發；isotretinoin 治療（致畸胎）
+
+### Panniculitis（脂膜炎）
+
+- **Erythema nodosum（結節性紅斑）**：**最常見的脂膜炎**；小腿前側**疼痛的紅色結節**，不潰破、數週消退不留疤；與**鏈球菌感染**、**結核**、**sarcoidosis**、**IBD**、藥物（口服避孕藥、sulfonamides）、懷孕相關；組織學為**中隔性脂膜炎**
+- **Erythema induratum**：小腿**後側**；**小葉性脂膜炎**伴血管炎與壞死，可潰破；與結核過敏相關
+- 其他：胰臟疾病（胰酵素外漏）、冷傷害、外傷
+
 ### 總結：慢性發炎性皮膚病
 
 - **牛皮癬**是 T 細胞媒介的發炎性皮膚病，特徵為表皮增殖與銀白色鱗屑
@@ -195,6 +233,12 @@ TocOpen: false
 - 深部黴菌感染：更大組織損傷，常為**肉芽腫性反應**
 
 {{< fig "25.40" >}}
+
+### Other Infections（其他感染）
+
+- **Molluscum contagiosum（傳染性軟疣）**：痘病毒；**中央凹陷**的珍珠狀丘疹；表皮細胞內大型嗜伊紅胞質包涵體（**molluscum bodies**）；兒童與免疫不全者多發
+- **Scabies（疥瘡）**：疥蟎在角質層挖隧道；指縫、腕部、腰部、生殖器**夜間劇癢**；可群聚感染；免疫不全或老年人可發生**結痂型（挪威疥）**
+- **Cellulitis 與 erysipelas**：見第 8 章
 
 ### 疣（Verrucae）
 
@@ -421,4 +465,6 @@ TocOpen: false
 - **黑色素細胞痣**由交界性 → 複合性 → 真皮內，深部細胞逐漸成熟是良性指標；家族性多發 dysplastic nevi（CDKN2A）黑色素瘤風險高
 - **DFSP**：CD34 陽性、車輪狀排列、COL1A1-PDGFB，易局部復發
 - **Mycosis fungoides**：CD4+ T 細胞、Pautrier microabscesses；**mastocytosis**：KIT 突變、Darier sign
+- **SJS／TEN**：藥物（carbamazepine 與 HLA-B*15:02、allopurinol 與 HLA-B*58:01）、廣泛角質細胞凋亡與黏膜侵犯
+- **結節性紅斑**：小腿前側、中隔性脂膜炎，與鏈球菌、結核、sarcoidosis、IBD 相關；**盤狀狼瘡**有 lupus band 與疤痕性禿髮；**痤瘡**與雄性素、角化異常、C. acnes 相關
 - **魚鱗癬**（filaggrin）、**表皮鬆解性水皰症**（keratin 5／14、第 VII 型膠原）、**紫質症**（光照後表皮下水皰、無發炎）
