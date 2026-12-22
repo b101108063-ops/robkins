@@ -2,7 +2,6 @@ baseURL = "/robkins/"
 locale = "zh-tw"
 languageCode = "zh-tw"
 title = "Robbins & Cotran Pathologic Basis of Disease 精讀筆記"
-theme = "PaperMod"
 
 [frontmatter]
 date = ["date", "publishDate", "lastmod"]

@@ -1,0 +1,13 @@
+{{ define "main" }}
+{{ $b := partial "book-data.html" . }}
+<main id="main" class="home">
+  <h1>{{ $b.title }}</h1>
+  <p class="sub">{{ replace $b.sub "{n}" (string (len (partialCached "book.html" site "book").flat)) }}</p>
+  <form class="find" action="{{ "search/" | relURL }}" role="search">
+    <input type="search" name="q" aria-label="搜尋全部章節" placeholder="{{ $b.hint | default "搜尋藥名、疾病或數值" }}" autocomplete="off">
+    <button>搜尋</button>
+  </form>
+  {{ with $b.notice }}<div class="notice">{{ . | markdownify }}</div>{{ end }}
+  {{ partial "chapters.html" (dict "only" "") }}
+</main>
+{{ end }}

@@ -1,0 +1,8 @@
+{{ define "tools" }}{{ if partialCached "current.html" . .RelPermalink }}<button type="button" id="toc-btn" aria-expanded="false" aria-controls="toc">目錄</button>{{ end }}{{ end }}
+{{ define "title" }}{{ with partialCached "current.html" . .RelPermalink }}{{ .m.title }}{{ else }}{{ .Title }}{{ end }} | {{ (partial "book-data.html" .).title }}{{ end }}
+{{ define "main" }}
+{{ $cur := partialCached "current.html" . .RelPermalink }}
+{{ if $cur }}{{ partial "chapter.html" (dict "page" . "cur" $cur) }}
+{{ else }}<main id="main" class="home"><h1>{{ .Title }}</h1><article class="prose">{{ .Content }}</article></main>{{ end }}
+{{ end }}
+{{ define "scripts" }}{{ if partialCached "current.html" . .RelPermalink }}{{ partial "toc-js.html" . }}{{ end }}{{ end }}

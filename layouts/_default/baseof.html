@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{{ block "title" . }}{{ (partial "book-data.html" .).title }}{{ end }}</title>
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preload" href="{{ "fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{ with resources.Get "css/site.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="bar">
+  <a class="brand" href="{{ site.Home.RelPermalink }}">{{ (partial "book-data.html" .).title }}</a>
+  <div class="tools">
+    {{ block "tools" . }}{{ end }}
+    <a href="{{ "search/" | relURL }}">搜尋</a>
+    <button type="button" id="theme">深色</button>
+  </div>
+</header>
+{{ block "main" . }}{{ end }}
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme');
+  var sys = matchMedia('(prefers-color-scheme: dark)');
+  function dark() { return root.dataset.theme ? root.dataset.theme === 'dark' : sys.matches; }
+  function label() { btn.textContent = dark() ? '淺色' : '深色'; }
+  btn.addEventListener('click', function () {
+    root.dataset.theme = dark() ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    label();
+  });
+  sys.addEventListener('change', label);
+  label();
+})();
+</script>
+{{ block "scripts" . }}{{ end }}
+</body>
+</html>
