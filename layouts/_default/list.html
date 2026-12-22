@@ -1,0 +1,17 @@
+{{ define "tools" }}{{ if .File }}{{ if partialCached "current.html" . .RelPermalink }}<button type="button" id="toc-btn" aria-expanded="false" aria-controls="toc">目錄</button>{{ end }}{{ end }}{{ end }}
+{{ define "title" }}{{ $t := .Title }}{{ if .File }}{{ with partialCached "current.html" . .RelPermalink }}{{ $t = .m.title }}{{ end }}{{ end }}{{ $t }} | {{ (partial "book-data.html" .).title }}{{ end }}
+{{ define "main" }}
+{{ $cur := false }}{{ $key := "" }}{{ if .File }}{{ $cur = partialCached "current.html" . .RelPermalink }}{{ $key = strings.TrimSuffix "/" .File.Dir }}{{ end }}
+{{ if $cur }}{{ partial "chapter.html" (dict "page" . "cur" $cur) }}
+{{ else }}
+<main id="main" class="home">
+  <h1>{{ .Title }}</h1>
+  {{ if in (slice "taxonomy" "term") .Kind }}<ul class="plain-list">{{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+  {{ else }}
+  {{ $hit := false }}{{ range (partialCached "book.html" site "book").groups }}{{ if and $key (eq .key $key) }}{{ $hit = true }}{{ end }}{{ end }}
+  {{ partial "chapters.html" (dict "only" (cond $hit $key "")) }}
+  {{ end }}
+</main>
+{{ end }}
+{{ end }}
+{{ define "scripts" }}{{ if .File }}{{ if partialCached "current.html" . .RelPermalink }}{{ partial "toc-js.html" . }}{{ end }}{{ end }}{{ end }}

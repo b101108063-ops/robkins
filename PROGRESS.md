@@ -8,8 +8,8 @@
   原本網站是照 *Robbins Basic Pathology* 10e（24 章）排的，已改為 PBoD 29 章編號。
 - **網址**：`/robkins/robkins/chapter_NN/`（NN = PBoD 章號，兩位數）。
   注意：舊網址的章號是 Basic 版，重整後同一網址可能對應到不同章節。
-- **首頁**：依 11 個系統分組列出 29 章（分組設定在 `data/parts.yaml`），附全書搜尋（讀取 `index.json`）。
-- **章節頁**：PaperMod 目錄（TOC）、上一章／全書目錄／下一章導覽。
+- **首頁**：依 11 個系統分組列出 29 章（分組設定在 `data/book.yaml`），附全書搜尋（讀取 `index.json`）。
+- **章節頁**：本章目錄、上一章／下一章導覽（版型與 ICU Book 相同）。
 - **原書圖片**：從章節 PDF 自動裁切 1,087 張圖（`static/images/chNN/fig_N_M.webp`），
   以 `{{< fig "N.M" >}}` shortcode 插入；圖說取原書圖說第一句（`data/figures/chNN.json`）。
   - 依圖說關鍵字自動對應到最相關的段落；對不到的放在各章最後的「原書圖片」區。

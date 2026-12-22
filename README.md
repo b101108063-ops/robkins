@@ -8,12 +8,12 @@ Robbins & Cotran *Pathologic Basis of Disease* 10th ed.（Kumar, Abbas, Aster, 2
 
 ```
 content/robkins/chapter_NN.md   各章筆記（NN = PBoD 章號）
-data/parts.yaml                 首頁的 11 個系統分組
+data/book.yaml                  書名與首頁的 11 個系統分組
 data/figures/chNN.json          原書圖片清單（檔名＋圖說），供 fig shortcode 使用
 static/images/chNN/             從章節 PDF 裁切的原書圖片（WebP）
 layouts/                        首頁、章節導覽、fig shortcode
-assets/css/extended/            自訂樣式
-themes/PaperMod/                主題（直接放在 repo，不是 submodule）
+assets/css/site.css             樣式
+themes/PaperMod/                舊主題（版型已改為自有 layouts，不再使用）
 tools/                          圖片裁切與一次性整理腳本
 docs/unplaced-figures.md        尚未放進正文的原書圖片清單
 PROGRESS.md                     進度與待辦（新對話先讀這份）
