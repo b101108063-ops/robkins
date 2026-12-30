@@ -102,7 +102,7 @@ TocOpen: false
 - X 連鎖隱性遺傳
 - **分子缺陷**：G6PD——pentose phosphate pathway 的第一個酶，負責產生 NADPH
 - NADPH 維持 glutathione 的還原狀態（GSH）→保護紅血球免於氧化損傷
-- 暴露於氧化壓力時（如蠶豆症[favism]中的蠶豆、某些藥物：primaquine、sulfamethoxazole、dapsone；或嚴重感染）→紅血球無法對抗氧化壓力→Heinz bodies（氧化變性血紅蛋白沉淀）形成→Bite cells（脾臟巨噬細胞將 Heinz bodies「咬出」後的殘餘）→溶血
+- 暴露於氧化壓力時（如蠶豆症[favism]中的蠶豆、某些藥物：primaquine、sulfamethoxazole、dapsone；或嚴重感染）→紅血球無法對抗氧化壓力→Heinz bodies（氧化變性血紅蛋白沉澱）形成→Bite cells（脾臟巨噬細胞將 Heinz bodies「咬出」後的殘餘）→溶血
 - **確診**：G6PD 酶活性測定（在溶血急性期後測量，因年輕紅血球酶活性較高）
 
 **Paroxysmal Nocturnal Hemoglobinuria（陣發性夜間血紅蛋白尿，PNH）：**
@@ -201,7 +201,7 @@ TocOpen: false
 #### Other Forms of Marrow Failure（其他骨髓衰竭）
 
 - **Pure red cell aplasia（純紅血球再生不良）**：只影響紅血球系；可伴隨**胸腺瘤**、大顆粒淋巴球白血病、自體免疫疾病；**parvovirus B19** 感染紅血球前驅細胞 → 在**慢性溶血患者**（如鐮刀型、遺傳性球形紅血球增多症）造成**暫時性再生不良危象**
-- **Myelophthisic anemia（骨髓痨性貧血）**：骨髓被**轉移癌**（乳癌、肺癌、前列腺癌）、肉芽腫或纖維化**取代**；周邊抹片出現**淚滴狀紅血球**與**leukoerythroblastosis**（未成熟的骨髓細胞與有核紅血球）
+- **Myelophthisic anemia（骨髓癆性貧血）**：骨髓被**轉移癌**（乳癌、肺癌、前列腺癌）、肉芽腫或纖維化**取代**；周邊抹片出現**淚滴狀紅血球**與**leukoerythroblastosis**（未成熟的骨髓細胞與有核紅血球）
 - **慢性腎病**：EPO 製造減少 → 正球性貧血；以 EPO 治療
 - **慢性肝病、內分泌疾病**（甲狀腺功能低下）
 
@@ -355,6 +355,6 @@ TocOpen: false
 - Hemophilia A/B 是 X 連鎖隱性因子 VIII/IX 缺乏；Hemarthrosis 是特徵性表現
 - DIC 是全身性凝血激活→微血栓+出血；根本病因治療是最關鍵的干預
 - 急性失血的危險是血容量不足；慢性失血造成缺鐵。MAHA（DIC、TTP、HUS、人工瓣膜）有裂片紅血球；溶血共同特徵為網狀紅血球上升、haptoglobin 下降
-- 純紅血球再生不良（胸腺瘤、parvovirus B19 再生不良危象）、骨髓痨性貧血（淚滴狀紅血球、leukoerythroblastosis）
+- 純紅血球再生不良（胸腺瘤、parvovirus B19 再生不良危象）、骨髓癆性貧血（淚滴狀紅血球、leukoerythroblastosis）
 - 紅血球增多症：相對性（脫水）與絕對性（原發 PV 的 EPO 低；續發性缺氧或腫瘤分泌 EPO）
 - 血管壁出血（HHT、IgA vasculitis、壞血病）、血小板功能異常（Bernard-Soulier GpIb、Glanzmann GpIIb-IIIa、aspirin）、HUS（Shiga toxin 或補體異常）、輸血反應（ABO 急性溶血、TRALI）
