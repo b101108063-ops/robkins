@@ -48,7 +48,7 @@ TocOpen: false
 | 途徑 | 正常防禦機制 | 突破防禦的致病菌 |
 |------|------------|---------------|
 | **皮膚** | 完整表皮、低 pH、脂肪酸、normal flora | *S. aureus*（經毛囊、汗腺侵入）；黴菌（經角蛋白侵入）；寄生蟲幼蟲（血吸蟲 cercariae、鉤蟲幼蟲）|
-| **呼吸道** | 黏液纖毛清除（mucociliary escalator）、alveolar macrophages、sIgA | *M. tuberculosis*（抵抗 alveolar macrophage 殺傷）；病毒（破坏纖毛上皮）；*Bordetella pertussis*（colonizes respiratory epithelium）|
+| **呼吸道** | 黏液纖毛清除（mucociliary escalator）、alveolar macrophages、sIgA | *M. tuberculosis*（抵抗 alveolar macrophage 殺傷）；病毒（破壞纖毛上皮）；*Bordetella pertussis*（colonizes respiratory epithelium）|
 | **胃腸道** | 胃酸（pH <2）、膽鹽、黏液層、normal gut flora、sIgA | *V. cholerae*（耐胃酸，大量繁殖）；*Shigella*（侵犯腸道上皮）；寄生蟲卵/囊體 |
 | **泌尿生殖道** | 尿液沖洗（micturition）、低 pH（陰道）、正常的 lactobacilli | *E. coli*（泌尿道感染最常見）；*N. gonorrhoeae*；*Chlamydia trachomatis*|
 
