@@ -50,7 +50,7 @@ TocOpen: false
 
 | 類型 | 位置 | 機制 | 臨床特點 |
 |------|------|------|---------|
-| **血管外溶血（Extravascular hemolysis）** | 脾臟（網狀內皮系統）| 缺陷紅血球被巨噬細胞識別並吞噬 | 黃疸（ indirect bilirubin↑）、脾腫大、膽結石（膽紅素鈣結石）、網狀紅血球增多 |
+| **血管外溶血（Extravascular hemolysis）** | 脾臟（網狀內皮系統）| 缺陷紅血球被巨噬細胞識別並吞噬 | 黃疸（indirect bilirubin↑）、脾腫大、膽結石（膽紅素鈣結石）、網狀紅血球增多 |
 | **血管內溶血（Intravascular hemolysis）** | 循環血液中 | 紅血球在血管內直接破裂 | 血紅蛋白血症（hemoglobinemia）、血紅蛋白尿（hemoglobinuria）、含鐵血黃素尿（hemosiderinuria）、血漿 free hemoglobin↑、lactate dehydrogenase↑ |
 
 **Hereditary Spherocytosis（遺傳性球形紅血球增多症）：**
@@ -80,7 +80,7 @@ TocOpen: false
   - **脾臟自體切除（Autosplenectomy）**：反覆脾臟梗塞→纖維化→功能性無脾（免疫功能減退→感染風險增加，特別是 encapsulated bacteria：*S. pneumoniae*、*H. influenzae*、*N. meningitidis*）
   - **勃起功能障礙（Priapism）**：陰莖血管阻塞
 - **慢性併發症**：腿部潰瘍（stasis + sickling →組織缺血）、膽結石（慢性 hemolysis）、視網膜病變、骨頭缺血性壞死（femoral head）、腎功能減退（hyposthenuria——腎髓質缺氧導致濃縮功能障礙）
-- **確診**：Hemoglobin electrophoresis（血紅蛋白電泳）——HbS 檢出；Sickle cell test（ metabisulfite 或 sodium metabisulfite 誘導 sickling）
+- **確診**：Hemoglobin electrophoresis（血紅蛋白電泳）——HbS 檢出；Sickle cell test（metabisulfite 或 sodium metabisulfite 誘導 sickling）
 
 **Thalassemia（地中海貧血）：**
 - **分子基礎**：α 或 β-globin 基因的突變或缺失→對應 globin 鏈合成減少（thalassemia = 「肽鏈合成障礙」）
@@ -314,7 +314,7 @@ TocOpen: false
 - **vWF 缺陷**：兩個功能受影響
   - **Platelet adhesion 受損**（vWF 作為血小板與受損內皮/膠原間的橋樑）→黏膜出血（鼻出血、牙齦出血、月經過多）、皮膚瘀點
   - **Factor VIII 減少**（vWF 穩定循環中的 Factor VIII）→PTT 可能輕度延長
-- **類型**：Type 1（ quantitative deficiency，最常見，75%）| Type 2（qualitative defects，4 個亞型）| Type 3（severe quantitative deficiency）
+- **類型**：Type 1（quantitative deficiency，最常見，75%）| Type 2（qualitative defects，4 個亞型）| Type 3（severe quantitative deficiency）
 - 確診：vWF antigen、ristocetin cofactor activity（vWF function）、Factor VIII 活性
 - 治療：DDAVP（Type 1 與 2A）；Factor VIII/vWF 濃縮製劑（Type 3）
 
@@ -325,7 +325,7 @@ TocOpen: false
 - **全身性凝血系統激活**→微血栓沉積於小血管（組織缺血、器官功能障礙）→**凝血因子與血小板耗竭**→**出血**
 - **臨床**：出血（瘀斑、紫斑、靜脈穿刺部位滲血、臟器出血）與**血栓栓塞**同時出現
 - **實驗室**：PT↑、PTT↑、fibrinogen↓（被消耗）、D-dimer↑（纖溶標記）、血小板↓、schistocytes（裂紅血球——血流的機械力將紅血球切斷）
-- **觸發因素**：敗血症（最常見——endotoxin 激活凝血）、產科併發症（羊水栓塞、胎盤早期剝離、子癲前症——組織因子釋放）、廣泛性癌症（ mucin-producing adenocarcinomas——組織因子）、嚴重創傷/燒傷
+- **觸發因素**：敗血症（最常見——endotoxin 激活凝血）、產科併發症（羊水栓塞、胎盤早期剝離、子癲前症——組織因子釋放）、廣泛性癌症（mucin-producing adenocarcinomas——組織因子）、嚴重創傷/燒傷
 - **治療**：**根本病因的治療**（最關鍵）——移除觸發因素；支持性治療（輸血[Fresh frozen plasma、platelet concentrate、cryoprecipitate 提供 fibrinogen]）
 
 {{< fig "14.27" >}}
