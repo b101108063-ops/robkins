@@ -280,7 +280,7 @@ TocOpen: false
 
 **缺乏表現：**
 - **佝僂病（兒童）**：骨骼礦化不足 → 骨頭軟化與畸形
-  - 顱骨軟化（craniotabes）、前額突出（ frontal bossing）
+  - 顱骨軟化（craniotabes）、前額突出（frontal bossing）
   - 腕與踝關節增寬
   - **Costochondral beading（肋骨串珠）**：肋骨與軟骨交界處增厚
   - **Genu varum（膝內翻）** 或 **genu valgum（膝外翻）**

@@ -27,7 +27,7 @@ TocOpen: false
 
 **中型 muscular arteries（如冠狀動脈、腎動脈）：**
 - 中膜以平滑肌細胞為主
-- 血管張力由 **autonomic nervous system（交感/副交感）** 與局部代謝因素（ adenosine、lactate、pH、O₂）調控
+- 血管張力由 **autonomic nervous system（交感/副交感）** 與局部代謝因素（adenosine、lactate、pH、O₂）調控
 - Endothelial cells 通過釋放 **NO（一氧化氮，血管擴張）** 與 **endothelin（血管收縮）** 調控 SMC 張力
 
 **小 arteries與 arterioles（直徑 <1 mm）：**
